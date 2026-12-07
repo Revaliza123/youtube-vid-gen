@@ -54,3 +54,24 @@ Look over each pick before upload: search results can show the wrong object.
 `remotion/public/epic/` (parchment, paper, sea, clay, grain) is git-ignored. `epic-render` regenerates it
 automatically on first run; `python -m engine.epic_textures` does the same by hand. The output is seeded, so
 it is identical on every machine.
+
+## Rendering without a browser (`engine/epic_py`)
+
+Remotion needs Chrome. Where Chrome can't be installed (CI boxes, locked-down
+servers), the same `build/timeline.json` can be rendered by a pure Python port
+of EpicDoc (PIL + numpy + ffmpeg). It reproduces maps, paintings, dioramas,
+artefacts, every card kind, overlays, grain and vignette, and encodes in
+parallel chunks that are cached, so a re-run only renders missing chunks.
+
+```bash
+cd projects/history-engine
+# one still
+python -m engine.epic_py.render ../<episode>/epic --still 1200 --out still.png
+# first minute, half size
+python -m engine.epic_py.render ../<episode>/epic --scale 0.5 --end 1800 --out preview.mp4
+# full video (music + narration if the voice files are on disk)
+python -m engine.epic_py.render ../<episode>/epic --narration --out final.mp4
+```
+
+Speed is about 0.6 s per 1080p frame per core. Remotion stays the reference
+renderer; use this one when a browser isn't available.
