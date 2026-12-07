@@ -224,7 +224,7 @@ def _chunk(args):
     cmd = [_ffmpeg(), "-y", "-hide_banner", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
            "-s", f"{w}x{h}", "-r", str(_STATE["tl"]["fps"]), "-i", "-",
            "-c:v", "libx264", "-preset", _STATE.get("preset", "medium"), "-crf", str(_STATE.get("crf", 18)),
-           "-pix_fmt", "yuv420p", "-x264-params", "keyint=60:min-keyint=60:scenecut=0", path]
+           "-pix_fmt", "yuv420p", "-x264-params", "keyint=60:min-keyint=60:scenecut=0", "-f", "mp4", path + ".part"]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     t0 = time.time()
     for g in range(a, b):
@@ -232,6 +232,7 @@ def _chunk(args):
     p.stdin.close()
     if p.wait() != 0:
         raise RuntimeError(f"ffmpeg failed for chunk {path}")
+    os.replace(path + ".part", path)
     return path, b - a, time.time() - t0
 
 
