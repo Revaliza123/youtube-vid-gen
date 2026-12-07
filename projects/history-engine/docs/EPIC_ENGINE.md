@@ -11,7 +11,8 @@ projects/<episode>-doc/epic/
   shotlist.json        standard shot list (chapters[].beats[] or beats[])
   voice.json           narration: chunk URLs + per-line durations + which beat each line belongs to
   beat_specs.py        maps (coordinates, camera, layers), cards, artefacts for every MAP/CARD/ARTEFACT beat
-  assets/paintings/    <beat id>.jpg for every PAINTING / DIORAMA beat
+  assets/paintings/    <beat id>.jpg for every PAINTING / DIORAMA beat (git-ignored: keep them
+                       outside git, e.g. a zip per episode, and unzip here before rendering)
   assets/remote_assets.json   music cue URLs (downloaded on first render)
   assets/artefacts/    museum photos found by epic-fetch + credits.json
   build/               generated: timeline.json, props.json, subtitles.srt, narration/music plans, rights_to_check.txt
@@ -46,3 +47,10 @@ then open the **EpicDoc** composition. Stills without a full render:
 `build/rights_to_check.txt` lists every artefact image that is not cleared yet. `epic-fetch` only takes public
 domain, CC0, CC BY and CC BY-SA files and writes `build/description_credits.txt` for the YouTube description.
 Look over each pick before upload: search results can show the wrong object.
+
+
+## Textures
+
+`remotion/public/epic/` (parchment, paper, sea, clay, grain) is git-ignored. `epic-render` regenerates it
+automatically on first run; `python -m engine.epic_textures` does the same by hand. The output is seeded, so
+it is identical on every machine.
