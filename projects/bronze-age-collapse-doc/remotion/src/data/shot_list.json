@@ -1,0 +1,974 @@
+[
+  {
+    "start": 0.35,
+    "end": 7.963,
+    "file": "assets/images/gen_ugarit_king_letter.jpg",
+    "beatId": "cold_open_01",
+    "key": "gen_ugarit_king_letter",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 7.963,
+    "end": 14.376,
+    "file": "assets/images/gen_ugarit_king_letter.jpg",
+    "beatId": "cold_open_01",
+    "key": "gen_ugarit_king_letter",
+    "threeDScene": "",
+    "mapOverlay": "ugarit_zoom"
+  },
+  {
+    "start": 14.376,
+    "end": 23.656,
+    "file": "assets/images/gen_seven_ships_dusk.jpg",
+    "beatId": "cold_open_01",
+    "key": "gen_seven_ships_dusk",
+    "threeDScene": "3d_sea_fleet",
+    "mapOverlay": ""
+  },
+  {
+    "start": 23.656,
+    "end": 32.57,
+    "file": "assets/images/gen_ugarit_king_letter.jpg",
+    "beatId": "cold_open_01",
+    "key": "gen_ugarit_king_letter",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 32.67,
+    "end": 41.981,
+    "file": "assets/images/gen_seven_ships_dusk.jpg",
+    "beatId": "cold_open_02",
+    "key": "gen_seven_ships_dusk",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 41.981,
+    "end": 47.03,
+    "file": "assets/images/wm_ugarit_ruins.jpg",
+    "beatId": "cold_open_02",
+    "key": "ugarit_ruins",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 47.13,
+    "end": 52.868,
+    "file": "assets/images/gen_mycenae_clean.jpg",
+    "beatId": "cold_open_03",
+    "key": "gen_mycenae_clean",
+    "threeDScene": "3d_mediterranean_map",
+    "mapOverlay": ""
+  },
+  {
+    "start": 52.868,
+    "end": 54.458,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "cold_open_03",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 54.458,
+    "end": 59.797,
+    "file": "assets/images/gen_mycenae_clean.jpg",
+    "beatId": "cold_open_03",
+    "key": "gen_mycenae_clean",
+    "threeDScene": "3d_mediterranean_map",
+    "mapOverlay": ""
+  },
+  {
+    "start": 59.797,
+    "end": 64.349,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "cold_open_03",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 64.349,
+    "end": 70.219,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "cold_open_03",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 70.219,
+    "end": 77.175,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "cold_open_03",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 77.175,
+    "end": 85.39,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "cold_open_03",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 85.49,
+    "end": 90.549,
+    "file": "assets/images/wm_amarna_site.jpg",
+    "beatId": "club_01",
+    "key": "amarna_site",
+    "threeDScene": "3d_mediterranean_map",
+    "mapOverlay": ""
+  },
+  {
+    "start": 90.549,
+    "end": 99.57,
+    "file": "assets/images/wm_amarna_site.jpg",
+    "beatId": "club_01",
+    "key": "amarna_site",
+    "threeDScene": "3d_mediterranean_map",
+    "mapOverlay": ""
+  },
+  {
+    "start": 99.57,
+    "end": 107.22,
+    "file": "assets/images/wm_amarna_site.jpg",
+    "beatId": "club_01",
+    "key": "amarna_site",
+    "threeDScene": "3d_mediterranean_map",
+    "mapOverlay": ""
+  },
+  {
+    "start": 107.22,
+    "end": 112.55,
+    "file": "assets/images/wm_amarna_site.jpg",
+    "beatId": "club_01",
+    "key": "amarna_site",
+    "threeDScene": "3d_mediterranean_map",
+    "mapOverlay": ""
+  },
+  {
+    "start": 112.65,
+    "end": 117.192,
+    "file": "assets/images/wm_amarna_letter.jpg",
+    "beatId": "club_02",
+    "key": "amarna_letter",
+    "threeDScene": "3d_cuneiform_tablet",
+    "mapOverlay": ""
+  },
+  {
+    "start": 117.192,
+    "end": 124.393,
+    "file": "assets/images/wm_amarna_site.jpg",
+    "beatId": "club_02",
+    "key": "amarna_site",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 124.393,
+    "end": 131.83,
+    "file": "assets/images/wm_amarna_letter.jpg",
+    "beatId": "club_02",
+    "key": "amarna_letter",
+    "threeDScene": "3d_cuneiform_tablet",
+    "mapOverlay": ""
+  },
+  {
+    "start": 131.93,
+    "end": 140.875,
+    "file": "assets/images/wm_amarna_letter.jpg",
+    "beatId": "club_03",
+    "key": "amarna_letter",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 140.875,
+    "end": 147.519,
+    "file": "assets/images/gen_envoy_caravan.jpg",
+    "beatId": "club_03",
+    "key": "gen_envoy_caravan",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 147.519,
+    "end": 154.475,
+    "file": "assets/images/gen_envoy_caravan.jpg",
+    "beatId": "club_03",
+    "key": "gen_envoy_caravan",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 154.475,
+    "end": 160.657,
+    "file": "assets/images/wm_amarna_letter.jpg",
+    "beatId": "club_03",
+    "key": "amarna_letter",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 160.657,
+    "end": 167.274,
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "beatId": "club_03",
+    "key": "istanbul_treaty_tablet",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 167.274,
+    "end": 176.03,
+    "file": "assets/images/wm_amarna_letter.jpg",
+    "beatId": "club_03",
+    "key": "amarna_letter",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 176.13,
+    "end": 179.178,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "bronze_01",
+    "key": "uluburun_ship",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 179.178,
+    "end": 183.458,
+    "file": "assets/images/wm_uluburun_ingots.jpg",
+    "beatId": "bronze_01",
+    "key": "uluburun_ingots",
+    "threeDScene": "3d_bronze_ingot",
+    "mapOverlay": ""
+  },
+  {
+    "start": 183.458,
+    "end": 192.52,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "bronze_01",
+    "key": "uluburun_ship",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 192.52,
+    "end": 201.936,
+    "file": "assets/images/wm_uluburun_ingots.jpg",
+    "beatId": "bronze_01",
+    "key": "uluburun_ingots",
+    "threeDScene": "",
+    "mapOverlay": "copper_tin_routes"
+  },
+  {
+    "start": 201.936,
+    "end": 210.39,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "bronze_01",
+    "key": "uluburun_ship",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 210.49,
+    "end": 213.769,
+    "file": "assets/images/gen_diver_uluburun.jpg",
+    "beatId": "bronze_02",
+    "key": "gen_diver_uluburun",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 213.769,
+    "end": 222.981,
+    "file": "assets/images/gen_diver_uluburun.jpg",
+    "beatId": "bronze_02",
+    "key": "gen_diver_uluburun",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 222.981,
+    "end": 231.024,
+    "file": "assets/images/wm_uluburun_ingots.jpg",
+    "beatId": "bronze_02",
+    "key": "uluburun_ingots",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 231.024,
+    "end": 239.353,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "bronze_02",
+    "key": "uluburun_ship",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 239.353,
+    "end": 245.875,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "bronze_02",
+    "key": "uluburun_ship",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 245.875,
+    "end": 253.511,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "bronze_02",
+    "key": "uluburun_ship",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 253.511,
+    "end": 262.451,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "bronze_02",
+    "key": "uluburun_ship",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 262.451,
+    "end": 264.883,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "bronze_02",
+    "key": "uluburun_ship",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 264.883,
+    "end": 272.391,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "bronze_02",
+    "key": "uluburun_ship",
+    "threeDScene": "3d_trade_collapse",
+    "mapOverlay": ""
+  },
+  {
+    "start": 272.391,
+    "end": 278.342,
+    "file": "assets/images/wm_hittite_tablet_real.jpg",
+    "beatId": "storm_01",
+    "key": "hittite_tablet_real",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 278.342,
+    "end": 286.019,
+    "file": "assets/images/wm_hittite_tablet_real.jpg",
+    "beatId": "storm_01",
+    "key": "hittite_tablet_real",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 286.019,
+    "end": 291.304,
+    "file": "assets/images/wm_merneptah_stele.jpg",
+    "beatId": "storm_01",
+    "key": "merneptah_stele",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 291.304,
+    "end": 299.136,
+    "file": "assets/images/wm_hittite_tablet_real.jpg",
+    "beatId": "storm_01",
+    "key": "hittite_tablet_real",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 299.136,
+    "end": 304.231,
+    "file": "assets/images/wm_merneptah_stele.jpg",
+    "beatId": "storm_02",
+    "key": "merneptah_stele",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 304.231,
+    "end": 311.595,
+    "file": "assets/images/gen_seven_ships_dusk.jpg",
+    "beatId": "storm_02",
+    "key": "gen_seven_ships_dusk",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 311.595,
+    "end": 315.76,
+    "file": "assets/images/gen_seven_ships_dusk.jpg",
+    "beatId": "storm_02",
+    "key": "gen_seven_ships_dusk",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 315.86,
+    "end": 321.313,
+    "file": "assets/images/wm_ugarit_ruins.jpg",
+    "beatId": "storm_03",
+    "key": "ugarit_ruins",
+    "threeDScene": "",
+    "mapOverlay": "destruction_fires"
+  },
+  {
+    "start": 321.313,
+    "end": 325.946,
+    "file": "assets/images/gen_mycenae_clean.jpg",
+    "beatId": "storm_03",
+    "key": "gen_mycenae_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 325.946,
+    "end": 331.258,
+    "file": "assets/images/wm_pylos_palace.jpg",
+    "beatId": "storm_03",
+    "key": "pylos_palace",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 331.258,
+    "end": 335.837,
+    "file": "assets/images/wm_linear_b_pylos.jpg",
+    "beatId": "storm_03",
+    "key": "linear_b_pylos",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 335.837,
+    "end": 340.946,
+    "file": "assets/images/wm_linear_b_pylos.jpg",
+    "beatId": "storm_03",
+    "key": "linear_b_pylos",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 340.946,
+    "end": 348.351,
+    "file": "assets/images/gen_mycenae_clean.jpg",
+    "beatId": "storm_03",
+    "key": "gen_mycenae_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 348.351,
+    "end": 353.296,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "storm_03",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 353.296,
+    "end": 359.927,
+    "file": "assets/images/gen_mycenae_clean.jpg",
+    "beatId": "storm_03",
+    "key": "gen_mycenae_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 359.927,
+    "end": 367.11,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "storm_03",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 367.21,
+    "end": 370.557,
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "beatId": "sea_peoples_01",
+    "key": "medinet_habu_sea_battle",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 370.557,
+    "end": 375.923,
+    "file": "assets/images/wm_medinet_habu_temple.jpg",
+    "beatId": "sea_peoples_01",
+    "key": "medinet_habu_temple",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 375.923,
+    "end": 381.29,
+    "file": "assets/images/wm_medinet_habu_temple.jpg",
+    "beatId": "sea_peoples_01",
+    "key": "medinet_habu_temple",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 381.29,
+    "end": 386.956,
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "beatId": "sea_peoples_01",
+    "key": "medinet_habu_sea_battle",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 386.956,
+    "end": 393.858,
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "beatId": "sea_peoples_01",
+    "key": "medinet_habu_sea_battle",
+    "threeDScene": "",
+    "mapOverlay": "sea_peoples_targets"
+  },
+  {
+    "start": 393.858,
+    "end": 397.078,
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "beatId": "sea_peoples_01",
+    "key": "medinet_habu_sea_battle",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 397.078,
+    "end": 405.11,
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "beatId": "sea_peoples_01",
+    "key": "medinet_habu_sea_battle",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 405.21,
+    "end": 409.725,
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "beatId": "sea_peoples_02",
+    "key": "medinet_habu_sea_battle",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 409.725,
+    "end": 417.348,
+    "file": "assets/images/gen_sea_peoples_oxcarts.jpg",
+    "beatId": "sea_peoples_02",
+    "key": "gen_sea_peoples_oxcarts",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 417.348,
+    "end": 423.761,
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "beatId": "sea_peoples_02",
+    "key": "medinet_habu_sea_battle",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 423.761,
+    "end": 428.448,
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "beatId": "sea_peoples_02",
+    "key": "medinet_habu_sea_battle",
+    "threeDScene": "3d_sea_fleet",
+    "mapOverlay": ""
+  },
+  {
+    "start": 428.448,
+    "end": 434.16,
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "beatId": "sea_peoples_02",
+    "key": "medinet_habu_sea_battle",
+    "threeDScene": "3d_sea_fleet",
+    "mapOverlay": ""
+  },
+  {
+    "start": 434.26,
+    "end": 443.599,
+    "file": "assets/images/wm_medinet_habu_temple.jpg",
+    "beatId": "sea_peoples_03",
+    "key": "medinet_habu_temple",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 443.599,
+    "end": 450.487,
+    "file": "assets/images/wm_medinet_habu_temple.jpg",
+    "beatId": "sea_peoples_03",
+    "key": "medinet_habu_temple",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 450.487,
+    "end": 458.965,
+    "file": "assets/images/wm_medinet_habu_temple.jpg",
+    "beatId": "sea_peoples_03",
+    "key": "medinet_habu_temple",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 458.965,
+    "end": 466.819,
+    "file": "assets/images/wm_ashkelon_park.jpg",
+    "beatId": "sea_peoples_03",
+    "key": "ashkelon_park",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 466.819,
+    "end": 473.293,
+    "file": "assets/images/wm_ashkelon_park.jpg",
+    "beatId": "sea_peoples_03",
+    "key": "ashkelon_park",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 473.293,
+    "end": 479.767,
+    "file": "assets/images/wm_ashkelon_park.jpg",
+    "beatId": "sea_peoples_03",
+    "key": "ashkelon_park",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 479.767,
+    "end": 487.74,
+    "file": "assets/images/wm_medinet_habu_temple.jpg",
+    "beatId": "sea_peoples_03",
+    "key": "medinet_habu_temple",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 487.84,
+    "end": 493.918,
+    "file": "assets/images/gen_earthquake_smithy.jpg",
+    "beatId": "perfect_storm_01",
+    "key": "gen_earthquake_smithy",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 493.918,
+    "end": 500.419,
+    "file": "assets/images/wm_sea_of_galilee.jpg",
+    "beatId": "perfect_storm_01",
+    "key": "sea_of_galilee",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 500.419,
+    "end": 506.92,
+    "file": "assets/images/wm_sea_of_galilee.jpg",
+    "beatId": "perfect_storm_01",
+    "key": "sea_of_galilee",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 506.92,
+    "end": 512.831,
+    "file": "assets/images/wm_sea_of_galilee.jpg",
+    "beatId": "perfect_storm_01",
+    "key": "sea_of_galilee",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 512.831,
+    "end": 521.513,
+    "file": "assets/images/gen_earthquake_smithy.jpg",
+    "beatId": "perfect_storm_01",
+    "key": "gen_earthquake_smithy",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 521.513,
+    "end": 530.686,
+    "file": "assets/images/gen_earthquake_smithy.jpg",
+    "beatId": "perfect_storm_01",
+    "key": "gen_earthquake_smithy",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 530.686,
+    "end": 538.213,
+    "file": "assets/images/gen_earthquake_smithy.jpg",
+    "beatId": "perfect_storm_02",
+    "key": "gen_earthquake_smithy",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 538.213,
+    "end": 546.297,
+    "file": "assets/images/gen_earthquake_smithy.jpg",
+    "beatId": "perfect_storm_02",
+    "key": "gen_earthquake_smithy",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 546.297,
+    "end": 554.572,
+    "file": "assets/images/wm_ugarit_ruins.jpg",
+    "beatId": "perfect_storm_02",
+    "key": "ugarit_ruins",
+    "threeDScene": "3d_trade_collapse",
+    "mapOverlay": ""
+  },
+  {
+    "start": 554.572,
+    "end": 561.297,
+    "file": "assets/images/gen_earthquake_smithy.jpg",
+    "beatId": "perfect_storm_02",
+    "key": "gen_earthquake_smithy",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 561.297,
+    "end": 564.775,
+    "file": "assets/images/gen_earthquake_smithy.jpg",
+    "beatId": "perfect_storm_02",
+    "key": "gen_earthquake_smithy",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 564.775,
+    "end": 570.51,
+    "file": "assets/images/wm_ugarit_ruins.jpg",
+    "beatId": "perfect_storm_02",
+    "key": "ugarit_ruins",
+    "threeDScene": "3d_trade_collapse",
+    "mapOverlay": ""
+  },
+  {
+    "start": 570.61,
+    "end": 576.701,
+    "file": "assets/images/wm_carchemish_ankara.jpg",
+    "beatId": "dark_age_01",
+    "key": "carchemish_ankara",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 576.701,
+    "end": 581.076,
+    "file": "assets/images/wm_linear_b_pylos.jpg",
+    "beatId": "dark_age_01",
+    "key": "linear_b_pylos",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 581.076,
+    "end": 585.968,
+    "file": "assets/images/wm_carchemish_ankara.jpg",
+    "beatId": "dark_age_01",
+    "key": "carchemish_ankara",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 585.968,
+    "end": 592.421,
+    "file": "assets/images/wm_homer_bust.jpg",
+    "beatId": "dark_age_01",
+    "key": "homer_bust",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 592.421,
+    "end": 599.351,
+    "file": "assets/images/wm_carchemish_ankara.jpg",
+    "beatId": "dark_age_01",
+    "key": "carchemish_ankara",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 599.351,
+    "end": 608.8,
+    "file": "assets/images/wm_medinet_habu_temple.jpg",
+    "beatId": "dark_age_01",
+    "key": "medinet_habu_temple",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 608.9,
+    "end": 618.293,
+    "file": "assets/images/wm_carchemish_ankara.jpg",
+    "beatId": "dark_age_02",
+    "key": "carchemish_ankara",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 618.293,
+    "end": 624.203,
+    "file": "assets/images/wm_tyre_ruins.jpg",
+    "beatId": "dark_age_02",
+    "key": "tyre_ruins",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 624.203,
+    "end": 628.021,
+    "file": "assets/images/wm_carchemish_ankara.jpg",
+    "beatId": "dark_age_02",
+    "key": "carchemish_ankara",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 628.021,
+    "end": 635.018,
+    "file": "assets/images/wm_tyre_ruins.jpg",
+    "beatId": "dark_age_02",
+    "key": "tyre_ruins",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 635.018,
+    "end": 639.896,
+    "file": "assets/images/wm_carchemish_ankara.jpg",
+    "beatId": "dark_age_02",
+    "key": "carchemish_ankara",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 639.896,
+    "end": 646.907,
+    "file": "assets/images/wm_carchemish_ankara.jpg",
+    "beatId": "dark_age_02",
+    "key": "carchemish_ankara",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 646.907,
+    "end": 653.24,
+    "file": "assets/images/gen_earthquake_smithy.jpg",
+    "beatId": "dark_age_02",
+    "key": "gen_earthquake_smithy",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 653.34,
+    "end": 659.73,
+    "file": "assets/images/gen_ugarit_king_letter.jpg",
+    "beatId": "closing_01",
+    "key": "gen_ugarit_king_letter",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 659.73,
+    "end": 669.227,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "closing_01",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 669.227,
+    "end": 676.035,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "closing_01",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 676.035,
+    "end": 681.469,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "closing_01",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 681.469,
+    "end": 688.16,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "closing_01",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 688.16,
+    "end": 694.852,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "closing_01",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  },
+  {
+    "start": 694.852,
+    "end": 698.317,
+    "file": "assets/images/wm_amarna_letter.jpg",
+    "beatId": "closing_01",
+    "key": "amarna_letter",
+    "threeDScene": "",
+    "mapOverlay": "mitanni_zoom"
+  },
+  {
+    "start": 698.317,
+    "end": 720.26,
+    "file": "assets/images/gen_hattusa_clean.jpg",
+    "beatId": "closing_01",
+    "key": "gen_hattusa_clean",
+    "threeDScene": "",
+    "mapOverlay": ""
+  }
+]

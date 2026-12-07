@@ -1,0 +1,112 @@
+{
+  "hook_01": [
+    "assets/images/hook_01_2.jpg",
+    "assets/images/hook_01_3.jpg"
+  ],
+  "hook_02": [
+    "assets/images/hook_02_1.jpg",
+    "assets/images/hook_02_2.jpg"
+  ],
+  "indus_01": [
+    "assets/images/gen_indus_city.jpg",
+    "assets/images/indus_01_1.jpg"
+  ],
+  "indus_02": [
+    "assets/images/indus_02_2.jpg"
+  ],
+  "indus_03": [
+    "assets/images/indus_03_1.jpg",
+    "assets/images/gen_indus_migration.jpg"
+  ],
+  "vedic_01": [
+    "assets/images/gen_vedic_fire.jpg",
+    "assets/images/vedic_01_1.jpg",
+    "assets/images/vedic_01_2.jpg"
+  ],
+  "vedic_02": [
+    "assets/images/vedic_02_1.jpg"
+  ],
+  "buddha_01": [
+    "assets/images/buddha_01_1.jpg",
+    "assets/images/buddha_01_3.jpg"
+  ],
+  "maurya_01": [
+    "assets/images/maurya_01_1.jpg"
+  ],
+  "maurya_02": [
+    "assets/images/maurya_02_2.jpg"
+  ],
+  "maurya_03": [
+    "assets/images/gen_kalinga_ashoka.jpg",
+    "assets/images/maurya_03_1.jpg",
+    "assets/images/maurya_03_2.png"
+  ],
+  "maurya_04": [
+    "assets/images/maurya_04_1.jpg",
+    "assets/images/maurya_04_2.jpg",
+    "assets/images/maurya_04_3.jpg"
+  ],
+  "classical_01": [
+    "assets/images/gen_classical_port.jpg",
+    "assets/images/gen_silk_road.jpg"
+  ],
+  "classical_02": [
+    "assets/images/classical_02_1.jpg",
+    "assets/images/classical_02_2.jpg",
+    "assets/images/classical_02_3.jpg"
+  ],
+  "classical_03": [
+    "assets/images/classical_03_1.jpg",
+    "assets/images/classical_03_2.jpg"
+  ],
+  "chola_01": [
+    "assets/images/chola_01_1.jpg",
+    "assets/images/chola_01_3.jpg",
+    "assets/images/gen_chola_fleet.jpg"
+  ],
+  "mughal_01": [
+    "assets/images/mughal_01_1.jpg",
+    "assets/images/mughal_01_3.jpg"
+  ],
+  "mughal_02": [
+    "assets/images/mughal_02_2.jpg",
+    "assets/images/mughal_02_3.jpg"
+  ],
+  "mughal_03": [
+    "assets/images/mughal_03_1.jpg",
+    "assets/images/mughal_03_2.jpg",
+    "assets/images/mughal_03_3.jpg"
+  ],
+  "raj_01": [
+    "assets/images/raj_01_1.jpg",
+    "assets/images/raj_01_2.jpg",
+    "assets/images/raj_01_3.jpg"
+  ],
+  "raj_02": [
+    "assets/images/raj_02_1.jpg",
+    "assets/images/raj_02_2.jpg",
+    "assets/images/raj_02_3.jpg"
+  ],
+  "freedom_01": [
+    "assets/images/freedom_01_1.jpg"
+  ],
+  "freedom_02": [
+    "assets/images/freedom_02_1.jpg",
+    "assets/images/freedom_02_3.jpg"
+  ],
+  "partition_01": [
+    "assets/images/partition_01_1.jpg"
+  ],
+  "partition_02": [
+    "assets/images/partition_02_1.jpg",
+    "assets/images/partition_02_2.jpg"
+  ],
+  "partition_03": [
+    "assets/images/partition_03_1.jpg",
+    "assets/images/partition_03_2.jpg"
+  ],
+  "ending_01": [
+    "assets/images/ending_01_2.jpg",
+    "assets/images/ending_01_3.jpg"
+  ]
+}

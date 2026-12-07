@@ -1,0 +1,629 @@
+{
+  "assets": {
+    "vid_knossos_ruins": {
+      "mediaType": "video",
+      "query": "Knossos palace Crete ruins",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 3,
+      "description": "Palace of Knossos archaeological ruins in Crete"
+    },
+    "vid_archaeology_dig": {
+      "mediaType": "video",
+      "query": "archaeology excavation dig ancient ruins",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 5,
+      "description": "Archaeological excavation site uncovering ancient masonry"
+    },
+    "vid_clay_tablet_writing": {
+      "mediaType": "video",
+      "query": "cuneiform clay tablet ancient writing",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Ancient clay tablet inscribed with Bronze Age signs"
+    },
+    "vid_crete_landscape": {
+      "mediaType": "video",
+      "query": "Crete Greece Mediterranean landscape hills",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 3,
+      "description": "Cretan hills and Mediterranean coastline"
+    },
+    "vid_indus_mohenjo_daro": {
+      "mediaType": "video",
+      "query": "Mohenjo Daro Indus Valley ruins Pakistan",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 5,
+      "description": "Ancient brick streets and ruins of Mohenjo-daro"
+    },
+    "vid_harappa_brick_city": {
+      "mediaType": "video",
+      "query": "ancient brick ruins archaeology India Pakistan",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 6,
+      "description": "Ancient urban brick architecture of the Indus region"
+    },
+    "vid_egypt_hieroglyphs": {
+      "mediaType": "video",
+      "query": "Egyptian hieroglyphs temple carving Egypt",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Ancient Egyptian hieroglyphs carved in stone"
+    },
+    "vid_babylon_mesopotamia": {
+      "mediaType": "video",
+      "query": "Mesopotamia Babylon ancient ruins Iraq",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 5,
+      "description": "Ancient Mesopotamian ruins and brickwork"
+    },
+    "vid_hittite_hattusa": {
+      "mediaType": "video",
+      "query": "Hattusa Hittite ruins Anatolia Turkey",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Ruins of Hattusa, ancient capital of the Hittite Empire"
+    },
+    "vid_oxford_museum": {
+      "mediaType": "video",
+      "query": "Oxford university museum architecture England",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Historic Oxford museum and university halls"
+    },
+    "vid_minoan_fresco_palace": {
+      "mediaType": "video",
+      "query": "Minoan Crete ancient palace columns",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 3,
+      "description": "Minoan palace columns and stone storerooms"
+    },
+    "vid_museum_artifacts": {
+      "mediaType": "video",
+      "query": "ancient Greek museum pottery artifacts exhibition",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Bronze Age artifacts displayed in an archaeological museum"
+    },
+    "vid_brooklyn_1940s": {
+      "mediaType": "video",
+      "query": "New York Brooklyn 1940s archival film",
+      "sources": ["internet_archive", "wikimedia_video"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 15,
+      "description": "1940s New York archival street and library atmosphere"
+    },
+    "vid_library_research": {
+      "mediaType": "video",
+      "query": "library archive index cards research historical film",
+      "sources": ["internet_archive", "wikimedia_video"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 12,
+      "description": "Archival footage of scholars cataloging index cards and manuscripts"
+    },
+    "vid_london_1930s": {
+      "mediaType": "video",
+      "query": "London 1930s archival newsreel museum",
+      "sources": ["internet_archive", "wikimedia_video"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 12,
+      "description": "1930s London archival street and exhibition scenes"
+    },
+    "vid_raf_ww2": {
+      "mediaType": "video",
+      "query": "Royal Air Force World War II bomber archival",
+      "sources": ["internet_archive", "wikimedia_video"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 15,
+      "description": "Royal Air Force archival aviation footage from World War II"
+    },
+    "vid_architecture_drafting": {
+      "mediaType": "video",
+      "query": "architect drafting table blueprint 1950s",
+      "sources": ["internet_archive", "wikimedia_video"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 10,
+      "description": "Mid-century architect drafting lines and grids on paper"
+    },
+    "vid_bbc_radio_1950s": {
+      "mediaType": "video",
+      "query": "radio broadcast studio microphone 1950s archival",
+      "sources": ["internet_archive", "wikimedia_video"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 12,
+      "description": "1950s radio broadcasting studio and microphone"
+    },
+    "vid_greek_mainland_ruins": {
+      "mediaType": "video",
+      "query": "Mycenae Greece ancient ruins Bronze Age",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Bronze Age Mycenaean ruins on the Greek mainland"
+    },
+    "vid_aegean_sea": {
+      "mediaType": "video",
+      "query": "Aegean Sea Crete coastline waves",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 3,
+      "description": "Aegean Sea surrounding Bronze Age Crete"
+    },
+    "vid_fire_destruction": {
+      "mediaType": "video",
+      "query": "fire flames ancient stone ruins smoke",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Flames and smoke evoking the 1450 BC palace destructions"
+    },
+    "vid_british_india_1920s": {
+      "mediaType": "video",
+      "query": "India 1920s archival film colonial archaeology",
+      "sources": ["internet_archive", "wikimedia_video"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 15,
+      "description": "1920s archival scenes of India during the era of John Marshall"
+    },
+    "vid_ancient_trade_ship": {
+      "mediaType": "video",
+      "query": "wooden sailing ship Arabian Sea Persian Gulf",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 5,
+      "description": "Traditional wooden vessel sailing ancient maritime trade routes"
+    },
+    "vid_gujarat_ruins": {
+      "mediaType": "video",
+      "query": "Gujarat India ancient stone ruins desert",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Arid landscape and ancient stone ruins of Gujarat"
+    },
+    "vid_university_lecture": {
+      "mediaType": "video",
+      "query": "university scholars books research science",
+      "sources": ["internet_archive", "wikimedia_video"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 10,
+      "description": "Academic researchers analyzing scripts and statistical data"
+    },
+    "vid_tamil_nadu_temple": {
+      "mediaType": "video",
+      "query": "Tamil Nadu South India heritage temple inscription",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Historic South Indian stone inscriptions and temple heritage"
+    },
+    "vid_clay_pottery_stamping": {
+      "mediaType": "video",
+      "query": "pottery clay ceramic craft wheel ancient",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 4,
+      "description": "Shaping and pressing wet clay in traditional ceramic craft"
+    },
+    "vid_phaistos_crete": {
+      "mediaType": "video",
+      "query": "Phaistos palace Crete archaeological site",
+      "sources": ["wikimedia_video", "internet_archive"],
+      "clipDurationSec": 14,
+      "startOffsetSec": 3,
+      "description": "Ruins of the Minoan palace at Phaistos in southern Crete"
+    },
+    "img_arthur_evans": {
+      "mediaType": "image",
+      "query": "Arthur Evans portrait archaeologist",
+      "description": "Portrait of Sir Arthur Evans"
+    },
+    "img_linear_a_tablet": {
+      "mediaType": "image",
+      "query": "Linear A clay tablet Hagia Triada Heraklion",
+      "description": "Linear A clay tablet from Hagia Triada"
+    },
+    "img_linear_b_tablet": {
+      "mediaType": "image",
+      "query": "Linear B clay tablet Pylos Knossos",
+      "description": "Linear B clay tablet from Pylos"
+    },
+    "img_john_marshall": {
+      "mediaType": "image",
+      "query": "John Marshall archaeologist India",
+      "description": "Portrait of Sir John Marshall"
+    },
+    "img_indus_seal": {
+      "mediaType": "image",
+      "query": "Indus valley seal unicorn bull Pashupati",
+      "description": "Carved steatite seal from the Indus Valley civilization"
+    },
+    "img_dholavira_signboard": {
+      "mediaType": "image",
+      "query": "Dholavira signboard Indus script",
+      "description": "The Dholavira ten-sign Indus signboard"
+    },
+    "img_rosetta_stone": {
+      "mediaType": "image",
+      "query": "Rosetta Stone British Museum inscription",
+      "description": "The Rosetta Stone bilingual decree"
+    },
+    "img_phaistos_disc": {
+      "mediaType": "image",
+      "query": "Phaistos Disc side A Heraklion museum",
+      "description": "The clay Phaistos Disc discovered in 1908"
+    }
+  },
+  "beatShots": {
+    "cold_01": [
+      { "key": "vid_crete_landscape", "mediaType": "video" },
+      { "key": "vid_archaeology_dig", "mediaType": "video" },
+      { "key": "vid_knossos_ruins", "mediaType": "video" },
+      { "key": "vid_clay_tablet_writing", "mediaType": "video" }
+    ],
+    "cold_02": [
+      {
+        "key": "3d_map_crete_to_indus",
+        "mediaType": "3d",
+        "threeDScene": "3d_tactical_map",
+        "threeDProps": {
+          "eraLabel": "BRONZE AGE — 4,100 KM APART",
+          "title": "Two Silent Civilizations",
+          "subtitle": "From Minoan Crete across Mesopotamia to the Indus Valley",
+          "oceanTheme": true,
+          "pins": [
+            { "name": "KNOSSOS", "x": -3.8, "z": -0.6, "highlight": true },
+            { "name": "BABYLON", "x": 0.2, "z": 0.2 },
+            { "name": "HARAPPA", "x": 3.5, "z": -0.5, "highlight": true },
+            { "name": "MOHENJO-DARO", "x": 3.2, "z": 0.9, "highlight": true }
+          ],
+          "routes": [
+            { "from": [-3.8, -0.6], "to": [0.2, 0.2], "color": "#d4a853" },
+            { "from": [0.2, 0.2], "to": [3.2, 0.9], "color": "#d4a853" }
+          ]
+        }
+      },
+      { "key": "vid_indus_mohenjo_daro", "mediaType": "video" },
+      { "key": "img_indus_seal", "mediaType": "image", "subjectCaption": "Indus Valley Steatite Seal — British Museum / National Museum" }
+    ],
+    "cold_03": [
+      { "key": "vid_egypt_hieroglyphs", "mediaType": "video" },
+      { "key": "vid_babylon_mesopotamia", "mediaType": "video" },
+      { "key": "vid_hittite_hattusa", "mediaType": "video" },
+      { "key": "vid_knossos_ruins", "mediaType": "video", "videoStartSec": 4 }
+    ],
+    "ch1_01": [
+      { "key": "vid_oxford_museum", "mediaType": "video" },
+      { "key": "img_arthur_evans", "mediaType": "image", "subjectCaption": "Sir Arthur Evans (1851–1941), Excavator of Knossos" },
+      { "key": "vid_knossos_ruins", "mediaType": "video", "videoStartSec": 2 },
+      { "key": "vid_minoan_fresco_palace", "mediaType": "video" }
+    ],
+    "ch1_02": [
+      {
+        "key": "3d_map_crete_scripts",
+        "mediaType": "3d",
+        "threeDScene": "3d_tactical_map",
+        "threeDProps": {
+          "eraLabel": "MINOAN CRETE — C. 1800–1400 BC",
+          "title": "The Three Scripts of Crete",
+          "subtitle": "Cretan Hieroglyphs, Linear A, and Linear B",
+          "oceanTheme": true,
+          "pins": [
+            { "name": "KNOSSOS", "x": 0.4, "z": -0.7, "highlight": true },
+            { "name": "PHAISTOS", "x": -0.6, "z": 0.8 },
+            { "name": "HAGIA TRIADA", "x": -1.3, "z": 0.6, "highlight": true }
+          ],
+          "routes": [
+            { "from": [0.4, -0.7], "to": [-0.6, 0.8], "color": "#d4a853" },
+            { "from": [-0.6, 0.8], "to": [-1.3, 0.6], "color": "#d4a853" }
+          ]
+        }
+      },
+      { "key": "img_linear_a_tablet", "mediaType": "image", "subjectCaption": "Linear A Clay Tablet — Minoan Crete" },
+      { "key": "img_linear_b_tablet", "mediaType": "image", "subjectCaption": "Linear B Clay Tablet — Mycenaean Administration" }
+    ],
+    "ch1_03": [
+      { "key": "vid_museum_artifacts", "mediaType": "video" },
+      { "key": "vid_minoan_fresco_palace", "mediaType": "video", "videoStartSec": 3 },
+      { "key": "vid_crete_landscape", "mediaType": "video", "videoStartSec": 4 }
+    ],
+    "ch2_01": [
+      { "key": "vid_brooklyn_1940s", "mediaType": "video" },
+      { "key": "vid_library_research", "mediaType": "video" },
+      { "key": "vid_clay_tablet_writing", "mediaType": "video", "videoStartSec": 3 },
+      { "key": "vid_library_research", "mediaType": "video", "videoStartSec": 5 }
+    ],
+    "ch2_02": [
+      {
+        "key": "3d_kober_triplets",
+        "mediaType": "3d",
+        "threeDScene": "3d_document_artifact",
+        "threeDProps": {
+          "eraLabel": "ALICE KOBER — BROOKLYN COLLEGE, 1940s",
+          "title": "180,000 Index Cards",
+          "documentQuote": "Kober's Triplets: words sharing a root with changing endings — the unmistakable fingerprint of an inflected language."
+        }
+      },
+      { "key": "vid_library_research", "mediaType": "video", "videoStartSec": 2 },
+      { "key": "vid_brooklyn_1940s", "mediaType": "video", "videoStartSec": 4 },
+      { "key": "vid_university_lecture", "mediaType": "video" }
+    ],
+    "ch3_01": [
+      { "key": "vid_london_1930s", "mediaType": "video" },
+      { "key": "vid_museum_artifacts", "mediaType": "video", "videoStartSec": 3 },
+      { "key": "vid_architecture_drafting", "mediaType": "video" },
+      { "key": "vid_raf_ww2", "mediaType": "video" }
+    ],
+    "ch3_02": [
+      { "key": "vid_architecture_drafting", "mediaType": "video", "videoStartSec": 3 },
+      {
+        "key": "3d_ventris_grid_map",
+        "mediaType": "3d",
+        "threeDScene": "3d_tactical_map",
+        "threeDProps": {
+          "eraLabel": "VENTRIS SYLLABARY GRID — 1952",
+          "title": "Testing Cretan Place Names",
+          "subtitle": "Ko-no-so (Knossos), A-mi-ni-so (Amnisos), Tu-ri-so (Tylissos)",
+          "oceanTheme": true,
+          "pins": [
+            { "name": "KNOSSOS", "x": 0.4, "z": -0.2, "highlight": true },
+            { "name": "AMNISOS", "x": 1.6, "z": -0.6, "highlight": true },
+            { "name": "TYLISSOS", "x": -1.2, "z": -0.1, "highlight": true }
+          ],
+          "routes": [
+            { "from": [-1.2, -0.1], "to": [0.4, -0.2], "color": "#d4a853" },
+            { "from": [0.4, -0.2], "to": [1.6, -0.6], "color": "#d4a853" }
+          ]
+        }
+      },
+      { "key": "vid_knossos_ruins", "mediaType": "video", "videoStartSec": 5 },
+      { "key": "vid_university_lecture", "mediaType": "video", "videoStartSec": 3 }
+    ],
+    "ch3_03": [
+      { "key": "vid_bbc_radio_1950s", "mediaType": "video" },
+      {
+        "key": "3d_ventris_quote",
+        "mediaType": "3d",
+        "threeDScene": "3d_document_artifact",
+        "threeDProps": {
+          "eraLabel": "BBC BROADCAST — 1 JULY 1952",
+          "title": "Michael Ventris Announces the Breakthrough",
+          "documentQuote": "The Knossos and Pylos tablets must, after all, be written in Greek — a difficult and archaic Greek, 500 years older than Homer, but Greek nevertheless."
+        }
+      },
+      { "key": "vid_bbc_radio_1950s", "mediaType": "video", "videoStartSec": 4 }
+    ],
+    "ch3_04": [
+      { "key": "vid_greek_mainland_ruins", "mediaType": "video" },
+      { "key": "img_linear_b_tablet", "mediaType": "image", "subjectCaption": "Linear B Tablet from Pylos — The Tripod Confirmation (1953)" },
+      { "key": "vid_museum_artifacts", "mediaType": "video", "videoStartSec": 5 },
+      { "key": "vid_london_1930s", "mediaType": "video", "videoStartSec": 4 }
+    ],
+    "ch3_05": [
+      { "key": "img_linear_a_tablet", "mediaType": "image", "subjectCaption": "Linear A — The Unbroken Parent Script" },
+      { "key": "vid_minoan_fresco_palace", "mediaType": "video", "videoStartSec": 5 }
+    ],
+    "ch4_01": [
+      { "key": "vid_clay_tablet_writing", "mediaType": "video", "videoStartSec": 2 },
+      { "key": "vid_crete_landscape", "mediaType": "video", "videoStartSec": 2 },
+      { "key": "vid_minoan_fresco_palace", "mediaType": "video", "videoStartSec": 1 }
+    ],
+    "ch4_02": [
+      {
+        "key": "3d_linear_a_stats",
+        "mediaType": "3d",
+        "threeDScene": "3d_force_comparison",
+        "threeDProps": {
+          "eraLabel": "THE LINEAR A CORPUS",
+          "title": "A Scarce Surviving Record",
+          "items": [
+            { "label": "Linear A Inscriptions", "value": 1400, "unit": "objects", "color": "#d4a853" },
+            { "label": "Total Sign Tokens", "value": 7400, "unit": "signs", "color": "#b87333" },
+            { "label": "Distinct Signs", "value": 300, "unit": "glyphs", "color": "#5b8fa8" },
+            { "label": "Hagia Triada Share", "value": 50, "unit": "%", "color": "#8c6d46" }
+          ]
+        }
+      },
+      { "key": "vid_archaeology_dig", "mediaType": "video", "videoStartSec": 3 },
+      { "key": "vid_museum_artifacts", "mediaType": "video", "videoStartSec": 2 }
+    ],
+    "ch4_03": [
+      { "key": "vid_knossos_ruins", "mediaType": "video", "videoStartSec": 1 },
+      { "key": "vid_aegean_sea", "mediaType": "video" },
+      { "key": "vid_fire_destruction", "mediaType": "video" },
+      { "key": "vid_greek_mainland_ruins", "mediaType": "video", "videoStartSec": 4 }
+    ],
+    "ch4_04": [
+      { "key": "vid_archaeology_dig", "mediaType": "video", "videoStartSec": 6 },
+      { "key": "img_linear_a_tablet", "mediaType": "image", "subjectCaption": "Minoan Linear A Inscription — Still Undeciphered" },
+      { "key": "vid_aegean_sea", "mediaType": "video", "videoStartSec": 5 }
+    ],
+    "ch5_01": [
+      { "key": "vid_british_india_1920s", "mediaType": "video" },
+      { "key": "img_indus_seal", "mediaType": "image", "subjectCaption": "Harappan Unicorn Seal — Indus Valley Civilization" },
+      { "key": "img_john_marshall", "mediaType": "image", "subjectCaption": "Sir John Marshall (1876–1958), Archaeological Survey of India" },
+      { "key": "vid_indus_mohenjo_daro", "mediaType": "video", "videoStartSec": 2 }
+    ],
+    "ch5_02": [
+      {
+        "key": "3d_map_indus_basin",
+        "mediaType": "3d",
+        "threeDScene": "3d_tactical_map",
+        "threeDProps": {
+          "eraLabel": "MATURE HARAPPAN — C. 2600–1900 BC",
+          "title": "Cities of the Indus Basin",
+          "subtitle": "Planned brick cities across Pakistan and north-west India",
+          "oceanTheme": false,
+          "pins": [
+            { "name": "HARAPPA", "x": 1.2, "z": -1.8, "highlight": true },
+            { "name": "MOHENJO-DARO", "x": -1.2, "z": -0.2, "highlight": true },
+            { "name": "DHOLAVIRA", "x": -0.6, "z": 1.6, "highlight": true },
+            { "name": "LOTHAL", "x": 0.9, "z": 2.1 }
+          ],
+          "routes": [
+            { "from": [1.2, -1.8], "to": [-1.2, -0.2], "color": "#d4a853" },
+            { "from": [-1.2, -0.2], "to": [-0.6, 1.6], "color": "#d4a853" },
+            { "from": [-0.6, 1.6], "to": [0.9, 2.1], "color": "#d4a853" }
+          ]
+        }
+      },
+      { "key": "vid_harappa_brick_city", "mediaType": "video" },
+      { "key": "vid_indus_mohenjo_daro", "mediaType": "video", "videoStartSec": 5 },
+      { "key": "img_indus_seal", "mediaType": "image", "subjectCaption": "Average Indus Inscription: ~5 Signs, Read Right to Left" }
+    ],
+    "ch5_03": [
+      { "key": "vid_ancient_trade_ship", "mediaType": "video" },
+      {
+        "key": "3d_map_meluhha_trade",
+        "mediaType": "3d",
+        "threeDScene": "3d_tactical_map",
+        "threeDProps": {
+          "eraLabel": "C. 2300 BC — MARITIME TRADE",
+          "title": "From Meluhha to Agade",
+          "subtitle": "Sea lanes linking the Indus Valley, Magan, Dilmun, and Akkad",
+          "oceanTheme": true,
+          "pins": [
+            { "name": "AGADE", "x": -3.2, "z": -1.1, "highlight": true },
+            { "name": "DILMUN", "x": -1.1, "z": 0.4 },
+            { "name": "MAGAN", "x": 0.8, "z": 1.0 },
+            { "name": "MELUHHA (INDUS)", "x": 3.4, "z": 0.3, "highlight": true }
+          ],
+          "routes": [
+            { "from": [3.4, 0.3], "to": [0.8, 1.0], "color": "#d4a853" },
+            { "from": [0.8, 1.0], "to": [-1.1, 0.4], "color": "#d4a853" },
+            { "from": [-1.1, 0.4], "to": [-3.2, -1.1], "color": "#d4a853" }
+          ]
+        }
+      },
+      {
+        "key": "3d_sargon_quote",
+        "mediaType": "3d",
+        "threeDScene": "3d_document_artifact",
+        "threeDProps": {
+          "eraLabel": "SARGON OF AKKAD — C. 2300 BC",
+          "title": "Royal Inscription (RIME 2.01.01.11)",
+          "documentQuote": "The boats of Meluhha, the boats of Magan, and the boats of Dilmun at the quay of Agade he tied up."
+        }
+      },
+      { "key": "vid_babylon_mesopotamia", "mediaType": "video", "videoStartSec": 3 }
+    ],
+    "ch5_04": [
+      { "key": "vid_gujarat_ruins", "mediaType": "video" },
+      { "key": "img_dholavira_signboard", "mediaType": "image", "subjectCaption": "The Dholavira Signboard — Ten White Gypsum Signs (37 cm Tall)" },
+      { "key": "vid_harappa_brick_city", "mediaType": "video", "videoStartSec": 4 }
+    ],
+    "ch6_01": [
+      { "key": "vid_university_lecture", "mediaType": "video", "videoStartSec": 1 },
+      { "key": "vid_indus_mohenjo_daro", "mediaType": "video", "videoStartSec": 6 },
+      { "key": "vid_museum_artifacts", "mediaType": "video", "videoStartSec": 4 }
+    ],
+    "ch6_02": [
+      {
+        "key": "3d_indus_debate_chart",
+        "mediaType": "3d",
+        "threeDScene": "3d_force_comparison",
+        "threeDProps": {
+          "eraLabel": "2004 VS 2009 — THE INDUS DEBATE",
+          "title": "Script Metrics & Scale",
+          "items": [
+            { "label": "Inscribed Objects", "value": 5000, "unit": "seals/tags", "color": "#d4a853" },
+            { "label": "Mahadevan Signs", "value": 419, "unit": "distinct", "color": "#5b8fa8" },
+            { "label": "Avg Inscription", "value": 5, "unit": "signs", "color": "#b87333" },
+            { "label": "Dholavira Signboard", "value": 10, "unit": "signs", "color": "#8c6d46" }
+          ]
+        }
+      },
+      { "key": "vid_university_lecture", "mediaType": "video", "videoStartSec": 5 },
+      { "key": "vid_library_research", "mediaType": "video", "videoStartSec": 4 }
+    ],
+    "ch6_03": [
+      { "key": "vid_tamil_nadu_temple", "mediaType": "video" },
+      { "key": "vid_library_research", "mediaType": "video", "videoStartSec": 1 },
+      { "key": "vid_harappa_brick_city", "mediaType": "video", "videoStartSec": 2 },
+      { "key": "vid_tamil_nadu_temple", "mediaType": "video", "videoStartSec": 5 }
+    ],
+    "ch6_04": [
+      { "key": "img_rosetta_stone", "mediaType": "image", "subjectCaption": "The Rosetta Stone — The Bilingual Key to Egyptian" },
+      { "key": "vid_egypt_hieroglyphs", "mediaType": "video", "videoStartSec": 5 },
+      {
+        "key": "3d_stalin_prize_quote",
+        "mediaType": "3d",
+        "threeDScene": "3d_document_artifact",
+        "threeDProps": {
+          "eraLabel": "TAMIL NADU — JANUARY 2025 ($1,000,000 PRIZE)",
+          "title": "M. K. Stalin, Chief Minister of Tamil Nadu",
+          "documentQuote": "It remains a mystery even after 100 years."
+        }
+      },
+      { "key": "vid_indus_mohenjo_daro", "mediaType": "video", "videoStartSec": 3 }
+    ],
+    "ch7_01": [
+      { "key": "vid_hittite_hattusa", "mediaType": "video", "videoStartSec": 2 },
+      { "key": "vid_clay_tablet_writing", "mediaType": "video", "videoStartSec": 5 },
+      {
+        "key": "3d_hittite_quote",
+        "mediaType": "3d",
+        "threeDScene": "3d_document_artifact",
+        "threeDProps": {
+          "eraLabel": "BEDRICH HROZNY — 1915–1917",
+          "title": "The Hittite Breakthrough",
+          "documentQuote": "nu NINDA-an ezzatteni, watar-ma ekutteni — now you will eat bread, and drink water."
+        }
+      }
+    ],
+    "ch7_02": [
+      {
+        "key": "3d_timeline_decipherment",
+        "mediaType": "3d",
+        "threeDScene": "3d_timeline_corridor",
+        "threeDProps": {
+          "eraLabel": "A CENTURY OF CODEBREAKING",
+          "title": "What Cracked — And What Did Not",
+          "events": [
+            { "year": "1900", "title": "Evans Digs Knossos" },
+            { "year": "1915", "title": "Hrozny Reads Hittite" },
+            { "year": "1924", "title": "Indus Civilization Announced" },
+            { "year": "1952", "title": "Ventris Cracks Linear B" },
+            { "year": "2025", "title": "Linear A & Indus Still Silent" }
+          ]
+        }
+      },
+      { "key": "vid_hittite_hattusa", "mediaType": "video", "videoStartSec": 5 },
+      { "key": "vid_babylon_mesopotamia", "mediaType": "video", "videoStartSec": 2 },
+      { "key": "vid_archaeology_dig", "mediaType": "video", "videoStartSec": 1 }
+    ],
+    "ch7_03": [
+      { "key": "vid_archaeology_dig", "mediaType": "video", "videoStartSec": 4 },
+      { "key": "vid_crete_landscape", "mediaType": "video", "videoStartSec": 5 },
+      { "key": "vid_indus_mohenjo_daro", "mediaType": "video", "videoStartSec": 1 }
+    ],
+    "epi_01": [
+      { "key": "vid_phaistos_crete", "mediaType": "video" },
+      { "key": "img_phaistos_disc", "mediaType": "image", "subjectCaption": "The Phaistos Disc (c. 1850–1600 BC) — Heraklion Archaeological Museum" },
+      { "key": "vid_phaistos_crete", "mediaType": "video", "videoStartSec": 4 }
+    ],
+    "epi_02": [
+      { "key": "vid_clay_pottery_stamping", "mediaType": "video" },
+      { "key": "vid_clay_pottery_stamping", "mediaType": "video", "videoStartSec": 5 },
+      { "key": "img_phaistos_disc", "mediaType": "image", "subjectCaption": "45 Stamped Signs, ~241 Impressions — One Unique Disc" },
+      { "key": "vid_museum_artifacts", "mediaType": "video", "videoStartSec": 1 }
+    ],
+    "epi_03": [
+      { "key": "vid_fire_destruction", "mediaType": "video", "videoStartSec": 3 },
+      { "key": "vid_aegean_sea", "mediaType": "video", "videoStartSec": 2 },
+      { "key": "vid_knossos_ruins", "mediaType": "video", "videoStartSec": 6 },
+      { "key": "vid_crete_landscape", "mediaType": "video", "videoStartSec": 1 }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "title": "The Empire That Was Erased From History | The Hittites",
+  "channel": "History Unfolded",
+  "beats": [
+    {
+      "id": "hook_01",
+      "section": "Hook",
+      "caption": "",
+      "pauseAfter": 0.9,
+      "swell": true,
+      "text": "On the wall of the United Nations headquarters in New York hangs a copper copy of a clay tablet. It records a peace agreement promising friendship, an end to war, and the return of refugees. Diplomats walk past it every day. It was signed more than three thousand years ago, and one of the two powers that signed it was so completely forgotten that, two centuries ago, historians were not sure it had ever really existed."
+    },
+    {
+      "id": "hook_02",
+      "section": "Hook",
+      "caption": "",
+      "titleCard": "The Empire That Was Erased From History",
+      "pauseAfter": 1.8,
+      "swell": true,
+      "text": "Its people called their land Hatti. We call them the Hittites. This is how a great empire disappeared from history, and how it was found again."
+    },
+    {
+      "id": "name_01",
+      "section": "A Name Without a Past",
+      "caption": "19th century",
+      "mapOverlay": "near_east_1800s",
+      "pauseAfter": 0.9,
+      "text": "For most of the last two thousand years, the Hittites survived only as a name. The Bible mentions them among the peoples of Canaan, and tells of Uriah the Hittite, a soldier in King David's army. Nothing else seemed to remain. Some scholars treated them as a minor tribe."
+    },
+    {
+      "id": "name_02",
+      "section": "A Name Without a Past",
+      "caption": "Boğazköy, 1834",
+      "pauseAfter": 0.9,
+      "text": "In 1834, a French traveller named Charles Texier reached a small village called Boğazköy in central Turkey. On the hills above it he found enormous stone walls, gateways carved with lions, and the ruins of a city far larger than anything the local history could explain. He did not know whose city it was."
+    },
+    {
+      "id": "name_03",
+      "section": "A Name Without a Past",
+      "caption": "1880",
+      "mapOverlay": "anatolia_syria_dots_1880",
+      "pauseAfter": 1.6,
+      "text": "In 1880, the British scholar Archibald Sayce made a bold claim. These scattered ruins and strange carvings across Anatolia and Syria, he argued, were the remains of a single forgotten empire: the Hittites. Many of his colleagues were not convinced."
+    },
+    {
+      "id": "archive_01",
+      "section": "The Archive",
+      "caption": "Hattusa, 1906",
+      "pauseAfter": 0.9,
+      "text": "The answer came out of the ground. In 1906, a German expedition led by Hugo Winckler began digging at Boğazköy and uncovered a royal archive of more than ten thousand clay tablets. Some were written in Akkadian, the diplomatic language of the ancient Near East, which scholars could already read. Among them was a copy of a peace treaty with Egypt, a treaty already known from an Egyptian temple wall. The ruins were Hattusa, capital of the Hittite Empire."
+    },
+    {
+      "id": "archive_02",
+      "section": "The Archive",
+      "caption": "1915",
+      "pauseAfter": 1.6,
+      "text": "But most of the tablets were written in a language no one understood. In 1915, a Czech scholar named Bedřich Hrozný, working on copies while serving in the Austrian army during the First World War, noticed a familiar sign for bread. Next to it was a word that looked like \"watar.\" He realised the sentence meant, now you will eat bread and drink water. The Hittite language was Indo-European, a distant relative of English, German, Greek and Sanskrit, and the oldest member of that family ever written down. A silent civilisation could finally speak."
+    },
+    {
+      "id": "rise_01",
+      "section": "Rise of Hatti",
+      "caption": "c. 1650 BCE · 1595 BCE",
+      "mapOverlay": "hatti_1650_1595",
+      "pauseAfter": 0.9,
+      "text": "What those tablets revealed was an empire that rose from the dry highlands of central Anatolia around 1650 BCE. An early king, Hattusili the First, made Hattusa his capital. His grandson, Mursili the First, led an army hundreds of miles south and in 1595 BCE sacked Babylon, the most famous city in the world. Then he came home and was murdered by his own brother-in-law."
+    },
+    {
+      "id": "rise_02",
+      "section": "Rise of Hatti",
+      "caption": "",
+      "pauseAfter": 1.6,
+      "text": "That murder set a pattern. For generations, Hittite princes killed each other for the throne, until a king named Telipinu wrote down rules for who should inherit the crown. The kingdom survived its own family, but only just."
+    },
+    {
+      "id": "great_king_01",
+      "section": "The Great King",
+      "caption": "Suppiluliuma I, c. 1350 BCE",
+      "mapOverlay": "hittite_height_1350",
+      "pauseAfter": 0.9,
+      "text": "Around 1350 BCE, a king named Suppiluliuma the First turned Hatti into a great power. He conquered northern Syria and stood as an equal to Egypt, Babylon and Assyria. And then, according to an account written by his son, a letter arrived from Egypt."
+    },
+    {
+      "id": "great_king_02",
+      "section": "The Great King",
+      "caption": "",
+      "pauseAfter": 1.6,
+      "text": "It came from a pharaoh's widow, most likely the widow of Tutankhamun. Her husband was dead, she wrote, and she had no son. She asked Suppiluliuma to send one of his sons to become her husband, and king of Egypt. Suppiluliuma suspected a trick and sent an envoy to check. Only after months of delay did he send his son, Prince Zannanza. The prince died on the journey. The Hittites believed the Egyptians had killed him, and war followed."
+    },
+    {
+      "id": "plague_01",
+      "section": "Plague",
+      "caption": "c. 1320 BCE",
+      "pauseAfter": 1.6,
+      "swell": true,
+      "text": "The war brought something worse back with it. Prisoners taken in Egyptian territory carried a plague into the Hittite lands. It raged for about twenty years. It killed Suppiluliuma himself, and then his heir. His younger son, Mursili the Second, inherited a dying kingdom and wrote prayers to the gods begging them to end the plague. In them he searched for the reason, and blamed his own father for breaking a sacred oath. Those prayers are among the most personal words to survive from the Bronze Age: a king asking why his people were dying."
+    },
+    {
+      "id": "kadesh_01",
+      "section": "Kadesh",
+      "caption": "Kadesh, 1274 BCE",
+      "mapOverlay": "kadesh_1274",
+      "pauseAfter": 1.6,
+      "swell": true,
+      "text": "Two generations later, the rivalry with Egypt reached its peak. In 1274 BCE, near the city of Kadesh in what is now western Syria, the Hittite king Muwatalli the Second met the young pharaoh Ramesses the Second. Ramesses' own account says that, on the march, his soldiers captured two local men who told him the Hittite army was far away to the north. It was a lie planted by the Hittites. Their army was hidden just behind the city. Thousands of chariots clashed on the plain beside the Orontes River, in one of the largest chariot battles ever recorded. The Hittites nearly destroyed the Egyptian army in a surprise attack, but Ramesses held on. Neither side won outright. Ramesses went home and carved his victory onto temple walls across Egypt. The Hittites kept control of Kadesh."
+    },
+    {
+      "id": "peace_01",
+      "section": "The First Peace",
+      "caption": "c. 1259 BCE",
+      "pauseAfter": 0.9,
+      "text": "About fifteen years later, around 1259 BCE, the new Hittite king Hattusili the Third and Ramesses chose peace. Their treaty promised brotherhood, mutual defence, and the safe return of people who fled from one kingdom to the other. One version was carved in hieroglyphs at Karnak. The other was written on clay at Hattusa. Hattusili's queen, Puduhepa, wrote to Ramesses herself and placed her own seal beside her husband's. A Hittite princess later travelled to Egypt to marry the pharaoh. For the rest of the empire's life, the two old enemies never fought again."
+    },
+    {
+      "id": "peace_02",
+      "section": "The First Peace",
+      "caption": "",
+      "pauseAfter": 1.6,
+      "text": "The tablets also correct a popular myth. Many older books claimed the Hittites held a secret monopoly on iron, and that this explained their power. In fact, iron was still rare and precious. When an Assyrian king asked for some, Hattusili the Third replied that good iron was not available in his storehouse at that moment, and sent a single iron blade instead. The Hittites worked iron early, but their strength came from chariots, diplomacy and a disciplined state."
+    },
+    {
+      "id": "collapse_01",
+      "section": "Collapse",
+      "caption": "c. 1200 BCE",
+      "mapOverlay": "collapse_1200",
+      "pauseAfter": 0.9,
+      "swell": true,
+      "text": "Peace with Egypt did not save the Hittites. In the decades around 1200 BCE, the whole eastern Mediterranean began to fail at once. Tree rings from Anatolia point to years of severe drought. Hittite letters from this period ask allied cities to send ships loaded with grain, and Egyptian records say Pharaoh Merneptah sent grain to keep the Hittite lands alive. Raiders from the sea, known to the Egyptians as the Sea Peoples, attacked coastal cities. Trade routes collapsed. Rival members of the royal family fought again."
+    },
+    {
+      "id": "collapse_02",
+      "section": "Collapse",
+      "caption": "",
+      "pauseAfter": 1.6,
+      "text": "Some time after 1200 BCE, Hattusa was abandoned. Archaeologists believe much of its population, and perhaps its court, had already left before parts of the city burned. The last known king, Suppiluliuma the Second, simply disappears from the record. After about four and a half centuries as an empire, Hatti was gone."
+    },
+    {
+      "id": "forgotten_01",
+      "section": "Forgotten",
+      "caption": "12th – 8th century BCE",
+      "pauseAfter": 1.6,
+      "text": "Small kingdoms in Syria kept the Hittite name and some of its traditions for a few more centuries. These were the Hittites the Bible remembered. Then they too were conquered, and the name faded into a line of scripture. The language stopped being spoken. The clay tablets lay under the hills of Boğazköy for more than three thousand years."
+    },
+    {
+      "id": "found_01",
+      "section": "Found Again",
+      "caption": "Hattusa, Today",
+      "pauseAfter": 1.6,
+      "text": "Today Hattusa is a UNESCO World Heritage Site. Visitors walk through the Lion Gate and climb to the rock sanctuary of Yazılıkaya, where a procession of gods is still carved into the stone. And the empire that historians once doubted is now one of the best documented of the ancient world, because it kept its records on clay that could survive fire."
+    },
+    {
+      "id": "ending_01",
+      "section": "Ending",
+      "caption": "",
+      "pauseAfter": 20.0,
+      "outro": true,
+      "text": "The original tablet of the peace treaty, broken but readable, is kept in the archaeology museum in Istanbul. Its copper copy is still in New York, where nations come to argue about war and peace. The empire that signed it was forgotten for three thousand years. Its promise of peace now hangs where the nations of the world meet."
+    }
+  ]
+}

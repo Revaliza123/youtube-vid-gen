@@ -1,0 +1,326 @@
+{
+  "vid_hittite_hattusa": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_babylon_mesopotamia.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Pamukkale_-_Hierapolis_-_TURKEY.webm",
+    "author": "yasin ilcebay",
+    "license": "CC BY 3.0",
+    "title": "File:Pamukkale - Hierapolis - TURKEY.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_greek_mainland_ruins": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_greek_mainland_ruins.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Mycenae,_Greece.webm",
+    "author": "Le Monde en Vid\u00e9o",
+    "license": "CC BY 3.0",
+    "title": "File:Mycenae, Greece.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_museum_artifacts": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_museum_artifacts.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Archaeological_Museum_of_Ancient_Mycenae.webm",
+    "author": "Le Monde en Vid\u00e9o",
+    "license": "CC BY 3.0",
+    "title": "File:Archaeological Museum of Ancient Mycenae.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_fire_destruction": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_fire_destruction.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:California%E2%80%99s_Oak_Fire_Near_Yosemite_Spreads_Rapidly_(NESDIS_2022-07-28_2022_07_28_OakFireThreatensYosemite_UHD).webm",
+    "author": "NOAA",
+    "license": "Public domain",
+    "title": "File:California\u2019s Oak Fire Near Yosemite Spreads Rapidly (NESDIS 2022-07-28 2022 07 28 OakFireThreatensYosemite UHD).webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_ancient_trade_ship": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_ancient_trade_ship.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:LARGE_SAILING_SHIPS_AT_SEA,_4K_%E2%80%A2_ISOT_PURJELAIVAT_MERELL%C3%84.webm",
+    "author": "Kauko Helavuo",
+    "license": "CC BY 3.0",
+    "title": "File:LARGE SAILING SHIPS AT SEA, 4K \u2022 ISOT PURJELAIVAT MERELL\u00c4.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_aegean_sea": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_aegean_sea.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Let_the_sea_set_you_free.webm",
+    "author": "Myousry6666",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Let the sea set you free.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_babylon_mesopotamia": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_babylon_mesopotamia.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Pamukkale_-_Hierapolis_-_TURKEY.webm",
+    "author": "yasin ilcebay",
+    "license": "CC BY 3.0",
+    "title": "File:Pamukkale - Hierapolis - TURKEY.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_gujarat_ruins": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_gujarat_ruins.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Wide_Dry_Desert_Wash_at_Red_Rock_Canyon_NCA.webm",
+    "author": "Thomas Farley",
+    "license": "CC0",
+    "title": "File:A Wide Dry Desert Wash at Red Rock Canyon NCA.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_minoan_fresco_palace": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_minoan_fresco_palace.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:DELPHI_ARCHAEOLOGICAL_SITE_,_Greece.webm",
+    "author": "Le Monde en Vid\u00e9o",
+    "license": "CC BY 3.0",
+    "title": "File:DELPHI ARCHAEOLOGICAL SITE , Greece.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_oxford_museum": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_oxford_museum.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Ephesus_Ancient_City_-_Celsus_Library_4K.webm",
+    "author": "yasin ilcebay",
+    "license": "CC BY 3.0",
+    "title": "File:Ephesus Ancient City - Celsus Library 4K.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_egypt_hieroglyphs": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_egypt_hieroglyphs.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Nile-River2.ogv",
+    "author": "Faris El-Gwely",
+    "license": "CC BY-SA 3.0",
+    "title": "File:Nile-River2.ogv",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_phaistos_crete": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_phaistos_crete.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Treasury_of_Atreus_,_Greece.webm",
+    "author": "Le Monde en Vid\u00e9o",
+    "license": "CC BY 3.0",
+    "title": "File:Treasury of Atreus , Greece.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_crete_landscape": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_crete_landscape.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Kereksur_is_a_bronze_age_artifact.webm",
+    "author": "Alexandr frolov",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Kereksur is a bronze age artifact.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "img_linear_b_tablet": {
+    "mediaType": "image",
+    "file": "assets/images/wm_img_linear_b_tablet.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Category:Linear_B_tablets",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC / Public Domain",
+    "title": "Linear B clay tablet from the Palace of Nestor at Pylos",
+    "platform": "Local"
+  },
+  "vid_archaeology_dig": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Knossos_F64-2X.webm",
+    "author": "Roweromaniak",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Knossos F64-2X.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_clay_tablet_writing": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_clay_pottery_stamping.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Pottery_on_porters_wheel.webm",
+    "author": "Alvin Ategyeka",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Pottery on porters wheel.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_indus_mohenjo_daro": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_indus_mohenjo_daro.mp4",
+    "url": "https://commons.wikimedia.org/",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC / Public Domain",
+    "title": "Mohenjo-daro Indus Valley ruins (Wikimedia Commons)",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_raf_ww2": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_raf_ww2.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Armstrong-Whitworth_A.W.27_Ensign_1937-38.webm",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "title": "File:Armstrong-Whitworth A.W.27 Ensign 1937-38.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_brooklyn_1940s": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_brooklyn_1940s.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Coney_Island_Hot_Dogs_(1940).webm",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "title": "File:Coney Island Hot Dogs (1940).webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "img_linear_a_tablet": {
+    "mediaType": "image",
+    "file": "assets/images/wm_img_linear_a_tablet.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Minoan_Linear_A,_Crete,_AMH,_145099.jpg",
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Minoan Linear A, Crete, AMH, 145099.jpg",
+    "platform": "Wikimedia Commons"
+  },
+  "img_john_marshall": {
+    "mediaType": "image",
+    "file": "assets/images/wm_img_john_marshall.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Inscription_on_the_base_of_the_image_of_Manibhadra_at_Pawaya.jpg",
+    "author": "John Marshall (archaeologist) (1876\u20131958)",
+    "license": "Public domain",
+    "title": "File:Inscription on the base of the image of Manibhadra at Pawaya.jpg",
+    "platform": "Wikimedia Commons"
+  },
+  "img_arthur_evans": {
+    "mediaType": "image",
+    "file": "assets/images/wm_img_arthur_evans.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Sir_John_Evans,_bust_of_Sir_Isaac_Newton,_Lord_Kelvin,_R.B._Wellcome_V0027884.jpg",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC BY 4.0",
+    "title": "File:Sir John Evans, bust of Sir Isaac Newton, Lord Kelvin, R.B. Wellcome V0027884.jpg",
+    "platform": "Wikimedia Commons"
+  },
+  "img_rosetta_stone": {
+    "mediaType": "image",
+    "file": "assets/images/wm_img_rosetta_stone.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:British_Museum_2024-10-03m.jpg",
+    "author": "Djehouty",
+    "license": "CC BY-SA 4.0",
+    "title": "File:British Museum 2024-10-03m.jpg",
+    "platform": "Wikimedia Commons"
+  },
+  "img_phaistos_disc": {
+    "mediaType": "image",
+    "file": "assets/images/wm_img_phaistos_disc.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Phaistos_Disc_-_side_A_(top),_side_B_(bottom).jpg",
+    "author": "C messier, crop and composite image by Bammesk",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Phaistos Disc - side A (top), side B (bottom).jpg",
+    "platform": "Wikimedia Commons"
+  },
+  "vid_university_lecture": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_university_lecture.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Judaica_Reading_Room_in_the_National_Library_of_Israel_1.ogv",
+    "author": "JHistory",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Judaica Reading Room in the National Library of Israel 1.ogv",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_architecture_drafting": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_library_research.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Bringing_books_back_to_life_-_In_the_conservation_studio_-_British_Library.webm",
+    "author": "British Library",
+    "license": "CC BY 3.0",
+    "title": "File:Bringing books back to life - In the conservation studio - British Library.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_tamil_nadu_temple": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_tamil_nadu_temple.mp4",
+    "url": "https://archive.org/details/kalingattuparani-epic-indian-music-farya",
+    "author": "Humanity",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "title": "Kalingattuparani - Epic Indian Music",
+    "platform": "Internet Archive"
+  },
+  "img_dholavira_signboard": {
+    "mediaType": "image",
+    "file": "assets/images/wm_img_dholavira_signboard.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Famous_for_the_%22Dholavira_Signboard%22,_as_well_as_copper_tablets,_bronze_implements_and_objects_of_stone,_terracotta_and_faience,_the_site_offers_an_insightful_look_into_coastal_route_to_the_Indus_Valley_Cities.jpg",
+    "author": "SpeakingArch",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Famous for the \"Dholavira Signboard\", as well as copper tablets, bronze implements and objects of stone, terracotta and faience, the site offers an insightful look into coastal route to the Indus Valley Cities.jpg",
+    "platform": "Wikimedia Commons"
+  },
+  "img_indus_seal": {
+    "mediaType": "image",
+    "file": "assets/images/wm_img_indus_seal.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:The_%22Proto-Shiva%22_Pashupati_Seal,_Mohenjodaro,_2700-_2000_BCE,_Indus_Valley_Civilisation,_National_Museum,_Delhi.jpg",
+    "author": "SpeakingArch",
+    "license": "CC BY-SA 4.0",
+    "title": "File:The \"Proto-Shiva\" Pashupati Seal, Mohenjodaro, 2700- 2000 BCE, Indus Valley Civilisation, National Museum, Delhi.jpg",
+    "platform": "Wikimedia Commons"
+  },
+  "vid_british_india_1920s": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_british_india_1920s.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Ahmedabad_-_India%27s_First_World_Heritage_City.webm",
+    "author": "Incredible India",
+    "license": "CC BY 3.0",
+    "title": "File:Ahmedabad - India's First World Heritage City.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_knossos_ruins": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Knossos_F64-2X.webm",
+    "author": "Roweromaniak",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Knossos F64-2X.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_library_research": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_library_research.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Bringing_books_back_to_life_-_In_the_conservation_studio_-_British_Library.webm",
+    "author": "British Library",
+    "license": "CC BY 3.0",
+    "title": "File:Bringing books back to life - In the conservation studio - British Library.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_harappa_brick_city": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_harappa_brick_city.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Delhi_(1910).webm",
+    "author": "BFI",
+    "license": "Public domain",
+    "title": "File:Ruins of Delhi (1910).webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_bbc_radio_1950s": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_bbc_radio_1950s.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Birth_of_Radio_Broadcasting_(Part_2)-_Dutch_Radio_Pioneers_Hanso_Idzerda_and_Jan_Corver.webm",
+    "author": "Nederlands Instituut voor Beeld en Geluid",
+    "license": "CC BY 3.0",
+    "title": "File:The Birth of Radio Broadcasting (Part 2)- Dutch Radio Pioneers Hanso Idzerda and Jan Corver.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_london_1930s": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_library_research.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Bringing_books_back_to_life_-_In_the_conservation_studio_-_British_Library.webm",
+    "author": "British Library",
+    "license": "CC BY 3.0",
+    "title": "File:Bringing books back to life - In the conservation studio - British Library.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_clay_pottery_stamping": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_clay_pottery_stamping.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Pottery_on_porters_wheel.webm",
+    "author": "Alvin Ategyeka",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Pottery on porters wheel.webm",
+    "platform": "Wikimedia Commons Video"
+  }
+}

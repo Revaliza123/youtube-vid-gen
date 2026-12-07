@@ -1,0 +1,938 @@
+{
+  "assets": {
+    "vid_mycenae_ruins": {
+      "mediaType": "video",
+      "query": "Mycenae, Greece.webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 18,
+      "startOffsetSec": 24,
+      "description": "Ancient Mycenae citadel ruins, Greece (4K documentary footage)"
+    },
+    "vid_mycenae_museum": {
+      "mediaType": "video",
+      "query": "Archaeological Museum of Ancient Mycenae.webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 16,
+      "startOffsetSec": 24,
+      "description": "Bronze Age artifacts at the Archaeological Museum of Ancient Mycenae"
+    },
+    "vid_treasury_atreus": {
+      "mediaType": "video",
+      "query": "Treasury of Atreus , Greece.webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 16,
+      "startOffsetSec": 24,
+      "description": "Mycenaean Treasury of Atreus stonework, Greece"
+    },
+    "vid_hattusa_ruins": {
+      "mediaType": "video",
+      "query": "HATTU\u015eA\u015e ANT\u0130K KENT\u0130 \u00c7ORUM",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 18,
+      "startOffsetSec": 45,
+      "description": "Hattusa Hittite capital ruins in Anatolia, Turkey"
+    },
+    "vid_delphi_ruins": {
+      "mediaType": "video",
+      "query": "DELPHI ARCHAEOLOGICAL SITE , Greece.webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 18,
+      "startOffsetSec": 24,
+      "description": "Ancient Greek archaeological ruins in mountain terrain"
+    },
+    "vid_anatolia_ruins": {
+      "mediaType": "video",
+      "query": "Pamukkale - Hierapolis - TURKEY.webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 18,
+      "startOffsetSec": 5,
+      "description": "Ancient Anatolian stone ruins in Turkey"
+    },
+    "vid_ephesus_ruins": {
+      "mediaType": "video",
+      "query": "Ephesus Ancient City - Celsus Library 4K.webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 16,
+      "startOffsetSec": 4,
+      "description": "Ancient eastern Mediterranean city ruins"
+    },
+    "vid_sailing_ships": {
+      "mediaType": "video",
+      "query": "LARGE SAILING SHIPS AT SEA, 4K",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 18,
+      "startOffsetSec": 6,
+      "description": "Wooden sailing vessels crossing open sea"
+    },
+    "vid_shipwreck_dive": {
+      "mediaType": "video",
+      "query": "Diving my first shipwreck in the Virgin Islands",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 16,
+      "startOffsetSec": 10,
+      "description": "Underwater shipwreck dive footage"
+    },
+    "vid_smithy_forge": {
+      "mediaType": "video",
+      "query": "Smithy- steel forging (2).webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 18,
+      "startOffsetSec": 3,
+      "description": "Glowing furnace and hand metal forging"
+    },
+    "vid_levant_coast": {
+      "mediaType": "video",
+      "query": "Let the sea set you free.webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 16,
+      "startOffsetSec": 3,
+      "description": "Open Mediterranean sea and coastal horizon"
+    },
+    "vid_nile_river": {
+      "mediaType": "video",
+      "query": "Nile-River2.ogv",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 16,
+      "startOffsetSec": 2,
+      "description": "The Nile River in Egypt"
+    },
+    "vid_drought_desert": {
+      "mediaType": "video",
+      "query": "A Wide Dry Desert Wash at Red Rock Canyon",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 16,
+      "startOffsetSec": 3,
+      "description": "Parched arid desert landscape symbolizing prolonged drought"
+    },
+    "vid_fire_flames": {
+      "mediaType": "video",
+      "query": "California\u2019s Oak Fire Near Yosemite Spreads Rapidly",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 14,
+      "startOffsetSec": 2,
+      "description": "Raging flames and smoke symbolizing burning Bronze Age cities"
+    },
+    "vid_galilee_sea": {
+      "mediaType": "video",
+      "query": "Sea of Galilee Boat Ride.webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 16,
+      "startOffsetSec": 4,
+      "description": "Sea of Galilee water and shore"
+    },
+    "vid_bronze_site": {
+      "mediaType": "video",
+      "query": "Kereksur is a bronze age artifact.webm",
+      "sources": [
+        "wikimedia_video"
+      ],
+      "clipDurationSec": 16,
+      "startOffsetSec": 2,
+      "description": "Bronze Age stone monument site"
+    },
+    "img_amarna_letter": {
+      "mediaType": "image",
+      "localFile": "assets/images/wm_amarna_letter.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Category:Amarna_letters",
+      "author": "Wikimedia Commons contributor",
+      "license": "CC / Public Domain",
+      "description": "Amarna diplomatic cuneiform clay tablet"
+    },
+    "img_uluburun_ingots": {
+      "mediaType": "image",
+      "localFile": "assets/images/wm_uluburun_ingots.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Category:Uluburun_shipwreck",
+      "author": "Wikimedia Commons contributor",
+      "license": "CC / Public Domain",
+      "description": "Uluburun oxhide copper ingots, Bodrum Museum"
+    },
+    "img_merneptah_stele": {
+      "mediaType": "image",
+      "localFile": "assets/images/wm_merneptah_stele.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Merneptah_Stele.jpg",
+      "author": "Wikimedia Commons contributor",
+      "license": "CC / Public Domain",
+      "description": "Merneptah Stele, Egyptian Museum Cairo"
+    },
+    "img_linear_b": {
+      "mediaType": "image",
+      "localFile": "assets/images/wm_linear_b_pylos.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Category:Linear_B_tablets",
+      "author": "Wikimedia Commons contributor",
+      "license": "CC / Public Domain",
+      "description": "Linear B clay tablet from the Palace of Nestor at Pylos"
+    },
+    "img_medinet_habu_battle": {
+      "mediaType": "image",
+      "localFile": "assets/images/wm_medinet_habu_sea_battle.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III.jpg",
+      "author": "Wikimedia Commons contributor",
+      "license": "CC / Public Domain",
+      "description": "Medinet Habu naval battle relief of Ramesses III against the Sea Peoples"
+    },
+    "img_homer_bust": {
+      "mediaType": "image",
+      "localFile": "assets/images/wm_homer_bust.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Homer_British_Museum.jpg",
+      "author": "British Museum / Wikimedia Commons",
+      "license": "Public Domain",
+      "description": "Marble bust of Homer, British Museum"
+    },
+    "img_kadesh_treaty": {
+      "mediaType": "image",
+      "localFile": "assets/images/wm_istanbul_treaty_tablet.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Treaty_of_Kadesh.jpg",
+      "author": "Istanbul Archaeology Museum / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "description": "Egyptian-Hittite Peace Treaty of Kadesh clay tablet"
+    }
+  },
+  "beatShots": {
+    "cold_open_01": [
+      {
+        "key": "vid_levant_coast",
+        "mediaType": "video"
+      },
+      {
+        "key": "3d_ugarit_letter",
+        "mediaType": "3d",
+        "threeDScene": "3d_document_artifact",
+        "threeDProps": {
+          "eraLabel": "UGARIT, c. 1185 BC",
+          "title": "King Ammurapi's Desperate Letter",
+          "documentQuote": "The enemy ships have come; my cities were burned, and they did evil things in my country."
+        }
+      },
+      {
+        "key": "vid_smithy_forge",
+        "mediaType": "video",
+        "videoStartSec": 6
+      },
+      {
+        "key": "vid_sailing_ships",
+        "mediaType": "video"
+      }
+    ],
+    "cold_open_02": [
+      {
+        "key": "3d_seven_ships",
+        "mediaType": "3d",
+        "threeDScene": "3d_naval_fleet",
+        "threeDProps": {
+          "eraLabel": "EASTERN MEDITERRANEAN",
+          "title": "Seven Ships of the Enemy",
+          "subtitle": "Unidentified raiders striking the undefended coast of Ugarit",
+          "shipCount": 7,
+          "seaState": "choppy"
+        }
+      },
+      {
+        "key": "vid_smithy_forge",
+        "mediaType": "video",
+        "videoStartSec": 6
+      }
+    ],
+    "cold_open_03": [
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "vid_ephesus_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "vid_nile_river",
+        "mediaType": "video"
+      },
+      {
+        "key": "3d_collapse_overview",
+        "mediaType": "3d",
+        "threeDScene": "3d_tactical_map",
+        "threeDProps": {
+          "eraLabel": "c. 1200 - 1150 BC",
+          "title": "The Late Bronze Age Collapse",
+          "subtitle": "An interconnected world of great empires shattered within decades",
+          "oceanTheme": true,
+          "pins": [
+            {
+              "name": "MYCENAE",
+              "x": -3.1,
+              "z": -0.6
+            },
+            {
+              "name": "HATTUSA",
+              "x": 0.2,
+              "z": -1.5,
+              "highlight": true
+            },
+            {
+              "name": "UGARIT",
+              "x": 1.6,
+              "z": -0.2,
+              "highlight": true
+            },
+            {
+              "name": "EGYPT",
+              "x": 0.6,
+              "z": 2.0
+            },
+            {
+              "name": "BABYLON",
+              "x": 3.5,
+              "z": 0.9
+            }
+          ],
+          "routes": [
+            {
+              "from": [
+                -3.1,
+                -0.6
+              ],
+              "to": [
+                1.6,
+                -0.2
+              ],
+              "color": "#d4a853"
+            },
+            {
+              "from": [
+                0.2,
+                -1.5
+              ],
+              "to": [
+                1.6,
+                -0.2
+              ],
+              "color": "#d4a853"
+            },
+            {
+              "from": [
+                0.6,
+                2.0
+              ],
+              "to": [
+                1.6,
+                -0.2
+              ],
+              "color": "#e05a3a"
+            }
+          ]
+        }
+      }
+    ],
+    "club_01": [
+      {
+        "key": "vid_nile_river",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "vid_ephesus_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video",
+        "videoStartSec": 6
+      }
+    ],
+    "club_02": [
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video"
+      },
+      {
+        "key": "img_amarna_letter",
+        "mediaType": "image",
+        "subjectCaption": "Amarna Diplomatic Tablet (Akkadian Cuneiform)"
+      },
+      {
+        "key": "3d_amarna_tablet",
+        "mediaType": "3d",
+        "threeDScene": "3d_document_artifact",
+        "threeDProps": {
+          "eraLabel": "AMARNA ARCHIVE, 1887",
+          "title": "The Diplomatic Mail of Pharaohs",
+          "documentQuote": "Speak to my brother, the Great King: may peace be with your houses, your chariots, and your lands."
+        }
+      }
+    ],
+    "club_03": [
+      {
+        "key": "vid_bronze_site",
+        "mediaType": "video",
+        "videoStartSec": 4
+      },
+      {
+        "key": "vid_ephesus_ruins",
+        "mediaType": "video"
+      },
+      {
+        "key": "img_kadesh_treaty",
+        "mediaType": "image",
+        "subjectCaption": "Treaty of Kadesh, Istanbul Archaeology Museum"
+      },
+      {
+        "key": "vid_sailing_ships",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_levant_coast",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_nile_river",
+        "mediaType": "video"
+      }
+    ],
+    "bronze_01": [
+      {
+        "key": "vid_smithy_forge",
+        "mediaType": "video"
+      },
+      {
+        "key": "3d_bronze_recipe",
+        "mediaType": "3d",
+        "threeDScene": "3d_force_comparison",
+        "threeDProps": {
+          "eraLabel": "STRATEGIC METALLURGY",
+          "title": "The Recipe for Bronze",
+          "subtitle": "Every great empire depended on long-distance maritime trade for copper and rare tin",
+          "items": [
+            {
+              "label": "Copper (Cyprus)",
+              "value": 90,
+              "unit": "%",
+              "color": "#c86d3b"
+            },
+            {
+              "label": "Rare Tin (Central Asia)",
+              "value": 10,
+              "unit": "%",
+              "color": "#8ea2b5"
+            }
+          ]
+        }
+      },
+      {
+        "key": "vid_sailing_ships",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_levant_coast",
+        "mediaType": "video"
+      }
+    ],
+    "bronze_02": [
+      {
+        "key": "vid_shipwreck_dive",
+        "mediaType": "video"
+      },
+      {
+        "key": "img_uluburun_ingots",
+        "mediaType": "image",
+        "subjectCaption": "Uluburun Oxhide Copper Ingots (c. 1300 BC)"
+      },
+      {
+        "key": "vid_bronze_site",
+        "mediaType": "video",
+        "videoStartSec": 4
+      },
+      {
+        "key": "vid_sailing_ships",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_bronze_site",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_levant_coast",
+        "mediaType": "video"
+      },
+      {
+        "key": "3d_uluburun_routes",
+        "mediaType": "3d",
+        "threeDScene": "3d_tactical_map",
+        "threeDProps": {
+          "eraLabel": "ULUBURUN WRECK, c. 1300 BC",
+          "title": "A Globalized Bronze Network",
+          "subtitle": "10 tons of copper, 1 ton of tin, glass, ivory, and Baltic amber on one vessel",
+          "oceanTheme": true,
+          "pins": [
+            {
+              "name": "CYPRUS (COPPER)",
+              "x": 1.0,
+              "z": 0.4,
+              "highlight": true
+            },
+            {
+              "name": "ULUBURUN WRECK",
+              "x": -0.2,
+              "z": -0.3,
+              "highlight": true
+            },
+            {
+              "name": "AEGEAN PORTS",
+              "x": -2.8,
+              "z": -0.5
+            },
+            {
+              "name": "TIN ROUTES (EAST)",
+              "x": 3.8,
+              "z": -0.8
+            }
+          ],
+          "routes": [
+            {
+              "from": [
+                3.8,
+                -0.8
+              ],
+              "to": [
+                1.0,
+                0.4
+              ],
+              "color": "#8ea2b5"
+            },
+            {
+              "from": [
+                1.0,
+                0.4
+              ],
+              "to": [
+                -0.2,
+                -0.3
+              ],
+              "color": "#c86d3b"
+            },
+            {
+              "from": [
+                -0.2,
+                -0.3
+              ],
+              "to": [
+                -2.8,
+                -0.5
+              ],
+              "color": "#d4a853"
+            }
+          ]
+        }
+      }
+    ],
+    "storm_01": [
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "vid_drought_desert",
+        "mediaType": "video"
+      },
+      {
+        "key": "img_merneptah_stele",
+        "mediaType": "image",
+        "subjectCaption": "Merneptah Stele, Egyptian Museum Cairo"
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video"
+      }
+    ],
+    "storm_02": [
+      {
+        "key": "vid_nile_river",
+        "mediaType": "video"
+      },
+      {
+        "key": "3d_raiders_fleet",
+        "mediaType": "3d",
+        "threeDScene": "3d_naval_fleet",
+        "threeDProps": {
+          "eraLabel": "c. 1208 BC",
+          "title": "Peoples of the Sea",
+          "subtitle": "Sherden, Shekelesh, Lukka, Ekwesh, and Teresh appear in Egyptian records",
+          "shipCount": 6,
+          "seaState": "storm"
+        }
+      }
+    ],
+    "storm_03": [
+      {
+        "key": "vid_smithy_forge",
+        "mediaType": "video",
+        "videoStartSec": 6
+      },
+      {
+        "key": "vid_bronze_site",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "img_linear_b",
+        "mediaType": "image",
+        "subjectCaption": "Linear B Clay Tablet Baked by Palace Fires at Pylos"
+      },
+      {
+        "key": "vid_ephesus_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video",
+        "videoStartSec": 6
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "3d_collapse_timeline",
+        "mediaType": "3d",
+        "threeDScene": "3d_timeline_corridor",
+        "threeDProps": {
+          "eraLabel": "WAVE OF DESTRUCTION",
+          "title": "Cities Falling in Sequence",
+          "events": [
+            {
+              "year": "c. 1208 BC",
+              "title": "Merneptah Repels Raiders"
+            },
+            {
+              "year": "c. 1185 BC",
+              "title": "Ugarit & Emar Burn"
+            },
+            {
+              "year": "c. 1180 BC",
+              "title": "Pylos & Hattusa Fall"
+            },
+            {
+              "year": "c. 1177 BC",
+              "title": "Battle of the Delta"
+            }
+          ]
+        }
+      }
+    ],
+    "sea_peoples_01": [
+      {
+        "key": "vid_nile_river",
+        "mediaType": "video"
+      },
+      {
+        "key": "img_medinet_habu_battle",
+        "mediaType": "image",
+        "subjectCaption": "Medinet Habu Relief, Ramesses III (c. 1177 BC)"
+      },
+      {
+        "key": "vid_levant_coast",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_sailing_ships",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video"
+      }
+    ],
+    "sea_peoples_02": [
+      {
+        "key": "vid_drought_desert",
+        "mediaType": "video"
+      },
+      {
+        "key": "3d_delta_battle",
+        "mediaType": "3d",
+        "threeDScene": "3d_naval_fleet",
+        "threeDProps": {
+          "eraLabel": "NILE DELTA, c. 1177 BC",
+          "title": "Trap at the Mouths of the Nile",
+          "subtitle": "Ramesses III ambushes the Sea Peoples fleet along the Egyptian coast",
+          "shipCount": 7,
+          "seaState": "choppy"
+        }
+      },
+      {
+        "key": "img_medinet_habu_battle",
+        "mediaType": "image",
+        "subjectCaption": "Oldest Known Depiction of a Naval Battle"
+      },
+      {
+        "key": "vid_sailing_ships",
+        "mediaType": "video"
+      }
+    ],
+    "sea_peoples_03": [
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_levant_coast",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_ephesus_ruins",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_bronze_site",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_bronze_site",
+        "mediaType": "video",
+        "videoStartSec": 0
+      }
+    ],
+    "perfect_storm_01": [
+      {
+        "key": "vid_galilee_sea",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_drought_desert",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      }
+    ],
+    "perfect_storm_02": [
+      {
+        "key": "vid_smithy_forge",
+        "mediaType": "video",
+        "videoStartSec": 6
+      },
+      {
+        "key": "vid_smithy_forge",
+        "mediaType": "video"
+      },
+      {
+        "key": "3d_systems_collapse",
+        "mediaType": "3d",
+        "threeDScene": "3d_tactical_map",
+        "threeDProps": {
+          "eraLabel": "SYSTEMS COLLAPSE",
+          "title": "A Perfect Storm Across Three Continents",
+          "subtitle": "Drought -> Famine -> Migration -> War -> Severed Trade Web",
+          "oceanTheme": true,
+          "pins": [
+            {
+              "name": "DROUGHT",
+              "x": 1.5,
+              "z": 0.5,
+              "highlight": true
+            },
+            {
+              "name": "EARTHQUAKES",
+              "x": -1.8,
+              "z": -0.4,
+              "highlight": true
+            },
+            {
+              "name": "TRADE SEVERED",
+              "x": 0.0,
+              "z": -0.9,
+              "highlight": true
+            },
+            {
+              "name": "FAMINE",
+              "x": 0.4,
+              "z": -1.7
+            }
+          ],
+          "routes": [
+            {
+              "from": [
+                1.5,
+                0.5
+              ],
+              "to": [
+                0.4,
+                -1.7
+              ],
+              "color": "#e05a3a"
+            },
+            {
+              "from": [
+                -1.8,
+                -0.4
+              ],
+              "to": [
+                0.0,
+                -0.9
+              ],
+              "color": "#e05a3a"
+            },
+            {
+              "from": [
+                0.0,
+                -0.9
+              ],
+              "to": [
+                1.5,
+                0.5
+              ],
+              "color": "#d4a853"
+            }
+          ]
+        }
+      },
+      {
+        "key": "vid_sailing_ships",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_ephesus_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      }
+    ],
+    "dark_age_01": [
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video",
+        "videoStartSec": 6
+      },
+      {
+        "key": "img_linear_b",
+        "mediaType": "image",
+        "subjectCaption": "Linear B Script \u2014 Lost for Four Centuries"
+      },
+      {
+        "key": "img_homer_bust",
+        "mediaType": "image",
+        "subjectCaption": "Homer (Artistic Depiction, British Museum)"
+      },
+      {
+        "key": "vid_bronze_site",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "vid_nile_river",
+        "mediaType": "video"
+      }
+    ],
+    "dark_age_02": [
+      {
+        "key": "vid_smithy_forge",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_levant_coast",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_sailing_ships",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_ephesus_ruins",
+        "mediaType": "video"
+      },
+      {
+        "key": "3d_iron_age_dawn",
+        "mediaType": "3d",
+        "threeDScene": "3d_timeline_corridor",
+        "threeDProps": {
+          "eraLabel": "AFTER THE ASHES",
+          "title": "Birth of the Iron Age",
+          "events": [
+            {
+              "year": "c. 1150 BC",
+              "title": "Iron Replaces Bronze"
+            },
+            {
+              "year": "c. 1050 BC",
+              "title": "Phoenician Alphabet"
+            },
+            {
+              "year": "c. 900 BC",
+              "title": "Neo-Assyrian Rise"
+            },
+            {
+              "year": "c. 800 BC",
+              "title": "Greek Renaissance"
+            }
+          ]
+        }
+      }
+    ],
+    "closing_01": [
+      {
+        "key": "vid_levant_coast",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_sailing_ships",
+        "mediaType": "video"
+      },
+      {
+        "key": "vid_ephesus_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video",
+        "videoStartSec": 0
+      },
+      {
+        "key": "vid_anatolia_ruins",
+        "mediaType": "video"
+      }
+    ]
+  }
+}

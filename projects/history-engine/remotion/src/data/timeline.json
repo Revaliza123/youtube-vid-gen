@@ -1,0 +1,2658 @@
+{
+  "title": "The Bronze Age Writing No One Can Read",
+  "channel": "History Unfolded",
+  "language": "en",
+  "grade": "sepia_classic",
+  "totalDuration": 795.2,
+  "beats": [
+    {
+      "id": "cold_01",
+      "section": "Cold Open: Two Silences",
+      "caption": "KNOSSOS, CRETE \u2014 SPRING 1900",
+      "swell": false,
+      "startTime": 0.25,
+      "endTime": 25.59,
+      "duration": 25.34,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "Crete.",
+          "start": 0.25,
+          "end": 0.45
+        },
+        {
+          "text": "The spring of 1900.",
+          "start": 0.45,
+          "end": 1.25
+        },
+        {
+          "text": "On a hill outside the harbour town of Candia, an Englishman named Arthur Evans pays a crew of local workmen to dig into a mound of earth and burnt rubble.",
+          "start": 1.25,
+          "end": 7.25
+        },
+        {
+          "text": "Within days, they hit walls.",
+          "start": 7.25,
+          "end": 8.25
+        },
+        {
+          "text": "Within weeks, they hit something better.",
+          "start": 8.25,
+          "end": 9.45
+        },
+        {
+          "text": "Clay tablets.",
+          "start": 9.45,
+          "end": 9.85
+        },
+        {
+          "text": "In the end, thousands of them.",
+          "start": 9.85,
+          "end": 11.05
+        },
+        {
+          "text": "Baked hard by the fire that destroyed the building, and covered in tiny, careful signs.",
+          "start": 11.05,
+          "end": 14.05
+        }
+      ]
+    },
+    {
+      "id": "cold_02",
+      "section": "Cold Open: Two Silences",
+      "caption": "INDUS VALLEY \u2014 4,100 KM EAST",
+      "swell": false,
+      "startTime": 26.49,
+      "endTime": 43.05,
+      "duration": 16.56,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "More than four thousand kilometres to the east, a quarter of a century later, the world learns of an even older civilization.",
+          "start": 26.49,
+          "end": 30.89
+        },
+        {
+          "text": "Brick cities laid out on a grid.",
+          "start": 30.89,
+          "end": 32.29
+        },
+        {
+          "text": "Covered drains.",
+          "start": 32.29,
+          "end": 32.69
+        },
+        {
+          "text": "And thousands of small stone seals, each carved with an animal and a short line of symbols.",
+          "start": 32.69,
+          "end": 36.09
+        }
+      ]
+    },
+    {
+      "id": "cold_03",
+      "section": "Cold Open: Two Silences",
+      "caption": "",
+      "swell": true,
+      "startTime": 43.95,
+      "endTime": 67.95,
+      "duration": 24.0,
+      "pauseAfter": 1.4,
+      "sentences": [
+        {
+          "text": "Two civilizations.",
+          "start": 43.95,
+          "end": 44.35
+        },
+        {
+          "text": "Two systems of signs.",
+          "start": 44.35,
+          "end": 45.15
+        },
+        {
+          "text": "We can read the Egyptians.",
+          "start": 45.15,
+          "end": 46.15
+        },
+        {
+          "text": "We can read the Babylonians.",
+          "start": 46.15,
+          "end": 47.15
+        },
+        {
+          "text": "We can even read the Hittites, whose language was forgotten for three thousand years.",
+          "start": 47.15,
+          "end": 49.95
+        },
+        {
+          "text": "But the Minoans of Crete and the people of the Indus are still silent.",
+          "start": 49.95,
+          "end": 52.75
+        },
+        {
+          "text": "This is the story of the codebreakers who tried to make them speak.",
+          "start": 52.75,
+          "end": 55.35
+        },
+        {
+          "text": "Of one script that finally broke.",
+          "start": 55.35,
+          "end": 56.55
+        },
+        {
+          "text": "And of the others that never have.",
+          "start": 56.55,
+          "end": 57.95
+        }
+      ]
+    },
+    {
+      "id": "ch1_01",
+      "section": "I \u2014 The Palace of Signs",
+      "caption": "KNOSSOS, CRETE \u2014 1900",
+      "swell": false,
+      "startTime": 69.35,
+      "endTime": 94.0,
+      "duration": 24.65,
+      "pauseAfter": 0.8,
+      "sentences": [
+        {
+          "text": "Arthur Evans was rich, stubborn and brilliant, the keeper of the Ashmolean Museum in Oxford.",
+          "start": 69.35,
+          "end": 72.35
+        },
+        {
+          "text": "He had first come to Crete chasing small engraved seal stones, convinced they carried a forgotten script.",
+          "start": 72.35,
+          "end": 75.75
+        },
+        {
+          "text": "At Knossos he found far more than seals.",
+          "start": 75.75,
+          "end": 77.35
+        },
+        {
+          "text": "He found a palace of staggering size, a maze of corridors and storerooms that he linked to the legend of King Minos.",
+          "start": 77.35,
+          "end": 81.75
+        },
+        {
+          "text": "So he named its builders the Minoans.",
+          "start": 81.75,
+          "end": 83.15
+        }
+      ]
+    },
+    {
+      "id": "ch1_02",
+      "section": "I \u2014 The Palace of Signs",
+      "caption": "CRETE \u2014 THREE SCRIPTS",
+      "swell": false,
+      "startTime": 94.8,
+      "endTime": 113.16,
+      "duration": 18.36,
+      "pauseAfter": 0.8,
+      "sentences": [
+        {
+          "text": "And the Minoans, it turned out, had written in more than one way.",
+          "start": 94.8,
+          "end": 97.4
+        },
+        {
+          "text": "First came a script of little pictures, now called Cretan hieroglyphs.",
+          "start": 97.4,
+          "end": 99.6
+        },
+        {
+          "text": "Then a script of simple strokes scratched into clay, which Evans called Linear.",
+          "start": 99.6,
+          "end": 102.2
+        },
+        {
+          "text": "And there were two of them.",
+          "start": 102.2,
+          "end": 103.4
+        },
+        {
+          "text": "The older he named Linear A.",
+          "start": 103.4,
+          "end": 104.6
+        },
+        {
+          "text": "The younger, Linear B.",
+          "start": 104.6,
+          "end": 105.4
+        }
+      ]
+    },
+    {
+      "id": "ch1_03",
+      "section": "I \u2014 The Palace of Signs",
+      "caption": "",
+      "swell": true,
+      "startTime": 113.96,
+      "endTime": 133.18,
+      "duration": 19.22,
+      "pauseAfter": 1.3,
+      "sentences": [
+        {
+          "text": "Evans copied the signs, sorted them and counted them.",
+          "start": 113.96,
+          "end": 115.76
+        },
+        {
+          "text": "He was sure the language behind them was not Greek, but something native to Crete, something no one alive had ever spoken.",
+          "start": 115.76,
+          "end": 120.16
+        },
+        {
+          "text": "For four decades, the man who had found the tablets could not read a single word of them.",
+          "start": 120.16,
+          "end": 123.76
+        },
+        {
+          "text": "He died in 1941, with the code unbroken.",
+          "start": 123.76,
+          "end": 125.36
+        }
+      ]
+    },
+    {
+      "id": "ch2_01",
+      "section": "II \u2014 The Woman with 180,000 Cards",
+      "caption": "BROOKLYN, NEW YORK \u2014 1940s",
+      "swell": false,
+      "startTime": 134.48,
+      "endTime": 160.02,
+      "duration": 25.54,
+      "pauseAfter": 0.8,
+      "sentences": [
+        {
+          "text": "In Brooklyn, New York, a classics teacher named Alice Kober attacked the problem from the other end.",
+          "start": 134.48,
+          "end": 137.88
+        },
+        {
+          "text": "No guessing.",
+          "start": 137.88,
+          "end": 138.28
+        },
+        {
+          "text": "No favourite theories.",
+          "start": 138.28,
+          "end": 138.88
+        },
+        {
+          "text": "Just patterns.",
+          "start": 138.88,
+          "end": 139.28
+        },
+        {
+          "text": "Paper was scarce after the Second World War, so she made her own index cards from scraps.",
+          "start": 139.28,
+          "end": 142.68
+        },
+        {
+          "text": "By hand, she logged every sign of Linear B, in every word, in every position.",
+          "start": 142.68,
+          "end": 145.68
+        },
+        {
+          "text": "Over the years, the cards grew to about one hundred and eighty thousand.",
+          "start": 145.68,
+          "end": 148.28
+        }
+      ]
+    },
+    {
+      "id": "ch2_02",
+      "section": "II \u2014 The Woman with 180,000 Cards",
+      "caption": "",
+      "swell": true,
+      "startTime": 160.82,
+      "endTime": 185.73,
+      "duration": 24.91,
+      "pauseAfter": 1.2,
+      "sentences": [
+        {
+          "text": "And the patterns came.",
+          "start": 160.82,
+          "end": 161.62
+        },
+        {
+          "text": "Kober noticed that some words appeared in sets of three, sharing a beginning but changing at the end.",
+          "start": 161.62,
+          "end": 165.22
+        },
+        {
+          "text": "Changing endings are the fingerprint of an inflected language, like Latin.",
+          "start": 165.22,
+          "end": 167.42
+        },
+        {
+          "text": "Or Greek.",
+          "start": 167.42,
+          "end": 167.82
+        },
+        {
+          "text": "Without knowing the sound of a single sign, she had shown which signs were linked.",
+          "start": 167.82,
+          "end": 170.82
+        },
+        {
+          "text": "In May 1950, Alice Kober died.",
+          "start": 170.82,
+          "end": 172.02
+        },
+        {
+          "text": "She was forty-three.",
+          "start": 172.02,
+          "end": 172.62
+        },
+        {
+          "text": "Two years later, someone would finish what she had started.",
+          "start": 172.62,
+          "end": 174.62
+        }
+      ]
+    },
+    {
+      "id": "ch3_01",
+      "section": "III \u2014 The Architect's Gamble",
+      "caption": "LONDON \u2014 1936",
+      "swell": false,
+      "startTime": 186.93,
+      "endTime": 212.49,
+      "duration": 25.56,
+      "pauseAfter": 0.8,
+      "sentences": [
+        {
+          "text": "Back in 1936, at an exhibition in London, the eighty-five-year-old Evans had spoken about the Minoan tablets to a party of schoolboys.",
+          "start": 186.93,
+          "end": 191.33
+        },
+        {
+          "text": "One of them was fourteen.",
+          "start": 191.33,
+          "end": 192.33
+        },
+        {
+          "text": "His name was Michael Ventris.",
+          "start": 192.33,
+          "end": 193.33
+        },
+        {
+          "text": "He left with a single idea.",
+          "start": 193.33,
+          "end": 194.53
+        },
+        {
+          "text": "He would read them.",
+          "start": 194.53,
+          "end": 195.33
+        },
+        {
+          "text": "Ventris became an architect, not a scholar.",
+          "start": 195.33,
+          "end": 196.73
+        },
+        {
+          "text": "In the Second World War he flew as a navigator with the Royal Air Force.",
+          "start": 196.73,
+          "end": 199.73
+        },
+        {
+          "text": "But he kept coming back to the tablets.",
+          "start": 199.73,
+          "end": 201.33
+        }
+      ]
+    },
+    {
+      "id": "ch3_02",
+      "section": "III \u2014 The Architect's Gamble",
+      "caption": "THE SYLLABARY GRID \u2014 1952",
+      "swell": false,
+      "startTime": 213.29,
+      "endTime": 247.08,
+      "duration": 33.79,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "His weapon was a grid.",
+          "start": 213.29,
+          "end": 214.29
+        },
+        {
+          "text": "Down one side, unknown consonants.",
+          "start": 214.29,
+          "end": 215.29
+        },
+        {
+          "text": "Across the top, unknown vowels.",
+          "start": 215.29,
+          "end": 216.29
+        },
+        {
+          "text": "Each sign went into a box, and Kober's patterns decided which signs shared a sound.",
+          "start": 216.29,
+          "end": 219.29
+        },
+        {
+          "text": "He sent his working notes to a small circle of scholars.",
+          "start": 219.29,
+          "end": 221.49
+        },
+        {
+          "text": "And like Evans, he expected the language to be anything but Greek.",
+          "start": 221.49,
+          "end": 223.89
+        },
+        {
+          "text": "Then, in 1952, he tested a few Cretan place names in the grid.",
+          "start": 223.89,
+          "end": 226.49
+        },
+        {
+          "text": "Knossos.",
+          "start": 226.49,
+          "end": 226.69
+        },
+        {
+          "text": "Amnisos.",
+          "start": 226.69,
+          "end": 226.89
+        },
+        {
+          "text": "Tylissos.",
+          "start": 226.89,
+          "end": 227.09
+        },
+        {
+          "text": "They fitted.",
+          "start": 227.09,
+          "end": 227.49
+        },
+        {
+          "text": "And the other words that came out of the grid looked strangely familiar.",
+          "start": 227.49,
+          "end": 230.09
+        }
+      ]
+    },
+    {
+      "id": "ch3_03",
+      "section": "III \u2014 The Architect's Gamble",
+      "caption": "BBC RADIO \u2014 1 JULY 1952",
+      "swell": true,
+      "startTime": 247.98,
+      "endTime": 266.44,
+      "duration": 18.46,
+      "pauseAfter": 1.3,
+      "sentences": [
+        {
+          "text": "On the first of July 1952, Michael Ventris went on BBC radio.",
+          "start": 247.98,
+          "end": 250.38
+        },
+        {
+          "text": "He announced: the Knossos and Pylos tablets must, after all, be written in Greek \u2014 a difficult and archaic Greek, seeing that it is five hundred years older than Homer \u2014 but Greek nevertheless.",
+          "start": 250.38,
+          "end": 257.18
+        }
+      ]
+    },
+    {
+      "id": "ch3_04",
+      "section": "III \u2014 The Architect's Gamble",
+      "caption": "PYLOS, GREECE \u2014 1953",
+      "swell": false,
+      "startTime": 267.74,
+      "endTime": 294.21,
+      "duration": 26.47,
+      "pauseAfter": 1.0,
+      "sentences": [
+        {
+          "text": "Many experts doubted him.",
+          "start": 267.74,
+          "end": 268.54
+        },
+        {
+          "text": "Then a newly cleaned tablet from Pylos, on the Greek mainland, was read.",
+          "start": 268.54,
+          "end": 271.14
+        },
+        {
+          "text": "It showed pictures of three-legged cauldrons.",
+          "start": 271.14,
+          "end": 272.34
+        },
+        {
+          "text": "And beside them, spelled out with Ventris's values, the Greek word for tripod.",
+          "start": 272.34,
+          "end": 274.94
+        },
+        {
+          "text": "Ventris and the Cambridge scholar John Chadwick wrote the book that made it official.",
+          "start": 274.94,
+          "end": 277.74
+        },
+        {
+          "text": "But Ventris would not see it in print.",
+          "start": 277.74,
+          "end": 279.34
+        },
+        {
+          "text": "In September 1956 he died in a car crash.",
+          "start": 279.34,
+          "end": 281.14
+        },
+        {
+          "text": "He was thirty-four.",
+          "start": 281.14,
+          "end": 281.74
+        }
+      ]
+    },
+    {
+      "id": "ch3_05",
+      "section": "III \u2014 The Architect's Gamble",
+      "caption": "",
+      "swell": true,
+      "startTime": 295.21,
+      "endTime": 303.75,
+      "duration": 8.54,
+      "pauseAfter": 1.3,
+      "sentences": [
+        {
+          "text": "Linear B, though, had a parent.",
+          "start": 295.21,
+          "end": 296.41
+        },
+        {
+          "text": "And when scholars turned the same key in Linear A, the key turned.",
+          "start": 296.41,
+          "end": 299.01
+        },
+        {
+          "text": "But the door stayed shut.",
+          "start": 299.01,
+          "end": 300.01
+        }
+      ]
+    },
+    {
+      "id": "ch4_01",
+      "section": "IV \u2014 Reading Without Understanding",
+      "caption": "MINOAN CRETE \u2014 LINEAR A",
+      "swell": false,
+      "startTime": 305.05,
+      "endTime": 326.39,
+      "duration": 21.34,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "Here is the strange thing about Linear A.",
+          "start": 305.05,
+          "end": 306.65
+        },
+        {
+          "text": "We can read it out loud.",
+          "start": 306.65,
+          "end": 307.85
+        },
+        {
+          "text": "Linear B borrowed most of its signs from Linear A, so scholars assume many of them kept roughly the same sounds.",
+          "start": 307.85,
+          "end": 312.05
+        },
+        {
+          "text": "A Linear A tablet can be spelled out, syllable by syllable.",
+          "start": 312.05,
+          "end": 314.25
+        },
+        {
+          "text": "What comes out is not Greek.",
+          "start": 314.25,
+          "end": 315.45
+        },
+        {
+          "text": "It is a language no one recognizes, known simply as Minoan.",
+          "start": 315.45,
+          "end": 317.65
+        }
+      ]
+    },
+    {
+      "id": "ch4_02",
+      "section": "IV \u2014 Reading Without Understanding",
+      "caption": "HAGIA TRIADA, CRETE",
+      "swell": false,
+      "startTime": 327.29,
+      "endTime": 349.42,
+      "duration": 22.13,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "There is not much of it.",
+          "start": 327.29,
+          "end": 328.49
+        },
+        {
+          "text": "About fourteen hundred inscriptions, roughly seven thousand four hundred signs in all, many on broken tablets and short labels.",
+          "start": 328.49,
+          "end": 332.29
+        },
+        {
+          "text": "About half come from a single site, Hagia Triada in southern Crete.",
+          "start": 332.29,
+          "end": 334.69
+        },
+        {
+          "text": "A few words have given up their meaning from position alone.",
+          "start": 334.69,
+          "end": 336.89
+        },
+        {
+          "text": "At the foot of lists, right before a sum, comes the word ku-ro.",
+          "start": 336.89,
+          "end": 339.49
+        },
+        {
+          "text": "Total.",
+          "start": 339.49,
+          "end": 339.69
+        }
+      ]
+    },
+    {
+      "id": "ch4_03",
+      "section": "IV \u2014 Reading Without Understanding",
+      "caption": "CRETE \u2014 C. 1450 BC",
+      "swell": false,
+      "startTime": 350.32,
+      "endTime": 380.9,
+      "duration": 30.58,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "On stone offering tables from shrines across Crete, the same phrase appears again and again, a kind of prayer formula.",
+          "start": 350.32,
+          "end": 354.32
+        },
+        {
+          "text": "We can pronounce it.",
+          "start": 354.32,
+          "end": 355.12
+        },
+        {
+          "text": "We cannot translate it.",
+          "start": 355.12,
+          "end": 355.92
+        },
+        {
+          "text": "Is Minoan related to the languages of Anatolia?",
+          "start": 355.92,
+          "end": 357.52
+        },
+        {
+          "text": "To the Semitic languages of the Levant?",
+          "start": 357.52,
+          "end": 358.92
+        },
+        {
+          "text": "Scholars have argued for both.",
+          "start": 358.92,
+          "end": 359.92
+        },
+        {
+          "text": "No proposal has won.",
+          "start": 359.92,
+          "end": 360.72
+        },
+        {
+          "text": "Around 1450 BC, destruction swept through the palaces and villas of Crete.",
+          "start": 360.72,
+          "end": 363.12
+        },
+        {
+          "text": "Linear A disappeared from the record.",
+          "start": 363.12,
+          "end": 364.32
+        },
+        {
+          "text": "Linear B, writing Greek, took its place.",
+          "start": 364.32,
+          "end": 365.72
+        }
+      ]
+    },
+    {
+      "id": "ch4_04",
+      "section": "IV \u2014 Reading Without Understanding",
+      "caption": "KNOSSOS \u2014 2025",
+      "swell": true,
+      "startTime": 381.8,
+      "endTime": 403.06,
+      "duration": 21.26,
+      "pauseAfter": 1.3,
+      "sentences": [
+        {
+          "text": "Every new find adds a few more words.",
+          "start": 381.8,
+          "end": 383.4
+        },
+        {
+          "text": "In 2025, archaeologists published the longest Linear A text ever found: an ivory ring from a sceptre at Knossos, carved with one hundred and nineteen signs, probably listing offerings for a ceremony.",
+          "start": 383.4,
+          "end": 389.8
+        },
+        {
+          "text": "More text.",
+          "start": 389.8,
+          "end": 390.2
+        },
+        {
+          "text": "Still no meaning.",
+          "start": 390.2,
+          "end": 390.8
+        },
+        {
+          "text": "And far to the east lies a silence even deeper.",
+          "start": 390.8,
+          "end": 392.8
+        }
+      ]
+    },
+    {
+      "id": "ch5_01",
+      "section": "V \u2014 The Seals of Meluhha",
+      "caption": "PUNJAB \u2014 1875 TO 1924",
+      "swell": false,
+      "startTime": 404.36,
+      "endTime": 435.1,
+      "duration": 30.74,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "In 1875, the British general and archaeologist Alexander Cunningham published a drawing of a strange stone seal from Harappa, in the Punjab.",
+          "start": 404.36,
+          "end": 408.76
+        },
+        {
+          "text": "A bull, and above it, a row of unknown signs.",
+          "start": 408.76,
+          "end": 410.76
+        },
+        {
+          "text": "No one knew what it was.",
+          "start": 410.76,
+          "end": 411.96
+        },
+        {
+          "text": "Half a century later, they did.",
+          "start": 411.96,
+          "end": 413.16
+        },
+        {
+          "text": "In September 1924, John Marshall, head of the Archaeological Survey of India, announced in The Illustrated London News that digs at Harappa and Mohenjo-daro had uncovered an entire forgotten civilization.",
+          "start": 413.16,
+          "end": 419.16
+        }
+      ]
+    },
+    {
+      "id": "ch5_02",
+      "section": "V \u2014 The Seals of Meluhha",
+      "caption": "INDUS BASIN \u2014 C. 2600\u20131900 BC",
+      "swell": false,
+      "startTime": 436.0,
+      "endTime": 468.64,
+      "duration": 32.64,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "At its height, between about 2600 and 1900 BC, it spread across what is now Pakistan and north-west India.",
+          "start": 436.0,
+          "end": 439.8
+        },
+        {
+          "text": "Planned cities of baked brick.",
+          "start": 439.8,
+          "end": 440.8
+        },
+        {
+          "text": "Standard weights.",
+          "start": 440.8,
+          "end": 441.2
+        },
+        {
+          "text": "Drains under the streets.",
+          "start": 441.2,
+          "end": 442.0
+        },
+        {
+          "text": "And it wrote.",
+          "start": 442.0,
+          "end": 442.6
+        },
+        {
+          "text": "Around five thousand inscribed objects have been found, most of them small square seals of carved stone.",
+          "start": 442.6,
+          "end": 446.0
+        },
+        {
+          "text": "A bull with a single horn, an elephant, a tiger, and above it, a short row of signs, usually read from right to left.",
+          "start": 446.0,
+          "end": 450.8
+        },
+        {
+          "text": "The average inscription is about five signs long.",
+          "start": 450.8,
+          "end": 452.4
+        }
+      ]
+    },
+    {
+      "id": "ch5_03",
+      "section": "V \u2014 The Seals of Meluhha",
+      "caption": "MESOPOTAMIA \u2014 C. 2300 BC",
+      "swell": false,
+      "startTime": 469.54,
+      "endTime": 499.01,
+      "duration": 29.47,
+      "pauseAfter": 1.0,
+      "sentences": [
+        {
+          "text": "These seals travelled.",
+          "start": 469.54,
+          "end": 470.14
+        },
+        {
+          "text": "Indus objects turn up in the cities of Mesopotamia.",
+          "start": 470.14,
+          "end": 471.94
+        },
+        {
+          "text": "And Mesopotamian texts speak of a distant land called Meluhha, which most scholars identify with the Indus.",
+          "start": 471.94,
+          "end": 475.34
+        },
+        {
+          "text": "Around 2300 BC, Sargon of Akkad made this boast in stone: The boats of Meluhha, the boats of Magan, and the boats of Dilmun at the quay of Agade he tied up.",
+          "start": 475.34,
+          "end": 481.74
+        },
+        {
+          "text": "So the Mesopotamians knew these people.",
+          "start": 481.74,
+          "end": 482.94
+        },
+        {
+          "text": "They traded with them.",
+          "start": 482.94,
+          "end": 483.74
+        },
+        {
+          "text": "And never wrote down a word of their language for us.",
+          "start": 483.74,
+          "end": 485.94
+        }
+      ]
+    },
+    {
+      "id": "ch5_04",
+      "section": "V \u2014 The Seals of Meluhha",
+      "caption": "DHOLAVIRA, GUJARAT",
+      "swell": true,
+      "startTime": 500.01,
+      "endTime": 523.27,
+      "duration": 23.26,
+      "pauseAfter": 1.3,
+      "sentences": [
+        {
+          "text": "The longest Indus text is not on a seal at all.",
+          "start": 500.01,
+          "end": 502.21
+        },
+        {
+          "text": "At Dholavira, in Gujarat, excavators found ten signs made of white gypsum, each about thirty-seven centimetres tall, lying near the city's northern gate.",
+          "start": 502.21,
+          "end": 506.81
+        },
+        {
+          "text": "A signboard.",
+          "start": 506.81,
+          "end": 507.21
+        },
+        {
+          "text": "Perhaps the name of the city, or of its ruler, or of a god.",
+          "start": 507.21,
+          "end": 510.01
+        },
+        {
+          "text": "We simply do not know.",
+          "start": 510.01,
+          "end": 511.01
+        },
+        {
+          "text": "And some scholars began to ask a more dangerous question.",
+          "start": 511.01,
+          "end": 513.01
+        }
+      ]
+    },
+    {
+      "id": "ch6_01",
+      "section": "VI \u2014 Is It Even Writing?",
+      "caption": "THE GREAT DEBATE \u2014 2004",
+      "swell": false,
+      "startTime": 524.57,
+      "endTime": 547.25,
+      "duration": 22.68,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "In 2004, three researchers, Steve Farmer, Richard Sproat and Michael Witzel, published a paper with a blunt title: The Collapse of the Indus-Script Thesis.",
+          "start": 524.57,
+          "end": 529.37
+        },
+        {
+          "text": "The inscriptions, they argued, are too short, with too many signs that appear only once.",
+          "start": 529.37,
+          "end": 532.37
+        },
+        {
+          "text": "Maybe it was never writing at all.",
+          "start": 532.37,
+          "end": 533.77
+        },
+        {
+          "text": "Maybe it was a set of symbols, like heraldry or road signs.",
+          "start": 533.77,
+          "end": 536.17
+        }
+      ]
+    },
+    {
+      "id": "ch6_02",
+      "section": "VI \u2014 Is It Even Writing?",
+      "caption": "SCIENCE JOURNAL \u2014 2009",
+      "swell": true,
+      "startTime": 548.15,
+      "endTime": 570.01,
+      "duration": 21.86,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "The answer came back hard.",
+          "start": 548.15,
+          "end": 549.15
+        },
+        {
+          "text": "In 2009, a team led by Rajesh Rao published a study in the journal Science.",
+          "start": 549.15,
+          "end": 552.15
+        },
+        {
+          "text": "They measured how predictable each sign is from the one before it.",
+          "start": 552.15,
+          "end": 554.55
+        },
+        {
+          "text": "The Indus sequences, they found, behave much like known languages such as Sumerian and Sanskrit.",
+          "start": 554.55,
+          "end": 557.55
+        },
+        {
+          "text": "Their critics replied that this proves less than it seems.",
+          "start": 557.55,
+          "end": 559.55
+        },
+        {
+          "text": "The fight goes on.",
+          "start": 559.55,
+          "end": 560.35
+        }
+      ]
+    },
+    {
+      "id": "ch6_03",
+      "section": "VI \u2014 Is It Even Writing?",
+      "caption": "THE DRAVIDIAN HYPOTHESIS",
+      "swell": false,
+      "startTime": 570.91,
+      "endTime": 596.73,
+      "duration": 25.82,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "Meanwhile, the slow work continued.",
+          "start": 570.91,
+          "end": 571.91
+        },
+        {
+          "text": "In 1977, the Indian epigrapher Iravatham Mahadevan published a concordance listing four hundred and nineteen signs, so that any theory could be tested against the whole corpus.",
+          "start": 571.91,
+          "end": 577.31
+        },
+        {
+          "text": "He and the Finnish scholar Asko Parpola argued that the language was probably an early form of Dravidian, the family that includes Tamil.",
+          "start": 577.31,
+          "end": 581.91
+        },
+        {
+          "text": "It is the best-known theory.",
+          "start": 581.91,
+          "end": 582.91
+        },
+        {
+          "text": "It is not proof.",
+          "start": 582.91,
+          "end": 583.71
+        }
+      ]
+    },
+    {
+      "id": "ch6_04",
+      "section": "VI \u2014 Is It Even Writing?",
+      "caption": "TAMIL NADU \u2014 JANUARY 2025",
+      "swell": true,
+      "startTime": 597.63,
+      "endTime": 629.5,
+      "duration": 31.87,
+      "pauseAfter": 1.3,
+      "sentences": [
+        {
+          "text": "Because the Indus script lacks the one thing behind almost every great decipherment.",
+          "start": 597.63,
+          "end": 600.23
+        },
+        {
+          "text": "A bilingual: the same text written in a known language beside the unknown one.",
+          "start": 600.23,
+          "end": 603.03
+        },
+        {
+          "text": "Egyptian had the Rosetta Stone.",
+          "start": 603.03,
+          "end": 604.03
+        },
+        {
+          "text": "The Indus has nothing like it.",
+          "start": 604.03,
+          "end": 605.23
+        },
+        {
+          "text": "In January 2025, a century after Marshall's announcement, the Chief Minister of Tamil Nadu offered a prize of one million dollars to anyone who could decipher it.",
+          "start": 605.23,
+          "end": 610.63
+        },
+        {
+          "text": "As he put it: It remains a mystery even after one hundred years.",
+          "start": 610.63,
+          "end": 613.23
+        },
+        {
+          "text": "So far, no decipherment has convinced the specialists.",
+          "start": 613.23,
+          "end": 614.83
+        }
+      ]
+    },
+    {
+      "id": "ch7_01",
+      "section": "VII \u2014 What It Would Take",
+      "caption": "HATTUSA, ANATOLIA \u2014 1915",
+      "swell": false,
+      "startTime": 630.8,
+      "endTime": 654.46,
+      "duration": 23.66,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "So what would it take?",
+          "start": 630.8,
+          "end": 631.8
+        },
+        {
+          "text": "Look at the Hittites.",
+          "start": 631.8,
+          "end": 632.6
+        },
+        {
+          "text": "Their clay tablets turned up by the thousand at their capital, Hattusa.",
+          "start": 632.6,
+          "end": 635.0
+        },
+        {
+          "text": "They were written in cuneiform, a script scholars could already sound out.",
+          "start": 635.0,
+          "end": 637.4
+        },
+        {
+          "text": "And during the First World War, a Czech scholar named Bedrich Hrozny cracked the language from one short line: nu NINDA-an ezzatteni, watar-ma ekutteni \u2014 now you will eat bread, and drink water.",
+          "start": 637.4,
+          "end": 644.0
+        }
+      ]
+    },
+    {
+      "id": "ch7_02",
+      "section": "VII \u2014 What It Would Take",
+      "caption": "THE CODEBREAKER'S FORMULA",
+      "swell": false,
+      "startTime": 655.36,
+      "endTime": 686.73,
+      "duration": 31.37,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "The word for bread was written with a Sumerian sign he already knew.",
+          "start": 655.36,
+          "end": 657.96
+        },
+        {
+          "text": "And watar looked a lot like water.",
+          "start": 657.96,
+          "end": 659.36
+        },
+        {
+          "text": "Hittite turned out to be Indo-European, a distant cousin of English.",
+          "start": 659.36,
+          "end": 661.56
+        },
+        {
+          "text": "A known script, one guessable word, and plenty of text.",
+          "start": 661.56,
+          "end": 663.56
+        },
+        {
+          "text": "That was the key.",
+          "start": 663.56,
+          "end": 664.36
+        },
+        {
+          "text": "Linear A has a known script, but an unknown language and too little text.",
+          "start": 664.36,
+          "end": 667.16
+        },
+        {
+          "text": "The Indus has neither the sounds nor the language, and its texts are tiny.",
+          "start": 667.16,
+          "end": 669.96
+        },
+        {
+          "text": "Codebreakers need lots of text, a clue to the language, or a bilingual.",
+          "start": 669.96,
+          "end": 672.56
+        },
+        {
+          "text": "Right now, they have almost none of these.",
+          "start": 672.56,
+          "end": 674.16
+        }
+      ]
+    },
+    {
+      "id": "ch7_03",
+      "section": "VII \u2014 What It Would Take",
+      "caption": "",
+      "swell": true,
+      "startTime": 687.63,
+      "endTime": 710.67,
+      "duration": 23.04,
+      "pauseAfter": 1.3,
+      "sentences": [
+        {
+          "text": "But the ground is not finished with us.",
+          "start": 687.63,
+          "end": 689.23
+        },
+        {
+          "text": "Every season, new tablets and new seals come out of the earth.",
+          "start": 689.23,
+          "end": 691.63
+        },
+        {
+          "text": "Somewhere, perhaps in a trader's house in Mesopotamia or a shrine on Crete, a bilingual may be waiting.",
+          "start": 691.63,
+          "end": 695.23
+        },
+        {
+          "text": "Until then, two of the great civilizations of the Bronze Age remain what they have been for nearly four thousand years.",
+          "start": 695.23,
+          "end": 699.43
+        },
+        {
+          "text": "Visible.",
+          "start": 699.43,
+          "end": 699.63
+        },
+        {
+          "text": "Admired.",
+          "start": 699.63,
+          "end": 699.83
+        },
+        {
+          "text": "And silent.",
+          "start": 699.83,
+          "end": 700.23
+        }
+      ]
+    },
+    {
+      "id": "epi_01",
+      "section": "Epilogue \u2014 The Stamped Disc",
+      "caption": "PHAISTOS, CRETE \u2014 3 JULY 1908",
+      "swell": false,
+      "startTime": 711.97,
+      "endTime": 732.9,
+      "duration": 20.93,
+      "pauseAfter": 0.9,
+      "sentences": [
+        {
+          "text": "One last object.",
+          "start": 711.97,
+          "end": 712.57
+        },
+        {
+          "text": "On the third of July 1908, at the palace of Phaistos in southern Crete, the Italian archaeologist Luigi Pernier found a disc of fired clay, about sixteen centimetres across.",
+          "start": 712.57,
+          "end": 718.37
+        },
+        {
+          "text": "Both sides are covered with a spiral of signs: forty-five different symbols, about two hundred and forty in all.",
+          "start": 718.37,
+          "end": 722.17
+        }
+      ]
+    },
+    {
+      "id": "epi_02",
+      "section": "Epilogue \u2014 The Stamped Disc",
+      "caption": "",
+      "swell": true,
+      "startTime": 733.8,
+      "endTime": 759.96,
+      "duration": 26.16,
+      "pauseAfter": 1.2,
+      "sentences": [
+        {
+          "text": "They were not drawn.",
+          "start": 733.8,
+          "end": 734.6
+        },
+        {
+          "text": "They were stamped, each sign pressed into the soft clay with its own die, a kind of printing thousands of years before the printing press.",
+          "start": 734.6,
+          "end": 739.6
+        },
+        {
+          "text": "Someone made a whole set of stamps, at least forty-five of them.",
+          "start": 739.6,
+          "end": 742.0
+        },
+        {
+          "text": "You do not carve forty-five stamps to use them once.",
+          "start": 742.0,
+          "end": 744.0
+        },
+        {
+          "text": "Yet in more than a century of digging, not one other object stamped with those dies has ever been found.",
+          "start": 744.0,
+          "end": 748.0
+        },
+        {
+          "text": "One disc.",
+          "start": 748.0,
+          "end": 748.4
+        },
+        {
+          "text": "One message.",
+          "start": 748.4,
+          "end": 748.8
+        },
+        {
+          "text": "And no one on Earth can read it.",
+          "start": 748.8,
+          "end": 750.4
+        }
+      ]
+    },
+    {
+      "id": "epi_03",
+      "section": "Epilogue \u2014 The Stamped Disc",
+      "caption": "",
+      "swell": false,
+      "startTime": 761.16,
+      "endTime": 773.69,
+      "duration": 12.53,
+      "pauseAfter": 1.5,
+      "sentences": [
+        {
+          "text": "If you want to see how the world that made these scripts came crashing down, watch our episode on the Bronze Age Collapse next.",
+          "start": 761.16,
+          "end": 765.96
+        },
+        {
+          "text": "And for the one script that did conquer the world, the alphabet, there is a short on screen now.",
+          "start": 765.96,
+          "end": 769.76
+        }
+      ]
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.25,
+      "end": 0.45,
+      "text": "Crete."
+    },
+    {
+      "start": 0.45,
+      "end": 1.25,
+      "text": "The spring of 1900."
+    },
+    {
+      "start": 1.25,
+      "end": 3.05,
+      "text": "On a hill outside the\nharbour town of Candia,"
+    },
+    {
+      "start": 3.05,
+      "end": 6.05,
+      "text": "an Englishman named Arthur Evans pays\na crew of local workmen to dig into a"
+    },
+    {
+      "start": 6.05,
+      "end": 7.25,
+      "text": "mound of earth and burnt rubble."
+    },
+    {
+      "start": 7.25,
+      "end": 8.25,
+      "text": "Within days, they hit walls."
+    },
+    {
+      "start": 8.25,
+      "end": 9.45,
+      "text": "Within weeks, they hit something better."
+    },
+    {
+      "start": 9.45,
+      "end": 9.85,
+      "text": "Clay tablets."
+    },
+    {
+      "start": 9.85,
+      "end": 11.05,
+      "text": "In the end, thousands of them."
+    },
+    {
+      "start": 11.05,
+      "end": 12.85,
+      "text": "Baked hard by the fire\nthat destroyed the building,"
+    },
+    {
+      "start": 12.85,
+      "end": 14.05,
+      "text": "and covered in tiny, careful signs."
+    },
+    {
+      "start": 26.49,
+      "end": 28.09,
+      "text": "More than four thousand\nkilometres to the east,"
+    },
+    {
+      "start": 28.09,
+      "end": 30.89,
+      "text": "a quarter of a century later, the\nworld learns of an even older civilization."
+    },
+    {
+      "start": 30.89,
+      "end": 32.29,
+      "text": "Brick cities laid out on a grid."
+    },
+    {
+      "start": 32.29,
+      "end": 32.69,
+      "text": "Covered drains."
+    },
+    {
+      "start": 32.69,
+      "end": 35.69,
+      "text": "And thousands of small stone seals,\neach carved with an animal and a short line"
+    },
+    {
+      "start": 35.69,
+      "end": 36.09,
+      "text": "of symbols."
+    },
+    {
+      "start": 43.95,
+      "end": 44.35,
+      "text": "Two civilizations."
+    },
+    {
+      "start": 44.35,
+      "end": 45.15,
+      "text": "Two systems of signs."
+    },
+    {
+      "start": 45.15,
+      "end": 46.15,
+      "text": "We can read the Egyptians."
+    },
+    {
+      "start": 46.15,
+      "end": 47.15,
+      "text": "We can read the Babylonians."
+    },
+    {
+      "start": 47.15,
+      "end": 49.75,
+      "text": "We can even read the Hittites, whose\nlanguage was forgotten for three thousand"
+    },
+    {
+      "start": 49.75,
+      "end": 49.95,
+      "text": "years."
+    },
+    {
+      "start": 49.95,
+      "end": 52.75,
+      "text": "But the Minoans of Crete and the\npeople of the Indus are still silent."
+    },
+    {
+      "start": 52.75,
+      "end": 55.35,
+      "text": "This is the story of the\ncodebreakers who tried to make them speak."
+    },
+    {
+      "start": 55.35,
+      "end": 56.55,
+      "text": "Of one script that finally broke."
+    },
+    {
+      "start": 56.55,
+      "end": 57.95,
+      "text": "And of the others that never have."
+    },
+    {
+      "start": 69.35,
+      "end": 70.75,
+      "text": "Arthur Evans was rich,\nstubborn and brilliant,"
+    },
+    {
+      "start": 70.75,
+      "end": 72.35,
+      "text": "the keeper of the\nAshmolean Museum in Oxford."
+    },
+    {
+      "start": 72.35,
+      "end": 74.55,
+      "text": "He had first come to Crete\nchasing small engraved seal stones,"
+    },
+    {
+      "start": 74.55,
+      "end": 75.75,
+      "text": "convinced they carried a forgotten script."
+    },
+    {
+      "start": 75.75,
+      "end": 77.35,
+      "text": "At Knossos he found far more than seals."
+    },
+    {
+      "start": 77.35,
+      "end": 80.15,
+      "text": "He found a palace of staggering size,\na maze of corridors and storerooms that"
+    },
+    {
+      "start": 80.15,
+      "end": 81.75,
+      "text": "he linked to the legend of King Minos."
+    },
+    {
+      "start": 81.75,
+      "end": 83.15,
+      "text": "So he named its builders the Minoans."
+    },
+    {
+      "start": 94.8,
+      "end": 97.4,
+      "text": "And the Minoans, it turned out,\nhad written in more than one way."
+    },
+    {
+      "start": 97.4,
+      "end": 99.6,
+      "text": "First came a script of little\npictures, now called Cretan hieroglyphs."
+    },
+    {
+      "start": 99.6,
+      "end": 101.4,
+      "text": "Then a script of simple\nstrokes scratched into clay,"
+    },
+    {
+      "start": 101.4,
+      "end": 102.2,
+      "text": "which Evans called Linear."
+    },
+    {
+      "start": 102.2,
+      "end": 103.4,
+      "text": "And there were two of them."
+    },
+    {
+      "start": 103.4,
+      "end": 104.6,
+      "text": "The older he named Linear A."
+    },
+    {
+      "start": 104.6,
+      "end": 105.4,
+      "text": "The younger, Linear B."
+    },
+    {
+      "start": 113.96,
+      "end": 115.76,
+      "text": "Evans copied the signs,\nsorted them and counted them."
+    },
+    {
+      "start": 115.76,
+      "end": 117.76,
+      "text": "He was sure the language\nbehind them was not Greek,"
+    },
+    {
+      "start": 117.76,
+      "end": 120.16,
+      "text": "but something native to Crete,\nsomething no one alive had ever spoken."
+    },
+    {
+      "start": 120.16,
+      "end": 123.16,
+      "text": "For four decades, the man who had\nfound the tablets could not read a single"
+    },
+    {
+      "start": 123.16,
+      "end": 123.76,
+      "text": "word of them."
+    },
+    {
+      "start": 123.76,
+      "end": 125.36,
+      "text": "He died in 1941, with the code unbroken."
+    },
+    {
+      "start": 134.48,
+      "end": 137.08,
+      "text": "In Brooklyn, New York, a classics\nteacher named Alice Kober attacked the problem"
+    },
+    {
+      "start": 137.08,
+      "end": 137.88,
+      "text": "from the other end."
+    },
+    {
+      "start": 137.88,
+      "end": 138.28,
+      "text": "No guessing."
+    },
+    {
+      "start": 138.28,
+      "end": 138.88,
+      "text": "No favourite theories."
+    },
+    {
+      "start": 138.88,
+      "end": 139.28,
+      "text": "Just patterns."
+    },
+    {
+      "start": 139.28,
+      "end": 140.88,
+      "text": "Paper was scarce after\nthe Second World War,"
+    },
+    {
+      "start": 140.88,
+      "end": 142.68,
+      "text": "so she made her own\nindex cards from scraps."
+    },
+    {
+      "start": 142.68,
+      "end": 144.48,
+      "text": "By hand, she logged\nevery sign of Linear B,"
+    },
+    {
+      "start": 144.48,
+      "end": 145.68,
+      "text": "in every word, in every position."
+    },
+    {
+      "start": 145.68,
+      "end": 148.28,
+      "text": "Over the years, the cards grew to\nabout one hundred and eighty thousand."
+    },
+    {
+      "start": 160.82,
+      "end": 161.62,
+      "text": "And the patterns came."
+    },
+    {
+      "start": 161.62,
+      "end": 163.62,
+      "text": "Kober noticed that some\nwords appeared in sets of three,"
+    },
+    {
+      "start": 163.62,
+      "end": 165.22,
+      "text": "sharing a beginning\nbut changing at the end."
+    },
+    {
+      "start": 165.22,
+      "end": 167.02,
+      "text": "Changing endings are the\nfingerprint of an inflected language,"
+    },
+    {
+      "start": 167.02,
+      "end": 167.42,
+      "text": "like Latin."
+    },
+    {
+      "start": 167.42,
+      "end": 167.82,
+      "text": "Or Greek."
+    },
+    {
+      "start": 167.82,
+      "end": 169.42,
+      "text": "Without knowing the\nsound of a single sign,"
+    },
+    {
+      "start": 169.42,
+      "end": 170.82,
+      "text": "she had shown which signs were linked."
+    },
+    {
+      "start": 170.82,
+      "end": 172.02,
+      "text": "In May 1950, Alice Kober died."
+    },
+    {
+      "start": 172.02,
+      "end": 172.62,
+      "text": "She was forty-three."
+    },
+    {
+      "start": 172.62,
+      "end": 174.62,
+      "text": "Two years later, someone\nwould finish what she had started."
+    },
+    {
+      "start": 186.93,
+      "end": 189.33,
+      "text": "Back in 1936, at an exhibition in\nLondon, the eighty-five-year-old Evans had"
+    },
+    {
+      "start": 189.33,
+      "end": 191.33,
+      "text": "spoken about the Minoan\ntablets to a party of schoolboys."
+    },
+    {
+      "start": 191.33,
+      "end": 192.33,
+      "text": "One of them was fourteen."
+    },
+    {
+      "start": 192.33,
+      "end": 193.33,
+      "text": "His name was Michael Ventris."
+    },
+    {
+      "start": 193.33,
+      "end": 194.53,
+      "text": "He left with a single idea."
+    },
+    {
+      "start": 194.53,
+      "end": 195.33,
+      "text": "He would read them."
+    },
+    {
+      "start": 195.33,
+      "end": 196.73,
+      "text": "Ventris became an\narchitect, not a scholar."
+    },
+    {
+      "start": 196.73,
+      "end": 199.73,
+      "text": "In the Second World War he flew as a\nnavigator with the Royal Air Force."
+    },
+    {
+      "start": 199.73,
+      "end": 201.33,
+      "text": "But he kept coming back to the tablets."
+    },
+    {
+      "start": 213.29,
+      "end": 214.29,
+      "text": "His weapon was a grid."
+    },
+    {
+      "start": 214.29,
+      "end": 215.29,
+      "text": "Down one side, unknown consonants."
+    },
+    {
+      "start": 215.29,
+      "end": 216.29,
+      "text": "Across the top, unknown vowels."
+    },
+    {
+      "start": 216.29,
+      "end": 219.09,
+      "text": "Each sign went into a box, and Kober's\npatterns decided which signs shared a"
+    },
+    {
+      "start": 219.09,
+      "end": 219.29,
+      "text": "sound."
+    },
+    {
+      "start": 219.29,
+      "end": 221.49,
+      "text": "He sent his working notes to\na small circle of scholars."
+    },
+    {
+      "start": 221.49,
+      "end": 223.89,
+      "text": "And like Evans, he expected the\nlanguage to be anything but Greek."
+    },
+    {
+      "start": 223.89,
+      "end": 226.49,
+      "text": "Then, in 1952, he tested a few\nCretan place names in the grid."
+    },
+    {
+      "start": 226.49,
+      "end": 226.69,
+      "text": "Knossos."
+    },
+    {
+      "start": 226.69,
+      "end": 226.89,
+      "text": "Amnisos."
+    },
+    {
+      "start": 226.89,
+      "end": 227.09,
+      "text": "Tylissos."
+    },
+    {
+      "start": 227.09,
+      "end": 227.49,
+      "text": "They fitted."
+    },
+    {
+      "start": 227.49,
+      "end": 230.09,
+      "text": "And the other words that came out of\nthe grid looked strangely familiar."
+    },
+    {
+      "start": 247.98,
+      "end": 250.38,
+      "text": "On the first of July 1952,\nMichael Ventris went on BBC radio."
+    },
+    {
+      "start": 250.38,
+      "end": 251.98,
+      "text": "He announced: the\nKnossos and Pylos tablets must,"
+    },
+    {
+      "start": 251.98,
+      "end": 254.38,
+      "text": "after all, be written in Greek\n\u2014 a difficult and archaic Greek,"
+    },
+    {
+      "start": 254.38,
+      "end": 257.18,
+      "text": "seeing that it is five hundred years\nolder than Homer \u2014 but Greek nevertheless."
+    },
+    {
+      "start": 267.74,
+      "end": 268.54,
+      "text": "Many experts doubted him."
+    },
+    {
+      "start": 268.54,
+      "end": 270.74,
+      "text": "Then a newly cleaned tablet\nfrom Pylos, on the Greek mainland,"
+    },
+    {
+      "start": 270.74,
+      "end": 271.14,
+      "text": "was read."
+    },
+    {
+      "start": 271.14,
+      "end": 272.34,
+      "text": "It showed pictures of\nthree-legged cauldrons."
+    },
+    {
+      "start": 272.34,
+      "end": 273.94,
+      "text": "And beside them, spelled\nout with Ventris's values,"
+    },
+    {
+      "start": 273.94,
+      "end": 274.94,
+      "text": "the Greek word for tripod."
+    },
+    {
+      "start": 274.94,
+      "end": 277.54,
+      "text": "Ventris and the Cambridge scholar\nJohn Chadwick wrote the book that made it"
+    },
+    {
+      "start": 277.54,
+      "end": 277.74,
+      "text": "official."
+    },
+    {
+      "start": 277.74,
+      "end": 279.34,
+      "text": "But Ventris would not see it in print."
+    },
+    {
+      "start": 279.34,
+      "end": 281.14,
+      "text": "In September 1956 he died in a car crash."
+    },
+    {
+      "start": 281.14,
+      "end": 281.74,
+      "text": "He was thirty-four."
+    },
+    {
+      "start": 295.21,
+      "end": 296.41,
+      "text": "Linear B, though, had a parent."
+    },
+    {
+      "start": 296.41,
+      "end": 298.41,
+      "text": "And when scholars turned\nthe same key in Linear A,"
+    },
+    {
+      "start": 298.41,
+      "end": 299.01,
+      "text": "the key turned."
+    },
+    {
+      "start": 299.01,
+      "end": 300.01,
+      "text": "But the door stayed shut."
+    },
+    {
+      "start": 305.05,
+      "end": 306.65,
+      "text": "Here is the strange thing about Linear A."
+    },
+    {
+      "start": 306.65,
+      "end": 307.85,
+      "text": "We can read it out loud."
+    },
+    {
+      "start": 307.85,
+      "end": 309.85,
+      "text": "Linear B borrowed most of\nits signs from Linear A,"
+    },
+    {
+      "start": 309.85,
+      "end": 312.05,
+      "text": "so scholars assume many of\nthem kept roughly the same sounds."
+    },
+    {
+      "start": 312.05,
+      "end": 314.25,
+      "text": "A Linear A tablet can be\nspelled out, syllable by syllable."
+    },
+    {
+      "start": 314.25,
+      "end": 315.45,
+      "text": "What comes out is not Greek."
+    },
+    {
+      "start": 315.45,
+      "end": 317.65,
+      "text": "It is a language no one\nrecognizes, known simply as Minoan."
+    },
+    {
+      "start": 327.29,
+      "end": 328.49,
+      "text": "There is not much of it."
+    },
+    {
+      "start": 328.49,
+      "end": 330.49,
+      "text": "About fourteen hundred inscriptions,\nroughly seven thousand four hundred signs"
+    },
+    {
+      "start": 330.49,
+      "end": 332.29,
+      "text": "in all, many on broken\ntablets and short labels."
+    },
+    {
+      "start": 332.29,
+      "end": 334.69,
+      "text": "About half come from a single\nsite, Hagia Triada in southern Crete."
+    },
+    {
+      "start": 334.69,
+      "end": 336.89,
+      "text": "A few words have given up\ntheir meaning from position alone."
+    },
+    {
+      "start": 336.89,
+      "end": 338.69,
+      "text": "At the foot of lists, right before a sum,"
+    },
+    {
+      "start": 338.69,
+      "end": 339.49,
+      "text": "comes the word ku-ro."
+    },
+    {
+      "start": 339.49,
+      "end": 339.69,
+      "text": "Total."
+    },
+    {
+      "start": 350.32,
+      "end": 351.92,
+      "text": "On stone offering tables\nfrom shrines across Crete,"
+    },
+    {
+      "start": 351.92,
+      "end": 354.32,
+      "text": "the same phrase appears again and\nagain, a kind of prayer formula."
+    },
+    {
+      "start": 354.32,
+      "end": 355.12,
+      "text": "We can pronounce it."
+    },
+    {
+      "start": 355.12,
+      "end": 355.92,
+      "text": "We cannot translate it."
+    },
+    {
+      "start": 355.92,
+      "end": 357.52,
+      "text": "Is Minoan related to\nthe languages of Anatolia?"
+    },
+    {
+      "start": 357.52,
+      "end": 358.92,
+      "text": "To the Semitic languages of the Levant?"
+    },
+    {
+      "start": 358.92,
+      "end": 359.92,
+      "text": "Scholars have argued for both."
+    },
+    {
+      "start": 359.92,
+      "end": 360.72,
+      "text": "No proposal has won."
+    },
+    {
+      "start": 360.72,
+      "end": 363.12,
+      "text": "Around 1450 BC, destruction swept\nthrough the palaces and villas of Crete."
+    },
+    {
+      "start": 363.12,
+      "end": 364.32,
+      "text": "Linear A disappeared from the record."
+    },
+    {
+      "start": 364.32,
+      "end": 365.72,
+      "text": "Linear B, writing Greek, took its place."
+    },
+    {
+      "start": 381.8,
+      "end": 383.4,
+      "text": "Every new find adds a few more words."
+    },
+    {
+      "start": 383.4,
+      "end": 385.6,
+      "text": "In 2025, archaeologists published\nthe longest Linear A text ever found:"
+    },
+    {
+      "start": 385.6,
+      "end": 388.4,
+      "text": "an ivory ring from a sceptre at\nKnossos, carved with one hundred and nineteen"
+    },
+    {
+      "start": 388.4,
+      "end": 389.8,
+      "text": "signs, probably listing\nofferings for a ceremony."
+    },
+    {
+      "start": 389.8,
+      "end": 390.2,
+      "text": "More text."
+    },
+    {
+      "start": 390.2,
+      "end": 390.8,
+      "text": "Still no meaning."
+    },
+    {
+      "start": 390.8,
+      "end": 392.8,
+      "text": "And far to the east\nlies a silence even deeper."
+    },
+    {
+      "start": 404.36,
+      "end": 406.56,
+      "text": "In 1875, the British general and\narchaeologist Alexander Cunningham published a"
+    },
+    {
+      "start": 406.56,
+      "end": 408.16,
+      "text": "drawing of a strange\nstone seal from Harappa,"
+    },
+    {
+      "start": 408.16,
+      "end": 408.76,
+      "text": "in the Punjab."
+    },
+    {
+      "start": 408.76,
+      "end": 410.76,
+      "text": "A bull, and above it,\na row of unknown signs."
+    },
+    {
+      "start": 410.76,
+      "end": 411.96,
+      "text": "No one knew what it was."
+    },
+    {
+      "start": 411.96,
+      "end": 413.16,
+      "text": "Half a century later, they did."
+    },
+    {
+      "start": 413.16,
+      "end": 415.56,
+      "text": "In September 1924, John Marshall, head\nof the Archaeological Survey of India,"
+    },
+    {
+      "start": 415.56,
+      "end": 417.96,
+      "text": "announced in The Illustrated London\nNews that digs at Harappa and Mohenjo-daro"
+    },
+    {
+      "start": 417.96,
+      "end": 419.16,
+      "text": "had uncovered an entire\nforgotten civilization."
+    },
+    {
+      "start": 436.0,
+      "end": 437.8,
+      "text": "At its height, between\nabout 2600 and 1900 BC,"
+    },
+    {
+      "start": 437.8,
+      "end": 439.8,
+      "text": "it spread across what is now\nPakistan and north-west India."
+    },
+    {
+      "start": 439.8,
+      "end": 440.8,
+      "text": "Planned cities of baked brick."
+    },
+    {
+      "start": 440.8,
+      "end": 441.2,
+      "text": "Standard weights."
+    },
+    {
+      "start": 441.2,
+      "end": 442.0,
+      "text": "Drains under the streets."
+    },
+    {
+      "start": 442.0,
+      "end": 442.6,
+      "text": "And it wrote."
+    },
+    {
+      "start": 442.6,
+      "end": 444.2,
+      "text": "Around five thousand\ninscribed objects have been found,"
+    },
+    {
+      "start": 444.2,
+      "end": 446.0,
+      "text": "most of them small\nsquare seals of carved stone."
+    },
+    {
+      "start": 446.0,
+      "end": 448.0,
+      "text": "A bull with a single\nhorn, an elephant, a tiger,"
+    },
+    {
+      "start": 448.0,
+      "end": 450.8,
+      "text": "and above it, a short row of\nsigns, usually read from right to left."
+    },
+    {
+      "start": 450.8,
+      "end": 452.4,
+      "text": "The average inscription\nis about five signs long."
+    },
+    {
+      "start": 469.54,
+      "end": 470.14,
+      "text": "These seals travelled."
+    },
+    {
+      "start": 470.14,
+      "end": 471.94,
+      "text": "Indus objects turn up in\nthe cities of Mesopotamia."
+    },
+    {
+      "start": 471.94,
+      "end": 473.94,
+      "text": "And Mesopotamian texts speak of\na distant land called Meluhha,"
+    },
+    {
+      "start": 473.94,
+      "end": 475.34,
+      "text": "which most scholars\nidentify with the Indus."
+    },
+    {
+      "start": 475.34,
+      "end": 477.54,
+      "text": "Around 2300 BC, Sargon of\nAkkad made this boast in stone:"
+    },
+    {
+      "start": 477.54,
+      "end": 479.14,
+      "text": "The boats of Meluhha, the boats of Magan,"
+    },
+    {
+      "start": 479.14,
+      "end": 481.74,
+      "text": "and the boats of Dilmun at\nthe quay of Agade he tied up."
+    },
+    {
+      "start": 481.74,
+      "end": 482.94,
+      "text": "So the Mesopotamians knew these people."
+    },
+    {
+      "start": 482.94,
+      "end": 483.74,
+      "text": "They traded with them."
+    },
+    {
+      "start": 483.74,
+      "end": 485.94,
+      "text": "And never wrote down a\nword of their language for us."
+    },
+    {
+      "start": 500.01,
+      "end": 502.21,
+      "text": "The longest Indus text\nis not on a seal at all."
+    },
+    {
+      "start": 502.21,
+      "end": 504.61,
+      "text": "At Dholavira, in Gujarat, excavators\nfound ten signs made of white gypsum,"
+    },
+    {
+      "start": 504.61,
+      "end": 505.61,
+      "text": "each about thirty-seven centimetres tall,"
+    },
+    {
+      "start": 505.61,
+      "end": 506.81,
+      "text": "lying near the city's northern gate."
+    },
+    {
+      "start": 506.81,
+      "end": 507.21,
+      "text": "A signboard."
+    },
+    {
+      "start": 507.21,
+      "end": 509.21,
+      "text": "Perhaps the name of the\ncity, or of its ruler,"
+    },
+    {
+      "start": 509.21,
+      "end": 510.01,
+      "text": "or of a god."
+    },
+    {
+      "start": 510.01,
+      "end": 511.01,
+      "text": "We simply do not know."
+    },
+    {
+      "start": 511.01,
+      "end": 513.01,
+      "text": "And some scholars began to\nask a more dangerous question."
+    },
+    {
+      "start": 524.57,
+      "end": 526.77,
+      "text": "In 2004, three researchers, Steve\nFarmer, Richard Sproat and Michael Witzel,"
+    },
+    {
+      "start": 526.77,
+      "end": 529.37,
+      "text": "published a paper with a blunt title:\nThe Collapse of the Indus-Script Thesis."
+    },
+    {
+      "start": 529.37,
+      "end": 530.77,
+      "text": "The inscriptions, they\nargued, are too short,"
+    },
+    {
+      "start": 530.77,
+      "end": 532.37,
+      "text": "with too many signs that appear only once."
+    },
+    {
+      "start": 532.37,
+      "end": 533.77,
+      "text": "Maybe it was never writing at all."
+    },
+    {
+      "start": 533.77,
+      "end": 536.17,
+      "text": "Maybe it was a set of\nsymbols, like heraldry or road signs."
+    },
+    {
+      "start": 548.15,
+      "end": 549.15,
+      "text": "The answer came back hard."
+    },
+    {
+      "start": 549.15,
+      "end": 552.15,
+      "text": "In 2009, a team led by Rajesh Rao\npublished a study in the journal Science."
+    },
+    {
+      "start": 552.15,
+      "end": 554.55,
+      "text": "They measured how predictable\neach sign is from the one before it."
+    },
+    {
+      "start": 554.55,
+      "end": 556.95,
+      "text": "The Indus sequences, they found,\nbehave much like known languages such as"
+    },
+    {
+      "start": 556.95,
+      "end": 557.55,
+      "text": "Sumerian and Sanskrit."
+    },
+    {
+      "start": 557.55,
+      "end": 559.55,
+      "text": "Their critics replied that\nthis proves less than it seems."
+    },
+    {
+      "start": 559.55,
+      "end": 560.35,
+      "text": "The fight goes on."
+    },
+    {
+      "start": 570.91,
+      "end": 571.91,
+      "text": "Meanwhile, the slow work continued."
+    },
+    {
+      "start": 571.91,
+      "end": 573.91,
+      "text": "In 1977, the Indian epigrapher\nIravatham Mahadevan published a concordance"
+    },
+    {
+      "start": 573.91,
+      "end": 576.51,
+      "text": "listing four hundred and nineteen\nsigns, so that any theory could be tested"
+    },
+    {
+      "start": 576.51,
+      "end": 577.31,
+      "text": "against the whole corpus."
+    },
+    {
+      "start": 577.31,
+      "end": 579.91,
+      "text": "He and the Finnish scholar Asko\nParpola argued that the language was probably"
+    },
+    {
+      "start": 579.91,
+      "end": 581.91,
+      "text": "an early form of Dravidian,\nthe family that includes Tamil."
+    },
+    {
+      "start": 581.91,
+      "end": 582.91,
+      "text": "It is the best-known theory."
+    },
+    {
+      "start": 582.91,
+      "end": 583.71,
+      "text": "It is not proof."
+    },
+    {
+      "start": 597.63,
+      "end": 600.03,
+      "text": "Because the Indus script lacks the\none thing behind almost every great"
+    },
+    {
+      "start": 600.03,
+      "end": 600.23,
+      "text": "decipherment."
+    },
+    {
+      "start": 600.23,
+      "end": 603.03,
+      "text": "A bilingual: the same text written in a\nknown language beside the unknown one."
+    },
+    {
+      "start": 603.03,
+      "end": 604.03,
+      "text": "Egyptian had the Rosetta Stone."
+    },
+    {
+      "start": 604.03,
+      "end": 605.23,
+      "text": "The Indus has nothing like it."
+    },
+    {
+      "start": 605.23,
+      "end": 606.83,
+      "text": "In January 2025, a century\nafter Marshall's announcement,"
+    },
+    {
+      "start": 606.83,
+      "end": 609.63,
+      "text": "the Chief Minister of Tamil Nadu\noffered a prize of one million dollars to"
+    },
+    {
+      "start": 609.63,
+      "end": 610.63,
+      "text": "anyone who could decipher it."
+    },
+    {
+      "start": 610.63,
+      "end": 613.23,
+      "text": "As he put it: It remains a\nmystery even after one hundred years."
+    },
+    {
+      "start": 613.23,
+      "end": 614.83,
+      "text": "So far, no decipherment has\nconvinced the specialists."
+    },
+    {
+      "start": 630.8,
+      "end": 631.8,
+      "text": "So what would it take?"
+    },
+    {
+      "start": 631.8,
+      "end": 632.6,
+      "text": "Look at the Hittites."
+    },
+    {
+      "start": 632.6,
+      "end": 634.8,
+      "text": "Their clay tablets turned up by\nthe thousand at their capital,"
+    },
+    {
+      "start": 634.8,
+      "end": 635.0,
+      "text": "Hattusa."
+    },
+    {
+      "start": 635.0,
+      "end": 637.4,
+      "text": "They were written in cuneiform, a\nscript scholars could already sound out."
+    },
+    {
+      "start": 637.4,
+      "end": 640.0,
+      "text": "And during the First World War, a\nCzech scholar named Bedrich Hrozny cracked"
+    },
+    {
+      "start": 640.0,
+      "end": 641.8,
+      "text": "the language from one short\nline: nu NINDA-an ezzatteni,"
+    },
+    {
+      "start": 641.8,
+      "end": 643.4,
+      "text": "watar-ma ekutteni \u2014\nnow you will eat bread,"
+    },
+    {
+      "start": 643.4,
+      "end": 644.0,
+      "text": "and drink water."
+    },
+    {
+      "start": 655.36,
+      "end": 657.96,
+      "text": "The word for bread was written\nwith a Sumerian sign he already knew."
+    },
+    {
+      "start": 657.96,
+      "end": 659.36,
+      "text": "And watar looked a lot like water."
+    },
+    {
+      "start": 659.36,
+      "end": 661.56,
+      "text": "Hittite turned out to be\nIndo-European, a distant cousin of English."
+    },
+    {
+      "start": 661.56,
+      "end": 663.56,
+      "text": "A known script, one\nguessable word, and plenty of text."
+    },
+    {
+      "start": 663.56,
+      "end": 664.36,
+      "text": "That was the key."
+    },
+    {
+      "start": 664.36,
+      "end": 667.16,
+      "text": "Linear A has a known script, but an\nunknown language and too little text."
+    },
+    {
+      "start": 667.16,
+      "end": 668.96,
+      "text": "The Indus has neither the\nsounds nor the language,"
+    },
+    {
+      "start": 668.96,
+      "end": 669.96,
+      "text": "and its texts are tiny."
+    },
+    {
+      "start": 669.96,
+      "end": 671.96,
+      "text": "Codebreakers need lots of\ntext, a clue to the language,"
+    },
+    {
+      "start": 671.96,
+      "end": 672.56,
+      "text": "or a bilingual."
+    },
+    {
+      "start": 672.56,
+      "end": 674.16,
+      "text": "Right now, they have almost none of these."
+    },
+    {
+      "start": 687.63,
+      "end": 689.23,
+      "text": "But the ground is not finished with us."
+    },
+    {
+      "start": 689.23,
+      "end": 691.63,
+      "text": "Every season, new tablets and\nnew seals come out of the earth."
+    },
+    {
+      "start": 691.63,
+      "end": 694.23,
+      "text": "Somewhere, perhaps in a trader's\nhouse in Mesopotamia or a shrine on Crete,"
+    },
+    {
+      "start": 694.23,
+      "end": 695.23,
+      "text": "a bilingual may be waiting."
+    },
+    {
+      "start": 695.23,
+      "end": 698.03,
+      "text": "Until then, two of the great\ncivilizations of the Bronze Age remain what they"
+    },
+    {
+      "start": 698.03,
+      "end": 699.43,
+      "text": "have been for nearly four thousand years."
+    },
+    {
+      "start": 699.43,
+      "end": 699.63,
+      "text": "Visible."
+    },
+    {
+      "start": 699.63,
+      "end": 699.83,
+      "text": "Admired."
+    },
+    {
+      "start": 699.83,
+      "end": 700.23,
+      "text": "And silent."
+    },
+    {
+      "start": 711.97,
+      "end": 712.57,
+      "text": "One last object."
+    },
+    {
+      "start": 712.57,
+      "end": 715.37,
+      "text": "On the third of July 1908, at the\npalace of Phaistos in southern Crete,"
+    },
+    {
+      "start": 715.37,
+      "end": 717.57,
+      "text": "the Italian archaeologist Luigi\nPernier found a disc of fired clay,"
+    },
+    {
+      "start": 717.57,
+      "end": 718.37,
+      "text": "about sixteen centimetres across."
+    },
+    {
+      "start": 718.37,
+      "end": 720.17,
+      "text": "Both sides are covered\nwith a spiral of signs:"
+    },
+    {
+      "start": 720.17,
+      "end": 722.17,
+      "text": "forty-five different symbols,\nabout two hundred and forty in all."
+    },
+    {
+      "start": 733.8,
+      "end": 734.6,
+      "text": "They were not drawn."
+    },
+    {
+      "start": 734.6,
+      "end": 737.4,
+      "text": "They were stamped, each sign pressed\ninto the soft clay with its own die,"
+    },
+    {
+      "start": 737.4,
+      "end": 739.6,
+      "text": "a kind of printing thousands of\nyears before the printing press."
+    },
+    {
+      "start": 739.6,
+      "end": 742.0,
+      "text": "Someone made a whole set of\nstamps, at least forty-five of them."
+    },
+    {
+      "start": 742.0,
+      "end": 744.0,
+      "text": "You do not carve\nforty-five stamps to use them once."
+    },
+    {
+      "start": 744.0,
+      "end": 747.0,
+      "text": "Yet in more than a century of digging,\nnot one other object stamped with those"
+    },
+    {
+      "start": 747.0,
+      "end": 748.0,
+      "text": "dies has ever been found."
+    },
+    {
+      "start": 748.0,
+      "end": 748.4,
+      "text": "One disc."
+    },
+    {
+      "start": 748.4,
+      "end": 748.8,
+      "text": "One message."
+    },
+    {
+      "start": 748.8,
+      "end": 750.4,
+      "text": "And no one on Earth can read it."
+    },
+    {
+      "start": 761.16,
+      "end": 764.16,
+      "text": "If you want to see how the world that\nmade these scripts came crashing down,"
+    },
+    {
+      "start": 764.16,
+      "end": 765.96,
+      "text": "watch our episode on the\nBronze Age Collapse next."
+    },
+    {
+      "start": 765.96,
+      "end": 767.96,
+      "text": "And for the one script\nthat did conquer the world,"
+    },
+    {
+      "start": 767.96,
+      "end": 769.76,
+      "text": "the alphabet, there is\na short on screen now."
+    }
+  ]
+}

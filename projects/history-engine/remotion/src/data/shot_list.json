@@ -1,0 +1,1448 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.622,
+    "mediaType": "video",
+    "beatId": "cold_01",
+    "key": "vid_crete_landscape",
+    "file": "assets/videos/vid_crete_landscape.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 6.622,
+    "end": 13.245,
+    "mediaType": "video",
+    "beatId": "cold_01",
+    "key": "vid_archaeology_dig",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 13.245,
+    "end": 19.867,
+    "mediaType": "video",
+    "beatId": "cold_01",
+    "key": "vid_knossos_ruins",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 19.867,
+    "end": 26.49,
+    "mediaType": "video",
+    "beatId": "cold_01",
+    "key": "vid_clay_tablet_writing",
+    "file": "assets/videos/vid_clay_pottery_stamping.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 26.49,
+    "end": 32.31,
+    "mediaType": "3d",
+    "beatId": "cold_02",
+    "key": "3d_map_crete_to_indus",
+    "threeDScene": "3d_tactical_map",
+    "threeDProps": {
+      "eraLabel": "BRONZE AGE \u2014 4,100 KM APART",
+      "title": "Two Silent Civilizations",
+      "subtitle": "From Minoan Crete across Mesopotamia to the Indus Valley",
+      "oceanTheme": true,
+      "pins": [
+        {
+          "name": "KNOSSOS",
+          "x": -3.8,
+          "z": -0.6,
+          "highlight": true
+        },
+        {
+          "name": "BABYLON",
+          "x": 0.2,
+          "z": 0.2
+        },
+        {
+          "name": "HARAPPA",
+          "x": 3.5,
+          "z": -0.5,
+          "highlight": true
+        },
+        {
+          "name": "MOHENJO-DARO",
+          "x": 3.2,
+          "z": 0.9,
+          "highlight": true
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            -3.8,
+            -0.6
+          ],
+          "to": [
+            0.2,
+            0.2
+          ],
+          "color": "#d4a853"
+        },
+        {
+          "from": [
+            0.2,
+            0.2
+          ],
+          "to": [
+            3.2,
+            0.9
+          ],
+          "color": "#d4a853"
+        }
+      ]
+    }
+  },
+  {
+    "start": 32.31,
+    "end": 38.13,
+    "mediaType": "video",
+    "beatId": "cold_02",
+    "key": "vid_indus_mohenjo_daro",
+    "file": "assets/videos/vid_indus_mohenjo_daro.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 38.13,
+    "end": 43.95,
+    "mediaType": "image",
+    "beatId": "cold_02",
+    "key": "img_indus_seal",
+    "subjectCaption": "Indus Valley Steatite Seal \u2014 British Museum / National Museum",
+    "file": "assets/images/wm_img_indus_seal.jpg"
+  },
+  {
+    "start": 43.95,
+    "end": 50.3,
+    "mediaType": "video",
+    "beatId": "cold_03",
+    "key": "vid_egypt_hieroglyphs",
+    "file": "assets/videos/vid_egypt_hieroglyphs.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 50.3,
+    "end": 56.65,
+    "mediaType": "video",
+    "beatId": "cold_03",
+    "key": "vid_babylon_mesopotamia",
+    "file": "assets/videos/vid_babylon_mesopotamia.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 56.65,
+    "end": 63.0,
+    "mediaType": "video",
+    "beatId": "cold_03",
+    "key": "vid_hittite_hattusa",
+    "file": "assets/videos/vid_babylon_mesopotamia.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 63.0,
+    "end": 69.35,
+    "mediaType": "video",
+    "beatId": "cold_03",
+    "key": "vid_knossos_ruins",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 69.35,
+    "end": 75.712,
+    "mediaType": "video",
+    "beatId": "ch1_01",
+    "key": "vid_oxford_museum",
+    "file": "assets/videos/vid_oxford_museum.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 75.712,
+    "end": 82.075,
+    "mediaType": "image",
+    "beatId": "ch1_01",
+    "key": "img_arthur_evans",
+    "subjectCaption": "Sir Arthur Evans (1851\u20131941), Excavator of Knossos",
+    "file": "assets/images/wm_img_arthur_evans.jpg"
+  },
+  {
+    "start": 82.075,
+    "end": 88.438,
+    "mediaType": "video",
+    "beatId": "ch1_01",
+    "key": "vid_knossos_ruins",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 88.438,
+    "end": 94.8,
+    "mediaType": "video",
+    "beatId": "ch1_01",
+    "key": "vid_minoan_fresco_palace",
+    "file": "assets/videos/vid_minoan_fresco_palace.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 94.8,
+    "end": 101.187,
+    "mediaType": "3d",
+    "beatId": "ch1_02",
+    "key": "3d_map_crete_scripts",
+    "threeDScene": "3d_tactical_map",
+    "threeDProps": {
+      "eraLabel": "MINOAN CRETE \u2014 C. 1800\u20131400 BC",
+      "title": "The Three Scripts of Crete",
+      "subtitle": "Cretan Hieroglyphs, Linear A, and Linear B",
+      "oceanTheme": true,
+      "pins": [
+        {
+          "name": "KNOSSOS",
+          "x": 0.4,
+          "z": -0.7,
+          "highlight": true
+        },
+        {
+          "name": "PHAISTOS",
+          "x": -0.6,
+          "z": 0.8
+        },
+        {
+          "name": "HAGIA TRIADA",
+          "x": -1.3,
+          "z": 0.6,
+          "highlight": true
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            0.4,
+            -0.7
+          ],
+          "to": [
+            -0.6,
+            0.8
+          ],
+          "color": "#d4a853"
+        },
+        {
+          "from": [
+            -0.6,
+            0.8
+          ],
+          "to": [
+            -1.3,
+            0.6
+          ],
+          "color": "#d4a853"
+        }
+      ]
+    }
+  },
+  {
+    "start": 101.187,
+    "end": 107.573,
+    "mediaType": "image",
+    "beatId": "ch1_02",
+    "key": "img_linear_a_tablet",
+    "subjectCaption": "Linear A Clay Tablet \u2014 Minoan Crete",
+    "file": "assets/images/wm_img_linear_a_tablet.jpg"
+  },
+  {
+    "start": 107.573,
+    "end": 113.96,
+    "mediaType": "image",
+    "beatId": "ch1_02",
+    "key": "img_linear_b_tablet",
+    "subjectCaption": "Linear B Clay Tablet \u2014 Mycenaean Administration",
+    "file": "assets/images/wm_img_linear_b_tablet.jpg"
+  },
+  {
+    "start": 113.96,
+    "end": 120.8,
+    "mediaType": "video",
+    "beatId": "ch1_03",
+    "key": "vid_museum_artifacts",
+    "file": "assets/videos/vid_museum_artifacts.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 120.8,
+    "end": 127.64,
+    "mediaType": "video",
+    "beatId": "ch1_03",
+    "key": "vid_minoan_fresco_palace",
+    "file": "assets/videos/vid_minoan_fresco_palace.mp4",
+    "videoStartSec": 3.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 127.64,
+    "end": 134.48,
+    "mediaType": "video",
+    "beatId": "ch1_03",
+    "key": "vid_crete_landscape",
+    "file": "assets/videos/vid_crete_landscape.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 134.48,
+    "end": 141.065,
+    "mediaType": "video",
+    "beatId": "ch2_01",
+    "key": "vid_brooklyn_1940s",
+    "file": "assets/videos/vid_brooklyn_1940s.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 141.065,
+    "end": 147.65,
+    "mediaType": "video",
+    "beatId": "ch2_01",
+    "key": "vid_library_research",
+    "file": "assets/videos/vid_library_research.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 147.65,
+    "end": 154.235,
+    "mediaType": "video",
+    "beatId": "ch2_01",
+    "key": "vid_clay_tablet_writing",
+    "file": "assets/videos/vid_clay_pottery_stamping.mp4",
+    "videoStartSec": 3.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 154.235,
+    "end": 160.82,
+    "mediaType": "video",
+    "beatId": "ch2_01",
+    "key": "vid_library_research",
+    "file": "assets/videos/vid_library_research.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 160.82,
+    "end": 167.347,
+    "mediaType": "3d",
+    "beatId": "ch2_02",
+    "key": "3d_kober_triplets",
+    "threeDScene": "3d_document_artifact",
+    "threeDProps": {
+      "eraLabel": "ALICE KOBER \u2014 BROOKLYN COLLEGE, 1940s",
+      "title": "180,000 Index Cards",
+      "documentQuote": "Kober's Triplets: words sharing a root with changing endings \u2014 the unmistakable fingerprint of an inflected language."
+    }
+  },
+  {
+    "start": 167.347,
+    "end": 173.875,
+    "mediaType": "video",
+    "beatId": "ch2_02",
+    "key": "vid_library_research",
+    "file": "assets/videos/vid_library_research.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 173.875,
+    "end": 180.403,
+    "mediaType": "video",
+    "beatId": "ch2_02",
+    "key": "vid_brooklyn_1940s",
+    "file": "assets/videos/vid_brooklyn_1940s.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 180.403,
+    "end": 186.93,
+    "mediaType": "video",
+    "beatId": "ch2_02",
+    "key": "vid_university_lecture",
+    "file": "assets/videos/vid_university_lecture.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 186.93,
+    "end": 193.52,
+    "mediaType": "video",
+    "beatId": "ch3_01",
+    "key": "vid_london_1930s",
+    "file": "assets/videos/vid_library_research.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 193.52,
+    "end": 200.11,
+    "mediaType": "video",
+    "beatId": "ch3_01",
+    "key": "vid_museum_artifacts",
+    "file": "assets/videos/vid_museum_artifacts.mp4",
+    "videoStartSec": 3.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 200.11,
+    "end": 206.7,
+    "mediaType": "video",
+    "beatId": "ch3_01",
+    "key": "vid_architecture_drafting",
+    "file": "assets/videos/vid_library_research.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 206.7,
+    "end": 213.29,
+    "mediaType": "video",
+    "beatId": "ch3_01",
+    "key": "vid_raf_ww2",
+    "file": "assets/videos/vid_raf_ww2.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 213.29,
+    "end": 221.962,
+    "mediaType": "video",
+    "beatId": "ch3_02",
+    "key": "vid_architecture_drafting",
+    "file": "assets/videos/vid_library_research.mp4",
+    "videoStartSec": 3.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 221.962,
+    "end": 230.635,
+    "mediaType": "3d",
+    "beatId": "ch3_02",
+    "key": "3d_ventris_grid_map",
+    "threeDScene": "3d_tactical_map",
+    "threeDProps": {
+      "eraLabel": "VENTRIS SYLLABARY GRID \u2014 1952",
+      "title": "Testing Cretan Place Names",
+      "subtitle": "Ko-no-so (Knossos), A-mi-ni-so (Amnisos), Tu-ri-so (Tylissos)",
+      "oceanTheme": true,
+      "pins": [
+        {
+          "name": "KNOSSOS",
+          "x": 0.4,
+          "z": -0.2,
+          "highlight": true
+        },
+        {
+          "name": "AMNISOS",
+          "x": 1.6,
+          "z": -0.6,
+          "highlight": true
+        },
+        {
+          "name": "TYLISSOS",
+          "x": -1.2,
+          "z": -0.1,
+          "highlight": true
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            -1.2,
+            -0.1
+          ],
+          "to": [
+            0.4,
+            -0.2
+          ],
+          "color": "#d4a853"
+        },
+        {
+          "from": [
+            0.4,
+            -0.2
+          ],
+          "to": [
+            1.6,
+            -0.6
+          ],
+          "color": "#d4a853"
+        }
+      ]
+    }
+  },
+  {
+    "start": 230.635,
+    "end": 239.308,
+    "mediaType": "video",
+    "beatId": "ch3_02",
+    "key": "vid_knossos_ruins",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 239.308,
+    "end": 247.98,
+    "mediaType": "video",
+    "beatId": "ch3_02",
+    "key": "vid_university_lecture",
+    "file": "assets/videos/vid_university_lecture.mp4",
+    "videoStartSec": 3.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 247.98,
+    "end": 254.567,
+    "mediaType": "video",
+    "beatId": "ch3_03",
+    "key": "vid_bbc_radio_1950s",
+    "file": "assets/videos/vid_bbc_radio_1950s.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 254.567,
+    "end": 261.153,
+    "mediaType": "3d",
+    "beatId": "ch3_03",
+    "key": "3d_ventris_quote",
+    "threeDScene": "3d_document_artifact",
+    "threeDProps": {
+      "eraLabel": "BBC BROADCAST \u2014 1 JULY 1952",
+      "title": "Michael Ventris Announces the Breakthrough",
+      "documentQuote": "The Knossos and Pylos tablets must, after all, be written in Greek \u2014 a difficult and archaic Greek, 500 years older than Homer, but Greek nevertheless."
+    }
+  },
+  {
+    "start": 261.153,
+    "end": 267.74,
+    "mediaType": "video",
+    "beatId": "ch3_03",
+    "key": "vid_bbc_radio_1950s",
+    "file": "assets/videos/vid_bbc_radio_1950s.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 267.74,
+    "end": 274.608,
+    "mediaType": "video",
+    "beatId": "ch3_04",
+    "key": "vid_greek_mainland_ruins",
+    "file": "assets/videos/vid_greek_mainland_ruins.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 274.608,
+    "end": 281.475,
+    "mediaType": "image",
+    "beatId": "ch3_04",
+    "key": "img_linear_b_tablet",
+    "subjectCaption": "Linear B Tablet from Pylos \u2014 The Tripod Confirmation (1953)",
+    "file": "assets/images/wm_img_linear_b_tablet.jpg"
+  },
+  {
+    "start": 281.475,
+    "end": 288.342,
+    "mediaType": "video",
+    "beatId": "ch3_04",
+    "key": "vid_museum_artifacts",
+    "file": "assets/videos/vid_museum_artifacts.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 288.342,
+    "end": 295.21,
+    "mediaType": "video",
+    "beatId": "ch3_04",
+    "key": "vid_london_1930s",
+    "file": "assets/videos/vid_library_research.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 295.21,
+    "end": 300.13,
+    "mediaType": "image",
+    "beatId": "ch3_05",
+    "key": "img_linear_a_tablet",
+    "subjectCaption": "Linear A \u2014 The Unbroken Parent Script",
+    "file": "assets/images/wm_img_linear_a_tablet.jpg"
+  },
+  {
+    "start": 300.13,
+    "end": 305.05,
+    "mediaType": "video",
+    "beatId": "ch3_05",
+    "key": "vid_minoan_fresco_palace",
+    "file": "assets/videos/vid_minoan_fresco_palace.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 305.05,
+    "end": 312.463,
+    "mediaType": "video",
+    "beatId": "ch4_01",
+    "key": "vid_clay_tablet_writing",
+    "file": "assets/videos/vid_clay_pottery_stamping.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 312.463,
+    "end": 319.877,
+    "mediaType": "video",
+    "beatId": "ch4_01",
+    "key": "vid_crete_landscape",
+    "file": "assets/videos/vid_crete_landscape.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 319.877,
+    "end": 327.29,
+    "mediaType": "video",
+    "beatId": "ch4_01",
+    "key": "vid_minoan_fresco_palace",
+    "file": "assets/videos/vid_minoan_fresco_palace.mp4",
+    "videoStartSec": 1.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 327.29,
+    "end": 334.967,
+    "mediaType": "3d",
+    "beatId": "ch4_02",
+    "key": "3d_linear_a_stats",
+    "threeDScene": "3d_force_comparison",
+    "threeDProps": {
+      "eraLabel": "THE LINEAR A CORPUS",
+      "title": "A Scarce Surviving Record",
+      "items": [
+        {
+          "label": "Linear A Inscriptions",
+          "value": 1400,
+          "unit": "objects",
+          "color": "#d4a853"
+        },
+        {
+          "label": "Total Sign Tokens",
+          "value": 7400,
+          "unit": "signs",
+          "color": "#b87333"
+        },
+        {
+          "label": "Distinct Signs",
+          "value": 300,
+          "unit": "glyphs",
+          "color": "#5b8fa8"
+        },
+        {
+          "label": "Hagia Triada Share",
+          "value": 50,
+          "unit": "%",
+          "color": "#8c6d46"
+        }
+      ]
+    }
+  },
+  {
+    "start": 334.967,
+    "end": 342.643,
+    "mediaType": "video",
+    "beatId": "ch4_02",
+    "key": "vid_archaeology_dig",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 3.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 342.643,
+    "end": 350.32,
+    "mediaType": "video",
+    "beatId": "ch4_02",
+    "key": "vid_museum_artifacts",
+    "file": "assets/videos/vid_museum_artifacts.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 350.32,
+    "end": 358.19,
+    "mediaType": "video",
+    "beatId": "ch4_03",
+    "key": "vid_knossos_ruins",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 1.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 358.19,
+    "end": 366.06,
+    "mediaType": "video",
+    "beatId": "ch4_03",
+    "key": "vid_aegean_sea",
+    "file": "assets/videos/vid_aegean_sea.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 366.06,
+    "end": 373.93,
+    "mediaType": "video",
+    "beatId": "ch4_03",
+    "key": "vid_fire_destruction",
+    "file": "assets/videos/vid_fire_destruction.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 373.93,
+    "end": 381.8,
+    "mediaType": "video",
+    "beatId": "ch4_03",
+    "key": "vid_greek_mainland_ruins",
+    "file": "assets/videos/vid_greek_mainland_ruins.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 381.8,
+    "end": 389.32,
+    "mediaType": "video",
+    "beatId": "ch4_04",
+    "key": "vid_archaeology_dig",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 6.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 389.32,
+    "end": 396.84,
+    "mediaType": "image",
+    "beatId": "ch4_04",
+    "key": "img_linear_a_tablet",
+    "subjectCaption": "Minoan Linear A Inscription \u2014 Still Undeciphered",
+    "file": "assets/images/wm_img_linear_a_tablet.jpg"
+  },
+  {
+    "start": 396.84,
+    "end": 404.36,
+    "mediaType": "video",
+    "beatId": "ch4_04",
+    "key": "vid_aegean_sea",
+    "file": "assets/videos/vid_aegean_sea.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 404.36,
+    "end": 412.27,
+    "mediaType": "video",
+    "beatId": "ch5_01",
+    "key": "vid_british_india_1920s",
+    "file": "assets/videos/vid_british_india_1920s.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 412.27,
+    "end": 420.18,
+    "mediaType": "image",
+    "beatId": "ch5_01",
+    "key": "img_indus_seal",
+    "subjectCaption": "Harappan Unicorn Seal \u2014 Indus Valley Civilization",
+    "file": "assets/images/wm_img_indus_seal.jpg"
+  },
+  {
+    "start": 420.18,
+    "end": 428.09,
+    "mediaType": "image",
+    "beatId": "ch5_01",
+    "key": "img_john_marshall",
+    "subjectCaption": "Sir John Marshall (1876\u20131958), Archaeological Survey of India",
+    "file": "assets/images/wm_img_john_marshall.jpg"
+  },
+  {
+    "start": 428.09,
+    "end": 436.0,
+    "mediaType": "video",
+    "beatId": "ch5_01",
+    "key": "vid_indus_mohenjo_daro",
+    "file": "assets/videos/vid_indus_mohenjo_daro.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 436.0,
+    "end": 444.385,
+    "mediaType": "3d",
+    "beatId": "ch5_02",
+    "key": "3d_map_indus_basin",
+    "threeDScene": "3d_tactical_map",
+    "threeDProps": {
+      "eraLabel": "MATURE HARAPPAN \u2014 C. 2600\u20131900 BC",
+      "title": "Cities of the Indus Basin",
+      "subtitle": "Planned brick cities across Pakistan and north-west India",
+      "oceanTheme": false,
+      "pins": [
+        {
+          "name": "HARAPPA",
+          "x": 1.2,
+          "z": -1.8,
+          "highlight": true
+        },
+        {
+          "name": "MOHENJO-DARO",
+          "x": -1.2,
+          "z": -0.2,
+          "highlight": true
+        },
+        {
+          "name": "DHOLAVIRA",
+          "x": -0.6,
+          "z": 1.6,
+          "highlight": true
+        },
+        {
+          "name": "LOTHAL",
+          "x": 0.9,
+          "z": 2.1
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            1.2,
+            -1.8
+          ],
+          "to": [
+            -1.2,
+            -0.2
+          ],
+          "color": "#d4a853"
+        },
+        {
+          "from": [
+            -1.2,
+            -0.2
+          ],
+          "to": [
+            -0.6,
+            1.6
+          ],
+          "color": "#d4a853"
+        },
+        {
+          "from": [
+            -0.6,
+            1.6
+          ],
+          "to": [
+            0.9,
+            2.1
+          ],
+          "color": "#d4a853"
+        }
+      ]
+    }
+  },
+  {
+    "start": 444.385,
+    "end": 452.77,
+    "mediaType": "video",
+    "beatId": "ch5_02",
+    "key": "vid_harappa_brick_city",
+    "file": "assets/videos/vid_harappa_brick_city.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 452.77,
+    "end": 461.155,
+    "mediaType": "video",
+    "beatId": "ch5_02",
+    "key": "vid_indus_mohenjo_daro",
+    "file": "assets/videos/vid_indus_mohenjo_daro.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 461.155,
+    "end": 469.54,
+    "mediaType": "image",
+    "beatId": "ch5_02",
+    "key": "img_indus_seal",
+    "subjectCaption": "Average Indus Inscription: ~5 Signs, Read Right to Left",
+    "file": "assets/images/wm_img_indus_seal.jpg"
+  },
+  {
+    "start": 469.54,
+    "end": 477.158,
+    "mediaType": "video",
+    "beatId": "ch5_03",
+    "key": "vid_ancient_trade_ship",
+    "file": "assets/videos/vid_ancient_trade_ship.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 477.158,
+    "end": 484.775,
+    "mediaType": "3d",
+    "beatId": "ch5_03",
+    "key": "3d_map_meluhha_trade",
+    "threeDScene": "3d_tactical_map",
+    "threeDProps": {
+      "eraLabel": "C. 2300 BC \u2014 MARITIME TRADE",
+      "title": "From Meluhha to Agade",
+      "subtitle": "Sea lanes linking the Indus Valley, Magan, Dilmun, and Akkad",
+      "oceanTheme": true,
+      "pins": [
+        {
+          "name": "AGADE",
+          "x": -3.2,
+          "z": -1.1,
+          "highlight": true
+        },
+        {
+          "name": "DILMUN",
+          "x": -1.1,
+          "z": 0.4
+        },
+        {
+          "name": "MAGAN",
+          "x": 0.8,
+          "z": 1.0
+        },
+        {
+          "name": "MELUHHA (INDUS)",
+          "x": 3.4,
+          "z": 0.3,
+          "highlight": true
+        }
+      ],
+      "routes": [
+        {
+          "from": [
+            3.4,
+            0.3
+          ],
+          "to": [
+            0.8,
+            1.0
+          ],
+          "color": "#d4a853"
+        },
+        {
+          "from": [
+            0.8,
+            1.0
+          ],
+          "to": [
+            -1.1,
+            0.4
+          ],
+          "color": "#d4a853"
+        },
+        {
+          "from": [
+            -1.1,
+            0.4
+          ],
+          "to": [
+            -3.2,
+            -1.1
+          ],
+          "color": "#d4a853"
+        }
+      ]
+    }
+  },
+  {
+    "start": 484.775,
+    "end": 492.392,
+    "mediaType": "3d",
+    "beatId": "ch5_03",
+    "key": "3d_sargon_quote",
+    "threeDScene": "3d_document_artifact",
+    "threeDProps": {
+      "eraLabel": "SARGON OF AKKAD \u2014 C. 2300 BC",
+      "title": "Royal Inscription (RIME 2.01.01.11)",
+      "documentQuote": "The boats of Meluhha, the boats of Magan, and the boats of Dilmun at the quay of Agade he tied up."
+    }
+  },
+  {
+    "start": 492.392,
+    "end": 500.01,
+    "mediaType": "video",
+    "beatId": "ch5_03",
+    "key": "vid_babylon_mesopotamia",
+    "file": "assets/videos/vid_babylon_mesopotamia.mp4",
+    "videoStartSec": 3.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 500.01,
+    "end": 508.197,
+    "mediaType": "video",
+    "beatId": "ch5_04",
+    "key": "vid_gujarat_ruins",
+    "file": "assets/videos/vid_gujarat_ruins.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 508.197,
+    "end": 516.383,
+    "mediaType": "image",
+    "beatId": "ch5_04",
+    "key": "img_dholavira_signboard",
+    "subjectCaption": "The Dholavira Signboard \u2014 Ten White Gypsum Signs (37 cm Tall)",
+    "file": "assets/images/wm_img_dholavira_signboard.jpg"
+  },
+  {
+    "start": 516.383,
+    "end": 524.57,
+    "mediaType": "video",
+    "beatId": "ch5_04",
+    "key": "vid_harappa_brick_city",
+    "file": "assets/videos/vid_harappa_brick_city.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 524.57,
+    "end": 532.43,
+    "mediaType": "video",
+    "beatId": "ch6_01",
+    "key": "vid_university_lecture",
+    "file": "assets/videos/vid_university_lecture.mp4",
+    "videoStartSec": 1.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 532.43,
+    "end": 540.29,
+    "mediaType": "video",
+    "beatId": "ch6_01",
+    "key": "vid_indus_mohenjo_daro",
+    "file": "assets/videos/vid_indus_mohenjo_daro.mp4",
+    "videoStartSec": 6.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 540.29,
+    "end": 548.15,
+    "mediaType": "video",
+    "beatId": "ch6_01",
+    "key": "vid_museum_artifacts",
+    "file": "assets/videos/vid_museum_artifacts.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 548.15,
+    "end": 555.737,
+    "mediaType": "3d",
+    "beatId": "ch6_02",
+    "key": "3d_indus_debate_chart",
+    "threeDScene": "3d_force_comparison",
+    "threeDProps": {
+      "eraLabel": "2004 VS 2009 \u2014 THE INDUS DEBATE",
+      "title": "Script Metrics & Scale",
+      "items": [
+        {
+          "label": "Inscribed Objects",
+          "value": 5000,
+          "unit": "seals/tags",
+          "color": "#d4a853"
+        },
+        {
+          "label": "Mahadevan Signs",
+          "value": 419,
+          "unit": "distinct",
+          "color": "#5b8fa8"
+        },
+        {
+          "label": "Avg Inscription",
+          "value": 5,
+          "unit": "signs",
+          "color": "#b87333"
+        },
+        {
+          "label": "Dholavira Signboard",
+          "value": 10,
+          "unit": "signs",
+          "color": "#8c6d46"
+        }
+      ]
+    }
+  },
+  {
+    "start": 555.737,
+    "end": 563.323,
+    "mediaType": "video",
+    "beatId": "ch6_02",
+    "key": "vid_university_lecture",
+    "file": "assets/videos/vid_university_lecture.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 563.323,
+    "end": 570.91,
+    "mediaType": "video",
+    "beatId": "ch6_02",
+    "key": "vid_library_research",
+    "file": "assets/videos/vid_library_research.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 570.91,
+    "end": 577.59,
+    "mediaType": "video",
+    "beatId": "ch6_03",
+    "key": "vid_tamil_nadu_temple",
+    "file": "assets/videos/vid_tamil_nadu_temple.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 577.59,
+    "end": 584.27,
+    "mediaType": "video",
+    "beatId": "ch6_03",
+    "key": "vid_library_research",
+    "file": "assets/videos/vid_library_research.mp4",
+    "videoStartSec": 1.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 584.27,
+    "end": 590.95,
+    "mediaType": "video",
+    "beatId": "ch6_03",
+    "key": "vid_harappa_brick_city",
+    "file": "assets/videos/vid_harappa_brick_city.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 590.95,
+    "end": 597.63,
+    "mediaType": "video",
+    "beatId": "ch6_03",
+    "key": "vid_tamil_nadu_temple",
+    "file": "assets/videos/vid_tamil_nadu_temple.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 597.63,
+    "end": 605.923,
+    "mediaType": "image",
+    "beatId": "ch6_04",
+    "key": "img_rosetta_stone",
+    "subjectCaption": "The Rosetta Stone \u2014 The Bilingual Key to Egyptian",
+    "file": "assets/images/wm_img_rosetta_stone.jpg"
+  },
+  {
+    "start": 605.923,
+    "end": 614.215,
+    "mediaType": "video",
+    "beatId": "ch6_04",
+    "key": "vid_egypt_hieroglyphs",
+    "file": "assets/videos/vid_egypt_hieroglyphs.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 614.215,
+    "end": 622.507,
+    "mediaType": "3d",
+    "beatId": "ch6_04",
+    "key": "3d_stalin_prize_quote",
+    "threeDScene": "3d_document_artifact",
+    "threeDProps": {
+      "eraLabel": "TAMIL NADU \u2014 JANUARY 2025 ($1,000,000 PRIZE)",
+      "title": "M. K. Stalin, Chief Minister of Tamil Nadu",
+      "documentQuote": "It remains a mystery even after 100 years."
+    }
+  },
+  {
+    "start": 622.507,
+    "end": 630.8,
+    "mediaType": "video",
+    "beatId": "ch6_04",
+    "key": "vid_indus_mohenjo_daro",
+    "file": "assets/videos/vid_indus_mohenjo_daro.mp4",
+    "videoStartSec": 3.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 630.8,
+    "end": 638.987,
+    "mediaType": "video",
+    "beatId": "ch7_01",
+    "key": "vid_hittite_hattusa",
+    "file": "assets/videos/vid_babylon_mesopotamia.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 638.987,
+    "end": 647.173,
+    "mediaType": "video",
+    "beatId": "ch7_01",
+    "key": "vid_clay_tablet_writing",
+    "file": "assets/videos/vid_clay_pottery_stamping.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 647.173,
+    "end": 655.36,
+    "mediaType": "3d",
+    "beatId": "ch7_01",
+    "key": "3d_hittite_quote",
+    "threeDScene": "3d_document_artifact",
+    "threeDProps": {
+      "eraLabel": "BEDRICH HROZNY \u2014 1915\u20131917",
+      "title": "The Hittite Breakthrough",
+      "documentQuote": "nu NINDA-an ezzatteni, watar-ma ekutteni \u2014 now you will eat bread, and drink water."
+    }
+  },
+  {
+    "start": 655.36,
+    "end": 663.428,
+    "mediaType": "3d",
+    "beatId": "ch7_02",
+    "key": "3d_timeline_decipherment",
+    "threeDScene": "3d_timeline_corridor",
+    "threeDProps": {
+      "eraLabel": "A CENTURY OF CODEBREAKING",
+      "title": "What Cracked \u2014 And What Did Not",
+      "events": [
+        {
+          "year": "1900",
+          "title": "Evans Digs Knossos"
+        },
+        {
+          "year": "1915",
+          "title": "Hrozny Reads Hittite"
+        },
+        {
+          "year": "1924",
+          "title": "Indus Civilization Announced"
+        },
+        {
+          "year": "1952",
+          "title": "Ventris Cracks Linear B"
+        },
+        {
+          "year": "2025",
+          "title": "Linear A & Indus Still Silent"
+        }
+      ]
+    }
+  },
+  {
+    "start": 663.428,
+    "end": 671.495,
+    "mediaType": "video",
+    "beatId": "ch7_02",
+    "key": "vid_hittite_hattusa",
+    "file": "assets/videos/vid_babylon_mesopotamia.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 671.495,
+    "end": 679.562,
+    "mediaType": "video",
+    "beatId": "ch7_02",
+    "key": "vid_babylon_mesopotamia",
+    "file": "assets/videos/vid_babylon_mesopotamia.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 679.562,
+    "end": 687.63,
+    "mediaType": "video",
+    "beatId": "ch7_02",
+    "key": "vid_archaeology_dig",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 1.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 687.63,
+    "end": 695.743,
+    "mediaType": "video",
+    "beatId": "ch7_03",
+    "key": "vid_archaeology_dig",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 695.743,
+    "end": 703.857,
+    "mediaType": "video",
+    "beatId": "ch7_03",
+    "key": "vid_crete_landscape",
+    "file": "assets/videos/vid_crete_landscape.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 703.857,
+    "end": 711.97,
+    "mediaType": "video",
+    "beatId": "ch7_03",
+    "key": "vid_indus_mohenjo_daro",
+    "file": "assets/videos/vid_indus_mohenjo_daro.mp4",
+    "videoStartSec": 1.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 711.97,
+    "end": 719.247,
+    "mediaType": "video",
+    "beatId": "epi_01",
+    "key": "vid_phaistos_crete",
+    "file": "assets/videos/vid_phaistos_crete.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 719.247,
+    "end": 726.523,
+    "mediaType": "image",
+    "beatId": "epi_01",
+    "key": "img_phaistos_disc",
+    "subjectCaption": "The Phaistos Disc (c. 1850\u20131600 BC) \u2014 Heraklion Archaeological Museum",
+    "file": "assets/images/wm_img_phaistos_disc.jpg"
+  },
+  {
+    "start": 726.523,
+    "end": 733.8,
+    "mediaType": "video",
+    "beatId": "epi_01",
+    "key": "vid_phaistos_crete",
+    "file": "assets/videos/vid_phaistos_crete.mp4",
+    "videoStartSec": 4.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 733.8,
+    "end": 740.64,
+    "mediaType": "video",
+    "beatId": "epi_02",
+    "key": "vid_clay_pottery_stamping",
+    "file": "assets/videos/vid_clay_pottery_stamping.mp4",
+    "videoStartSec": 0.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 740.64,
+    "end": 747.48,
+    "mediaType": "video",
+    "beatId": "epi_02",
+    "key": "vid_clay_pottery_stamping",
+    "file": "assets/videos/vid_clay_pottery_stamping.mp4",
+    "videoStartSec": 5.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 747.48,
+    "end": 754.32,
+    "mediaType": "image",
+    "beatId": "epi_02",
+    "key": "img_phaistos_disc",
+    "subjectCaption": "45 Stamped Signs, ~241 Impressions \u2014 One Unique Disc",
+    "file": "assets/images/wm_img_phaistos_disc.jpg"
+  },
+  {
+    "start": 754.32,
+    "end": 761.16,
+    "mediaType": "video",
+    "beatId": "epi_02",
+    "key": "vid_museum_artifacts",
+    "file": "assets/videos/vid_museum_artifacts.mp4",
+    "videoStartSec": 1.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 761.16,
+    "end": 769.67,
+    "mediaType": "video",
+    "beatId": "epi_03",
+    "key": "vid_fire_destruction",
+    "file": "assets/videos/vid_fire_destruction.mp4",
+    "videoStartSec": 3.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 769.67,
+    "end": 778.18,
+    "mediaType": "video",
+    "beatId": "epi_03",
+    "key": "vid_aegean_sea",
+    "file": "assets/videos/vid_aegean_sea.mp4",
+    "videoStartSec": 2.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 778.18,
+    "end": 786.69,
+    "mediaType": "video",
+    "beatId": "epi_03",
+    "key": "vid_knossos_ruins",
+    "file": "assets/videos/vid_knossos_ruins.mp4",
+    "videoStartSec": 6.0,
+    "playbackRate": 1.0
+  },
+  {
+    "start": 786.69,
+    "end": 795.2,
+    "mediaType": "video",
+    "beatId": "epi_03",
+    "key": "vid_crete_landscape",
+    "file": "assets/videos/vid_crete_landscape.mp4",
+    "videoStartSec": 1.0,
+    "playbackRate": 1.0
+  }
+]

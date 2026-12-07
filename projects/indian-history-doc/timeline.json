@@ -1,0 +1,1031 @@
+{
+  "title": "5000 Years of Indian History in 10 Minutes",
+  "channel": "History Unfolded",
+  "voice": "en-US-AndrewNeural",
+  "totalWords": 1392,
+  "totalDuration": 575.04,
+  "beats": [
+    {
+      "id": "hook_01",
+      "section": "Hook",
+      "caption": "Mohenjo-daro, c. 2500 BCE",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": true,
+      "text": "Four and a half thousand years ago, in a city on the banks of the Indus River, someone built a covered drain. It ran beside a brick street laid out on a grid, carrying waste water away from homes that had their own bathing rooms. The city was Mohenjo-daro. Few places on Earth at that time had anything like it. And within a few centuries, the people who built it would fade from memory so completely that their city was not properly identified until the 1920s.",
+      "audioFile": "assets/narration/hook_01.mp3",
+      "audioDuration": 28.49,
+      "startTime": 0.6,
+      "endTime": 30.09,
+      "duration": 29.49
+    },
+    {
+      "id": "hook_02",
+      "section": "Hook",
+      "caption": "",
+      "titleCard": "5000 Years of Indian History",
+      "endCard": "",
+      "mapOverlay": "subcontinent",
+      "swell": true,
+      "text": "That is where the story of India begins. Five thousand years, from those brick streets to a single midnight in 1947. Let's unfold it.",
+      "audioFile": "assets/narration/hook_02.mp3",
+      "audioDuration": 9.31,
+      "startTime": 30.09,
+      "endTime": 41.4,
+      "duration": 11.31
+    },
+    {
+      "id": "indus_01",
+      "section": "The Indus Valley",
+      "caption": "c. 2600 to 1900 BCE",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "indus",
+      "swell": false,
+      "text": "The Indus Valley Civilization, also called Harappan after the first city excavated, reached its height between about 2600 and 1900 BCE. It stretched across what is now Pakistan and north-west India, covering more land than ancient Egypt or Mesopotamia. Its cities used bricks of standard proportions and weights of standard size. Its merchants traded with Mesopotamia, where texts mention a distant land called Meluhha that many historians identify with the Indus region.",
+      "audioFile": "assets/narration/indus_01.mp3",
+      "audioDuration": 30.6,
+      "startTime": 41.4,
+      "endTime": 73.0,
+      "duration": 31.6
+    },
+    {
+      "id": "indus_02",
+      "section": "The Indus Valley",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "They also left writing: short inscriptions on small stone seals, often beside carvings of animals. No one has deciphered them. We can walk through their streets, but we cannot read a single sentence they wrote.",
+      "audioFile": "assets/narration/indus_02.mp3",
+      "audioDuration": 12.84,
+      "startTime": 73.0,
+      "endTime": 86.84,
+      "duration": 13.84
+    },
+    {
+      "id": "indus_03",
+      "section": "The Indus Valley",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "Around 1900 BCE, the great cities began to empty. The likeliest explanations involve shifting rivers and weakening monsoon rains, though historians still debate how much each mattered. There was no single dramatic collapse. People moved east and south into smaller villages, and the cities fell silent.",
+      "audioFile": "assets/narration/indus_03.mp3",
+      "audioDuration": 19.25,
+      "startTime": 86.84,
+      "endTime": 108.09,
+      "duration": 21.25
+    },
+    {
+      "id": "vedic_01",
+      "section": "The Vedic Age",
+      "caption": "c. 1500 BCE",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "The next chapter is told mostly through sound. From around 1500 BCE, people speaking an early form of Sanskrit composed the Vedas, hymns memorized and recited with such precision that they were passed down by voice for many centuries before anyone wrote them down. The oldest, the Rigveda, is among the oldest religious texts still in use anywhere in the world.",
+      "audioFile": "assets/narration/vedic_01.mp3",
+      "audioDuration": 22.56,
+      "startTime": 108.09,
+      "endTime": 131.65,
+      "duration": 23.56
+    },
+    {
+      "id": "vedic_02",
+      "section": "The Vedic Age",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "Across the plains of the Ganges, society grew more structured. Kingdoms formed, and the idea of varna, a social order that would later harden into the caste system, took shape.",
+      "audioFile": "assets/narration/vedic_02.mp3",
+      "audioDuration": 11.28,
+      "startTime": 131.65,
+      "endTime": 144.93,
+      "duration": 13.28
+    },
+    {
+      "id": "buddha_01",
+      "section": "Buddha and Mahavira",
+      "caption": "6th to 5th century BCE",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "mahajanapadas",
+      "swell": false,
+      "text": "By the sixth and fifth centuries BCE, northern India was a patchwork of sixteen major states, the Mahajanapadas. Cities grew again, and with them came new questions about how to live. A prince named Siddhartha Gautama left his palace to search for the cause of suffering, and became the Buddha. Around the same time, Mahavira taught the path that became Jainism, built on non-violence toward every living thing. Both movements challenged the authority of priestly ritual, and both would outlive every kingdom of their age.",
+      "audioFile": "assets/narration/buddha_01.mp3",
+      "audioDuration": 31.78,
+      "startTime": 144.93,
+      "endTime": 178.71,
+      "duration": 33.78
+    },
+    {
+      "id": "maurya_01",
+      "section": "Alexander and the Mauryas",
+      "caption": "326 BCE",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "In 326 BCE, Alexander the Great crossed into the Punjab. He defeated King Porus at the Hydaspes River, but his exhausted army refused to march any further east, and he turned back.",
+      "audioFile": "assets/narration/maurya_01.mp3",
+      "audioDuration": 12.96,
+      "startTime": 178.71,
+      "endTime": 192.67,
+      "duration": 13.96
+    },
+    {
+      "id": "maurya_02",
+      "section": "Alexander and the Mauryas",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "maurya",
+      "swell": false,
+      "text": "Within a few years, a young ruler named Chandragupta Maurya seized power in the kingdom of Magadha and built the first empire to unite most of the subcontinent. His grandson Ashoka would become its most famous ruler, remembered less for his conquests than for what happened after one of them.",
+      "audioFile": "assets/narration/maurya_02.mp3",
+      "audioDuration": 16.61,
+      "startTime": 192.67,
+      "endTime": 210.28,
+      "duration": 17.61
+    },
+    {
+      "id": "maurya_03",
+      "section": "Alexander and the Mauryas",
+      "caption": "Kalinga, c. 261 BCE",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": true,
+      "text": "Around 261 BCE, Ashoka invaded Kalinga, on India's east coast. By his own account, later carved in stone, a hundred and fifty thousand people were deported and a hundred thousand were killed. Then he did something almost no conqueror does. He publicly expressed remorse.",
+      "audioFile": "assets/narration/maurya_03.mp3",
+      "audioDuration": 18.0,
+      "startTime": 210.28,
+      "endTime": 229.48,
+      "duration": 19.2
+    },
+    {
+      "id": "maurya_04",
+      "section": "Alexander and the Mauryas",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "He embraced Buddhism and had his edicts, on tolerance, on kindness to animals, on respect for every faith, carved onto rocks and pillars across his empire. One of those pillars was crowned with four lions standing back to back. Today, that lion capital is the national emblem of India.",
+      "audioFile": "assets/narration/maurya_04.mp3",
+      "audioDuration": 18.24,
+      "startTime": 229.48,
+      "endTime": 249.72,
+      "duration": 20.24
+    },
+    {
+      "id": "classical_01",
+      "section": "The Classical Age",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "After the Mauryas fell, India was divided again, but trade flourished. Indian pepper, cotton and gems flowed west to Rome, while Buddhism travelled along the Silk Road into Central Asia and China.",
+      "audioFile": "assets/narration/classical_01.mp3",
+      "audioDuration": 12.84,
+      "startTime": 249.72,
+      "endTime": 263.56,
+      "duration": 13.84
+    },
+    {
+      "id": "classical_02",
+      "section": "The Classical Age",
+      "caption": "Gupta Empire, 4th to 6th century CE",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "gupta",
+      "swell": false,
+      "text": "Then, from the fourth century CE, the Gupta Empire ushered in what many historians call India's classical age. The poet Kalidasa wrote plays that are still performed today. In 499, the mathematician Aryabhata proposed that the Earth turns on its own axis.",
+      "audioFile": "assets/narration/classical_02.mp3",
+      "audioDuration": 16.85,
+      "startTime": 263.56,
+      "endTime": 281.41,
+      "duration": 17.85
+    },
+    {
+      "id": "classical_03",
+      "section": "The Classical Age",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "And Indian mathematicians developed the decimal place-value system, with zero treated as a number in its own right. Brahmagupta set out rules for calculating with zero in the seventh century. Arab scholars carried the system west, and today it appears on every screen in the world, including the one you are watching now.",
+      "audioFile": "assets/narration/classical_03.mp3",
+      "audioDuration": 19.22,
+      "startTime": 281.41,
+      "endTime": 302.63,
+      "duration": 21.22
+    },
+    {
+      "id": "chola_01",
+      "section": "The South and the Cholas",
+      "caption": "Chola Empire, c. 1010 CE",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "chola",
+      "swell": false,
+      "text": "History did not only happen in the north. In the far south, the Chola dynasty built a power that reached across the sea. Around 1010, the king Rajaraja Chola completed the Brihadeeswarar Temple at Thanjavur, its great tower rising about sixty-six metres. His son Rajendra sent a fleet across the Bay of Bengal to attack the Srivijaya kingdom in South-East Asia, one of the very few overseas military campaigns by any Indian state before modern times.",
+      "audioFile": "assets/narration/chola_01.mp3",
+      "audioDuration": 29.23,
+      "startTime": 302.63,
+      "endTime": 333.86,
+      "duration": 31.23
+    },
+    {
+      "id": "mughal_01",
+      "section": "Sultans and Mughals",
+      "caption": "Delhi Sultanate, 1206",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "delhi_sultanate",
+      "swell": false,
+      "text": "From the north-west, new powers arrived. In 1206 the Delhi Sultanate was founded, and for more than three centuries a series of dynasties ruled from Delhi, bringing Persian art, architecture and Islam deeper into Indian life. In the south, the Vijayanagara Empire rose to resist them, and its capital at Hampi grew into one of the largest cities of its time, until it was sacked after the Battle of Talikota in 1565.",
+      "audioFile": "assets/narration/mughal_01.mp3",
+      "audioDuration": 27.38,
+      "startTime": 333.86,
+      "endTime": 362.24,
+      "duration": 28.38
+    },
+    {
+      "id": "mughal_02",
+      "section": "Sultans and Mughals",
+      "caption": "Mughal Empire, 1526",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "mughal",
+      "swell": false,
+      "text": "In 1526, Babur, a descendant of both Timur and Genghis Khan, defeated the Sultan of Delhi at Panipat and founded the Mughal Empire. His grandson Akbar ruled for nearly fifty years, brought Hindu nobles into his government, and hosted debates between scholars of many faiths. Akbar's grandson, Shah Jahan, built the Taj Mahal as a tomb for his wife Mumtaz Mahal, who died giving birth to their fourteenth child.",
+      "audioFile": "assets/narration/mughal_02.mp3",
+      "audioDuration": 27.86,
+      "startTime": 362.24,
+      "endTime": 391.1,
+      "duration": 28.86
+    },
+    {
+      "id": "mughal_03",
+      "section": "Sultans and Mughals",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "maratha",
+      "swell": false,
+      "text": "At its height, Mughal India was one of the richest places on Earth. The economic historian Angus Maddison estimated that around 1700 the subcontinent produced roughly a quarter of the world's economic output. But after the emperor Aurangzeb died in 1707, the empire began to fracture, and the Marathas, whose kingdom had been founded by Shivaji, rose to dominate much of India.",
+      "audioFile": "assets/narration/mughal_03.mp3",
+      "audioDuration": 24.46,
+      "startTime": 391.1,
+      "endTime": 417.56,
+      "duration": 26.46
+    },
+    {
+      "id": "raj_01",
+      "section": "The Company and the Raj",
+      "caption": "1498 \u00b7 1757",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "eic",
+      "swell": false,
+      "text": "Meanwhile, Europeans had arrived by sea. Vasco da Gama reached Calicut in 1498. In 1600, a group of London merchants received a royal charter as the East India Company. It came to trade. But in 1757, at the Battle of Plassey in Bengal, its forces defeated the Nawab, and a trading company began to govern land. Within a hundred years, with its own army, it controlled most of the subcontinent.",
+      "audioFile": "assets/narration/raj_01.mp3",
+      "audioDuration": 28.08,
+      "startTime": 417.56,
+      "endTime": 446.64,
+      "duration": 29.08
+    },
+    {
+      "id": "raj_02",
+      "section": "The Company and the Raj",
+      "caption": "1857 \u00b7 1858",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "In 1857, Indian soldiers in the Company's army rebelled, and the uprising spread across the north. It was crushed, but it ended the Company's rule. In 1858, the British Crown took direct control, and the British Raj began.",
+      "audioFile": "assets/narration/raj_02.mp3",
+      "audioDuration": 15.41,
+      "startTime": 446.64,
+      "endTime": 464.05,
+      "duration": 17.41
+    },
+    {
+      "id": "freedom_01",
+      "section": "The Road to Freedom",
+      "caption": "1885 \u00b7 1915",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "The Indian National Congress was founded in 1885. At first it asked for reforms. Over time, it demanded independence. Its most famous leader, Mohandas Gandhi, had developed a method of non-violent mass resistance in South Africa and brought it home in 1915.",
+      "audioFile": "assets/narration/freedom_01.mp3",
+      "audioDuration": 18.29,
+      "startTime": 464.05,
+      "endTime": 483.34,
+      "duration": 19.29
+    },
+    {
+      "id": "freedom_02",
+      "section": "The Road to Freedom",
+      "caption": "Salt March, 1930",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": true,
+      "text": "Britain held a monopoly on salt, and taxed it. In 1930, Gandhi, then sixty years old, walked with his followers about three hundred and eighty-five kilometres to the sea at Dandi, picked up a handful of salt, and broke the law. Tens of thousands followed him into prison. In 1942, the Quit India movement told Britain plainly to leave.",
+      "audioFile": "assets/narration/freedom_02.mp3",
+      "audioDuration": 22.1,
+      "startTime": 483.34,
+      "endTime": 507.44,
+      "duration": 24.1
+    },
+    {
+      "id": "partition_01",
+      "section": "1947",
+      "caption": "15 August 1947",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": true,
+      "text": "At midnight on the fifteenth of August 1947, India became independent. But freedom came with partition.",
+      "audioFile": "assets/narration/partition_01.mp3",
+      "audioDuration": 7.56,
+      "startTime": 507.44,
+      "endTime": 516.0,
+      "duration": 8.56
+    },
+    {
+      "id": "partition_02",
+      "section": "1947",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "partition",
+      "swell": true,
+      "text": "British India was divided into two nations, India and Pakistan. Millions crossed the new borders in both directions, in one of the largest migrations in human history, and the violence that followed killed hundreds of thousands of people, perhaps as many as two million.",
+      "audioFile": "assets/narration/partition_02.mp3",
+      "audioDuration": 17.09,
+      "startTime": 516.0,
+      "endTime": 534.09,
+      "duration": 18.09
+    },
+    {
+      "id": "partition_03",
+      "section": "1947",
+      "caption": "26 January 1950",
+      "titleCard": "",
+      "endCard": "",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "Two and a half years later, on the twenty-sixth of January 1950, India adopted its constitution and became a republic.",
+      "audioFile": "assets/narration/partition_03.mp3",
+      "audioDuration": 8.74,
+      "startTime": 534.09,
+      "endTime": 544.83,
+      "duration": 10.74
+    },
+    {
+      "id": "ending_01",
+      "section": "Ending",
+      "caption": "",
+      "titleCard": "",
+      "endCard": "History Unfolded",
+      "mapOverlay": "",
+      "swell": false,
+      "text": "Five thousand years ago, people on the Indus built covered drains beneath streets laid out on a grid, and then their cities fell silent. We still cannot read their words. But nearly everything that came after them is still written into India today: in the lions on its emblem, in the zero on every screen, in the temples of Thanjavur, and in a date, the fifteenth of August, that began with an old man walking to the sea for a handful of salt.",
+      "audioFile": "assets/narration/ending_01.mp3",
+      "audioDuration": 26.21,
+      "startTime": 544.83,
+      "endTime": 575.04,
+      "duration": 30.21
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.7,
+      "end": 5.248,
+      "text": "Four and a half thousand years ago in\na city on the banks of the Indus River"
+    },
+    {
+      "start": 5.487,
+      "end": 9.68,
+      "text": "someone built a covered drain It ran\nbeside a brick street laid out on a"
+    },
+    {
+      "start": 9.573,
+      "end": 14.241,
+      "text": "grid carrying waste water away from\nhomes that had their own bathing rooms"
+    },
+    {
+      "start": 14.506,
+      "end": 19.267,
+      "text": "The city was Mohenjo-daro Few places\non Earth at that time had anything"
+    },
+    {
+      "start": 19.161,
+      "end": 23.39,
+      "text": "like it And within a few centuries the\npeople who built it would fade from"
+    },
+    {
+      "start": 23.283,
+      "end": 27.712,
+      "text": "memory so completely that their city\nwas not properly identified until the"
+    },
+    {
+      "start": 27.605,
+      "end": 28.802,
+      "text": "1920s"
+    },
+    {
+      "start": 30.19,
+      "end": 34.795,
+      "text": "That is where the story of India begins\nFive thousand years from those brick"
+    },
+    {
+      "start": 34.688,
+      "end": 39.13,
+      "text": "streets to a single midnight\nin 1947 Let's unfold it"
+    },
+    {
+      "start": 41.5,
+      "end": 45.902,
+      "text": "The Indus Valley Civilization also\ncalled Harappan after the first city"
+    },
+    {
+      "start": 45.795,
+      "end": 52.394,
+      "text": "excavated reached its height between\nabout 2600 and 1900 BCE It stretched"
+    },
+    {
+      "start": 52.288,
+      "end": 56.982,
+      "text": "across what is now Pakistan and\nnorth-west India covering more land than"
+    },
+    {
+      "start": 56.889,
+      "end": 61.756,
+      "text": "ancient Egypt or Mesopotamia Its cities\nused bricks of standard proportions"
+    },
+    {
+      "start": 61.649,
+      "end": 66.344,
+      "text": "and weights of standard size Its\nmerchants traded with Mesopotamia where"
+    },
+    {
+      "start": 66.237,
+      "end": 70.692,
+      "text": "texts mention a distant land called\nMeluhha that many historians identify"
+    },
+    {
+      "start": 70.586,
+      "end": 71.716,
+      "text": "with the Indus region"
+    },
+    {
+      "start": 73.1,
+      "end": 78.193,
+      "text": "They also left writing short inscriptions\non small stone seals often beside"
+    },
+    {
+      "start": 78.087,
+      "end": 82.412,
+      "text": "carvings of animals No one has deciphered\nthem We can walk through their"
+    },
+    {
+      "start": 82.305,
+      "end": 85.55,
+      "text": "streets but we cannot read\na single sentence they wrote"
+    },
+    {
+      "start": 86.94,
+      "end": 92.741,
+      "text": "Around 1900 BCE the great cities began\nto empty The likeliest explanations"
+    },
+    {
+      "start": 92.635,
+      "end": 97.063,
+      "text": "involve shifting rivers and weakening\nmonsoon rains though historians still"
+    },
+    {
+      "start": 96.957,
+      "end": 101.864,
+      "text": "debate how much each mattered There\nwas no single dramatic collapse People"
+    },
+    {
+      "start": 101.757,
+      "end": 105.8,
+      "text": "moved east and south into smaller\nvillages and the cities fell silent"
+    },
+    {
+      "start": 108.19,
+      "end": 113.686,
+      "text": "The next chapter is told mostly through\nsound From around 1500 BCE people"
+    },
+    {
+      "start": 113.579,
+      "end": 118.273,
+      "text": "speaking an early form of Sanskrit\ncomposed the Vedas hymns memorized and"
+    },
+    {
+      "start": 118.167,
+      "end": 122.023,
+      "text": "recited with such precision that they\nwere passed down by voice for many"
+    },
+    {
+      "start": 121.917,
+      "end": 127.17,
+      "text": "centuries before anyone wrote them down\nThe oldest the Rigveda is among the"
+    },
+    {
+      "start": 127.089,
+      "end": 130.361,
+      "text": "oldest religious texts still\nin use anywhere in the world"
+    },
+    {
+      "start": 131.75,
+      "end": 136.847,
+      "text": "Across the plains of the Ganges society\ngrew more structured Kingdoms formed"
+    },
+    {
+      "start": 136.993,
+      "end": 141.381,
+      "text": "and the idea of varna a social order\nthat would later harden into the caste"
+    },
+    {
+      "start": 141.274,
+      "end": 142.658,
+      "text": "system took shape"
+    },
+    {
+      "start": 145.03,
+      "end": 149.645,
+      "text": "By the sixth and fifth centuries BCE\nnorthern India was a patchwork of"
+    },
+    {
+      "start": 149.538,
+      "end": 155.073,
+      "text": "sixteen major states the Mahajanapadas\nCities grew again and with them came"
+    },
+    {
+      "start": 154.967,
+      "end": 159.382,
+      "text": "new questions about how to live A prince\nnamed Siddhartha Gautama left his"
+    },
+    {
+      "start": 159.275,
+      "end": 163.637,
+      "text": "palace to search for the cause of\nsuffering and became the Buddha Around"
+    },
+    {
+      "start": 163.531,
+      "end": 167.866,
+      "text": "the same time Mahavira taught the\npath that became Jainism built on"
+    },
+    {
+      "start": 167.759,
+      "end": 171.829,
+      "text": "non-violence toward every living\nthing Both movements challenged the"
+    },
+    {
+      "start": 171.722,
+      "end": 176.018,
+      "text": "authority of priestly ritual and both\nwould outlive every kingdom of their"
+    },
+    {
+      "start": 175.911,
+      "end": 176.43,
+      "text": "age"
+    },
+    {
+      "start": 178.81,
+      "end": 184.651,
+      "text": "In 326 BCE Alexander the Great crossed\ninto the Punjab He defeated King"
+    },
+    {
+      "start": 184.545,
+      "end": 189.372,
+      "text": "Porus at the Hydaspes River but his\nexhausted army refused to march any"
+    },
+    {
+      "start": 189.265,
+      "end": 191.393,
+      "text": "further east and he turned back"
+    },
+    {
+      "start": 192.77,
+      "end": 197.132,
+      "text": "Within a few years a young ruler named\nChandragupta Maurya seized power in"
+    },
+    {
+      "start": 197.025,
+      "end": 201.015,
+      "text": "the kingdom of Magadha and built the\nfirst empire to unite most of the"
+    },
+    {
+      "start": 200.908,
+      "end": 205.234,
+      "text": "subcontinent His grandson Ashoka\nwould become its most famous ruler"
+    },
+    {
+      "start": 205.526,
+      "end": 209.01,
+      "text": "remembered less for his conquests than\nfor what happened after one of them"
+    },
+    {
+      "start": 210.38,
+      "end": 216.594,
+      "text": "Around 261 BCE Ashoka invaded Kalinga\non India's east coast By his own"
+    },
+    {
+      "start": 216.487,
+      "end": 220.716,
+      "text": "account later carved in stone a\nhundred and fifty thousand people were"
+    },
+    {
+      "start": 220.609,
+      "end": 224.931,
+      "text": "deported and a hundred thousand were\nkilled Then he did something almost no"
+    },
+    {
+      "start": 224.825,
+      "end": 228.003,
+      "text": "conqueror does He publicly\nexpressed remorse"
+    },
+    {
+      "start": 229.58,
+      "end": 234.58,
+      "text": "He embraced Buddhism and had his edicts\non tolerance on kindness to animals"
+    },
+    {
+      "start": 234.753,
+      "end": 239.58,
+      "text": "on respect for every faith carved onto\nrocks and pillars across his empire"
+    },
+    {
+      "start": 239.849,
+      "end": 243.626,
+      "text": "One of those pillars was crowned with\nfour lions standing back to back"
+    },
+    {
+      "start": 243.892,
+      "end": 247.443,
+      "text": "Today that lion capital is\nthe national emblem of India"
+    },
+    {
+      "start": 249.82,
+      "end": 255.382,
+      "text": "After the Mauryas fell India was divided\nagain but trade flourished Indian"
+    },
+    {
+      "start": 255.275,
+      "end": 259.81,
+      "text": "pepper cotton and gems flowed west to\nRome while Buddhism travelled along"
+    },
+    {
+      "start": 259.704,
+      "end": 262.284,
+      "text": "the Silk Road into\nCentral Asia and China"
+    },
+    {
+      "start": 263.66,
+      "end": 268.315,
+      "text": "Then from the fourth century CE the\nGupta Empire ushered in what many"
+    },
+    {
+      "start": 268.208,
+      "end": 273.265,
+      "text": "historians call India's classical age\nThe poet Kalidasa wrote plays that"
+    },
+    {
+      "start": 273.158,
+      "end": 278.225,
+      "text": "are still performed today In 499 the\nmathematician Aryabhata proposed that"
+    },
+    {
+      "start": 278.118,
+      "end": 280.126,
+      "text": "the Earth turns on its own axis"
+    },
+    {
+      "start": 281.51,
+      "end": 286.311,
+      "text": "And Indian mathematicians developed the\ndecimal place-value system with zero"
+    },
+    {
+      "start": 286.204,
+      "end": 290.45,
+      "text": "treated as a number in its own\nright Brahmagupta set out rules for"
+    },
+    {
+      "start": 290.343,
+      "end": 294.599,
+      "text": "calculating with zero in the seventh\ncentury Arab scholars carried the"
+    },
+    {
+      "start": 294.492,
+      "end": 299.186,
+      "text": "system west and today it appears on\nevery screen in the world including the"
+    },
+    {
+      "start": 299.08,
+      "end": 300.343,
+      "text": "one you are watching now"
+    },
+    {
+      "start": 302.73,
+      "end": 307.68,
+      "text": "History did not only happen in the\nnorth In the far south the Chola dynasty"
+    },
+    {
+      "start": 307.574,
+      "end": 312.946,
+      "text": "built a power that reached across\nthe sea Around 1010 the king Rajaraja"
+    },
+    {
+      "start": 312.84,
+      "end": 317.414,
+      "text": "Chola completed the Brihadeeswarar\nTemple at Thanjavur its great tower"
+    },
+    {
+      "start": 317.308,
+      "end": 322.069,
+      "text": "rising about sixty-six metres His son\nRajendra sent a fleet across the Bay"
+    },
+    {
+      "start": 321.962,
+      "end": 326.444,
+      "text": "of Bengal to attack the Srivijaya\nkingdom in South-East Asia one of the"
+    },
+    {
+      "start": 326.337,
+      "end": 331.085,
+      "text": "very few overseas military campaigns\nby any Indian state before modern"
+    },
+    {
+      "start": 330.978,
+      "end": 331.59,
+      "text": "times"
+    },
+    {
+      "start": 333.96,
+      "end": 338.91,
+      "text": "From the north-west new powers arrived\nIn 1206 the Delhi Sultanate was"
+    },
+    {
+      "start": 338.804,
+      "end": 343.206,
+      "text": "founded and for more than three centuries\na series of dynasties ruled from"
+    },
+    {
+      "start": 343.099,
+      "end": 348.272,
+      "text": "Delhi bringing Persian art architecture\nand Islam deeper into Indian life"
+    },
+    {
+      "start": 348.538,
+      "end": 353.405,
+      "text": "In the south the Vijayanagara Empire\nrose to resist them and its capital at"
+    },
+    {
+      "start": 353.298,
+      "end": 357.541,
+      "text": "Hampi grew into one of the largest\ncities of its time until it was sacked"
+    },
+    {
+      "start": 357.434,
+      "end": 360.958,
+      "text": "after the Battle of Talikota in 1565"
+    },
+    {
+      "start": 362.34,
+      "end": 368.364,
+      "text": "In 1526 Babur a descendant of both\nTimur and Genghis Khan defeated the"
+    },
+    {
+      "start": 368.258,
+      "end": 373.58,
+      "text": "Sultan of Delhi at Panipat and founded\nthe Mughal Empire His grandson Akbar"
+    },
+    {
+      "start": 373.474,
+      "end": 377.902,
+      "text": "ruled for nearly fifty years brought\nHindu nobles into his government and"
+    },
+    {
+      "start": 377.795,
+      "end": 383.594,
+      "text": "hosted debates between scholars of many\nfaiths Akbar's grandson Shah Jahan"
+    },
+    {
+      "start": 383.833,
+      "end": 388.168,
+      "text": "built the Taj Mahal as a tomb for\nhis wife Mumtaz Mahal who died giving"
+    },
+    {
+      "start": 388.061,
+      "end": 389.817,
+      "text": "birth to their fourteenth child"
+    },
+    {
+      "start": 391.2,
+      "end": 395.632,
+      "text": "At its height Mughal India was one\nof the richest places on Earth The"
+    },
+    {
+      "start": 395.525,
+      "end": 399.954,
+      "text": "economic historian Angus Maddison\nestimated that around 1700 the"
+    },
+    {
+      "start": 399.847,
+      "end": 404.661,
+      "text": "subcontinent produced roughly a quarter\nof the world's economic output But"
+    },
+    {
+      "start": 404.554,
+      "end": 410.033,
+      "text": "after the emperor Aurangzeb died in\n1707 the empire began to fracture and"
+    },
+    {
+      "start": 409.927,
+      "end": 414.541,
+      "text": "the Marathas whose kingdom had been\nfounded by Shivaji rose to dominate"
+    },
+    {
+      "start": 414.435,
+      "end": 415.273,
+      "text": "much of India"
+    },
+    {
+      "start": 417.66,
+      "end": 424.538,
+      "text": "Meanwhile Europeans had arrived by sea\nVasco da Gama reached Calicut in 1498"
+    },
+    {
+      "start": 424.804,
+      "end": 429.685,
+      "text": "In 1600 a group of London merchants\nreceived a royal charter as the East"
+    },
+    {
+      "start": 429.578,
+      "end": 435.363,
+      "text": "India Company It came to trade But\nin 1757 at the Battle of Plassey in"
+    },
+    {
+      "start": 435.256,
+      "end": 440.15,
+      "text": "Bengal its forces defeated the Nawab\nand a trading company began to govern"
+    },
+    {
+      "start": 440.043,
+      "end": 444.525,
+      "text": "land Within a hundred years with its\nown army it controlled most of the"
+    },
+    {
+      "start": 444.418,
+      "end": 445.363,
+      "text": "subcontinent"
+    },
+    {
+      "start": 446.74,
+      "end": 452.139,
+      "text": "In 1857 Indian soldiers in the\nCompany's army rebelled and the uprising"
+    },
+    {
+      "start": 452.033,
+      "end": 456.198,
+      "text": "spread across the north It was crushed\nbut it ended the Company's rule"
+    },
+    {
+      "start": 456.464,
+      "end": 461.77,
+      "text": "In 1858 the British Crown took direct\ncontrol and the British Raj began"
+    },
+    {
+      "start": 464.15,
+      "end": 469.446,
+      "text": "The Indian National Congress was\nfounded in 1885 At first it asked for"
+    },
+    {
+      "start": 469.339,
+      "end": 475.217,
+      "text": "reforms Over time it demanded independence\nIts most famous leader Mohandas"
+    },
+    {
+      "start": 475.111,
+      "end": 479.419,
+      "text": "Gandhi had developed a method of\nnon-violent mass resistance in South"
+    },
+    {
+      "start": 479.313,
+      "end": 482.052,
+      "text": "Africa and brought it home in 1915"
+    },
+    {
+      "start": 483.44,
+      "end": 489.773,
+      "text": "Britain held a monopoly on salt and\ntaxed it In 1930 Gandhi then sixty years"
+    },
+    {
+      "start": 489.667,
+      "end": 493.244,
+      "text": "old walked with his followers\nabout three hundred and eighty-five"
+    },
+    {
+      "start": 493.137,
+      "end": 497.712,
+      "text": "kilometres to the sea at Dandi picked\nup a handful of salt and broke the"
+    },
+    {
+      "start": 497.605,
+      "end": 503.111,
+      "text": "law Tens of thousands followed him\ninto prison In 1942 the Quit India"
+    },
+    {
+      "start": 503.004,
+      "end": 505.159,
+      "text": "movement told Britain plainly to leave"
+    },
+    {
+      "start": 507.54,
+      "end": 513.381,
+      "text": "At midnight on the fifteenth of August\n1947 India became independent But"
+    },
+    {
+      "start": 513.275,
+      "end": 514.711,
+      "text": "freedom came with partition"
+    },
+    {
+      "start": 516.1,
+      "end": 521.502,
+      "text": "British India was divided into two\nnations India and Pakistan Millions"
+    },
+    {
+      "start": 521.396,
+      "end": 525.651,
+      "text": "crossed the new borders in both directions\nin one of the largest migrations"
+    },
+    {
+      "start": 525.545,
+      "end": 529.415,
+      "text": "in human history and the violence\nthat followed killed hundreds of"
+    },
+    {
+      "start": 529.308,
+      "end": 532.806,
+      "text": "thousands of people perhaps\nas many as two million"
+    },
+    {
+      "start": 534.19,
+      "end": 540.201,
+      "text": "Two and a half years later on the\ntwenty-sixth of January 1950 India adopted"
+    },
+    {
+      "start": 540.094,
+      "end": 542.541,
+      "text": "its constitution and became a republic"
+    },
+    {
+      "start": 544.93,
+      "end": 549.159,
+      "text": "Five thousand years ago people on the\nIndus built covered drains beneath"
+    },
+    {
+      "start": 549.052,
+      "end": 553.457,
+      "text": "streets laid out on a grid and then\ntheir cities fell silent We still"
+    },
+    {
+      "start": 553.351,
+      "end": 557.553,
+      "text": "cannot read their words But nearly\neverything that came after them is still"
+    },
+    {
+      "start": 557.447,
+      "end": 561.809,
+      "text": "written into India today in the lions\non its emblem in the zero on every"
+    },
+    {
+      "start": 561.702,
+      "end": 566.662,
+      "text": "screen in the temples of Thanjavur\nand in a date the fifteenth of August"
+    },
+    {
+      "start": 567.021,
+      "end": 570.771,
+      "text": "that began with an old man walking\nto the sea for a handful of salt"
+    }
+  ]
+}

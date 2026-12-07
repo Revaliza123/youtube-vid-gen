@@ -1,0 +1,209 @@
+{
+  "vid_anatolia_ruins": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_anatolia_ruins.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Pamukkale_-_Hierapolis_-_TURKEY.webm",
+    "author": "yasin ilcebay",
+    "license": "CC BY 3.0",
+    "title": "File:Pamukkale - Hierapolis - TURKEY.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_ephesus_ruins": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_ephesus_ruins.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Ephesus_Ancient_City_-_Celsus_Library_4K.webm",
+    "author": "yasin ilcebay",
+    "license": "CC BY 3.0",
+    "title": "File:Ephesus Ancient City - Celsus Library 4K.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_sailing_ships": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_sailing_ships.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:LARGE_SAILING_SHIPS_AT_SEA,_4K_%E2%80%A2_ISOT_PURJELAIVAT_MERELL%C3%84.webm",
+    "author": "Kauko Helavuo",
+    "license": "CC BY 3.0",
+    "title": "File:LARGE SAILING SHIPS AT SEA, 4K \u2022 ISOT PURJELAIVAT MERELL\u00c4.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_shipwreck_dive": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_shipwreck_dive.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Diving_my_first_shipwreck_in_the_Virgin_Islands!.webm",
+    "author": "Adventures with Dan",
+    "license": "CC BY 3.0",
+    "title": "File:Diving my first shipwreck in the Virgin Islands!.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_smithy_forge": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_smithy_forge.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Smithy-_steel_forging_(2).webm",
+    "author": "Museum of Municipal Engineering; Sound recordist: Monika Widzicka, Photographer: Piotr Leszczy\u0144ski, Video recordist: Pio",
+    "license": "CC BY 3.0",
+    "title": "File:Smithy- steel forging (2).webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_nile_river": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_nile_river.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Nile-River2.ogv",
+    "author": "Faris El-Gwely",
+    "license": "CC BY-SA 3.0",
+    "title": "File:Nile-River2.ogv",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_drought_desert": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_drought_desert.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Wide_Dry_Desert_Wash_at_Red_Rock_Canyon_NCA.webm",
+    "author": "Thomas Farley",
+    "license": "CC0",
+    "title": "File:A Wide Dry Desert Wash at Red Rock Canyon NCA.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_galilee_sea": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_galilee_sea.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_Boat_Ride.webm",
+    "author": "Prince Roy",
+    "license": "CC BY 2.0",
+    "title": "File:Sea of Galilee Boat Ride.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_bronze_site": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_bronze_site.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Kereksur_is_a_bronze_age_artifact.webm",
+    "author": "Alexandr frolov",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Kereksur is a bronze age artifact.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "img_amarna_letter": {
+    "mediaType": "image",
+    "file": "assets/images/wm_amarna_letter.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Category:Amarna_letters",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC / Public Domain",
+    "title": "Amarna diplomatic cuneiform clay tablet",
+    "platform": "Local"
+  },
+  "img_uluburun_ingots": {
+    "mediaType": "image",
+    "file": "assets/images/wm_uluburun_ingots.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Category:Uluburun_shipwreck",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC / Public Domain",
+    "title": "Uluburun oxhide copper ingots, Bodrum Museum",
+    "platform": "Local"
+  },
+  "img_merneptah_stele": {
+    "mediaType": "image",
+    "file": "assets/images/wm_merneptah_stele.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Merneptah_Stele.jpg",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC / Public Domain",
+    "title": "Merneptah Stele, Egyptian Museum Cairo",
+    "platform": "Local"
+  },
+  "img_linear_b": {
+    "mediaType": "image",
+    "file": "assets/images/wm_linear_b_pylos.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Category:Linear_B_tablets",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC / Public Domain",
+    "title": "Linear B clay tablet from the Palace of Nestor at Pylos",
+    "platform": "Local"
+  },
+  "img_medinet_habu_battle": {
+    "mediaType": "image",
+    "file": "assets/images/wm_medinet_habu_sea_battle.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III.jpg",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC / Public Domain",
+    "title": "Medinet Habu naval battle relief of Ramesses III against the Sea Peoples",
+    "platform": "Local"
+  },
+  "img_homer_bust": {
+    "mediaType": "image",
+    "file": "assets/images/wm_homer_bust.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Homer_British_Museum.jpg",
+    "author": "British Museum / Wikimedia Commons",
+    "license": "Public Domain",
+    "title": "Marble bust of Homer, British Museum",
+    "platform": "Local"
+  },
+  "img_kadesh_treaty": {
+    "mediaType": "image",
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Treaty_of_Kadesh.jpg",
+    "author": "Istanbul Archaeology Museum / Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "title": "Egyptian-Hittite Peace Treaty of Kadesh clay tablet",
+    "platform": "Local"
+  },
+  "vid_mycenae_ruins": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_mycenae_ruins.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Mycenae,_Greece.webm",
+    "author": "Le Monde en Vid\u00e9o",
+    "license": "CC BY 3.0",
+    "title": "File:Mycenae, Greece.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_mycenae_museum": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_mycenae_museum.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Archaeological_Museum_of_Ancient_Mycenae.webm",
+    "author": "Le Monde en Vid\u00e9o",
+    "license": "CC BY 3.0",
+    "title": "File:Archaeological Museum of Ancient Mycenae.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_treasury_atreus": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_treasury_atreus.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Treasury_of_Atreus_,_Greece.webm",
+    "author": "Le Monde en Vid\u00e9o",
+    "license": "CC BY 3.0",
+    "title": "File:Treasury of Atreus , Greece.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_hattusa_ruins": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_hattusa_ruins.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:HATTU%C5%9EA%C5%9E_ANT%C4%B0K_KENT%C4%B0_%C3%87ORUM_(ALACA_BO%C4%9EAZKALE.webm",
+    "author": "G\u00d6LGE ADAM YILDIRIM",
+    "license": "CC BY 3.0",
+    "title": "File:HATTU\u015eA\u015e ANT\u0130K KENT\u0130 \u00c7ORUM (ALACA BO\u011eAZKALE.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_delphi_ruins": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_delphi_ruins.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:DELPHI_ARCHAEOLOGICAL_SITE_,_Greece.webm",
+    "author": "Le Monde en Vid\u00e9o",
+    "license": "CC BY 3.0",
+    "title": "File:DELPHI ARCHAEOLOGICAL SITE , Greece.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_levant_coast": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_levant_coast.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:Let_the_sea_set_you_free.webm",
+    "author": "Myousry6666",
+    "license": "CC BY-SA 4.0",
+    "title": "File:Let the sea set you free.webm",
+    "platform": "Wikimedia Commons Video"
+  },
+  "vid_fire_flames": {
+    "mediaType": "video",
+    "file": "assets/videos/vid_fire_flames.mp4",
+    "url": "https://commons.wikimedia.org/wiki/File:California%E2%80%99s_Oak_Fire_Near_Yosemite_Spreads_Rapidly_(NESDIS_2022-07-28_2022_07_28_OakFireThreatensYosemite_UHD).webm",
+    "author": "NOAA",
+    "license": "Public domain",
+    "title": "File:California\u2019s Oak Fire Near Yosemite Spreads Rapidly (NESDIS 2022-07-28 2022 07 28 OakFireThreatensYosemite UHD).webm",
+    "platform": "Wikimedia Commons Video"
+  }
+}

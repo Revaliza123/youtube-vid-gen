@@ -1,0 +1,1206 @@
+[
+  {
+    "start": 0.35,
+    "end": 6.227,
+    "file": "assets/images/wm_un_headquarters.jpg",
+    "beatId": "hook_01",
+    "key": "un_headquarters"
+  },
+  {
+    "start": 6.227,
+    "end": 12.316,
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "beatId": "hook_01",
+    "key": "istanbul_treaty_tablet"
+  },
+  {
+    "start": 12.316,
+    "end": 14.709,
+    "file": "assets/images/wm_un_headquarters.jpg",
+    "beatId": "hook_01",
+    "key": "un_headquarters"
+  },
+  {
+    "start": 14.709,
+    "end": 20.88,
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "beatId": "hook_01",
+    "key": "istanbul_treaty_tablet"
+  },
+  {
+    "start": 20.88,
+    "end": 27.05,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "hook_01",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 27.15,
+    "end": 28.24,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "hook_02",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 28.24,
+    "end": 29.331,
+    "file": "assets/images/wm_hattusa_lion_gate.jpg",
+    "beatId": "hook_02",
+    "key": "hattusa_lion_gate"
+  },
+  {
+    "start": 29.331,
+    "end": 30.198,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "hook_02",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 30.198,
+    "end": 31.065,
+    "file": "assets/images/wm_hattusa_lion_gate.jpg",
+    "beatId": "hook_02",
+    "key": "hattusa_lion_gate"
+  },
+  {
+    "start": 31.065,
+    "end": 34.348,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "hook_02",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 34.348,
+    "end": 37.63,
+    "file": "assets/images/wm_hattusa_lion_gate.jpg",
+    "beatId": "hook_02",
+    "key": "hattusa_lion_gate"
+  },
+  {
+    "start": 37.73,
+    "end": 42.572,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "name_01",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 42.572,
+    "end": 49.804,
+    "file": "assets/images/wm_uriah_painting.jpg",
+    "beatId": "name_01",
+    "key": "uriah_painting"
+  },
+  {
+    "start": 49.804,
+    "end": 51.645,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "name_01",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 51.645,
+    "end": 55.28,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "name_01",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 55.38,
+    "end": 59.226,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "name_02",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 59.226,
+    "end": 63.072,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "name_02",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 63.072,
+    "end": 67.85,
+    "file": "assets/images/wm_hattusa_lion_gate.jpg",
+    "beatId": "name_02",
+    "key": "hattusa_lion_gate"
+  },
+  {
+    "start": 67.85,
+    "end": 72.628,
+    "file": "assets/images/wm_hattusa_yerkapi_walls.jpg",
+    "beatId": "name_02",
+    "key": "hattusa_yerkapi_walls"
+  },
+  {
+    "start": 72.628,
+    "end": 74.099,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "name_02",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 74.099,
+    "end": 75.57,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "name_02",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 75.67,
+    "end": 80.338,
+    "file": "assets/images/wm_archibald_sayce.png",
+    "beatId": "name_03",
+    "key": "archibald_sayce"
+  },
+  {
+    "start": 80.338,
+    "end": 85.116,
+    "file": "assets/images/wm_carchemish_relief.jpg",
+    "beatId": "name_03",
+    "key": "carchemish_relief"
+  },
+  {
+    "start": 85.116,
+    "end": 89.894,
+    "file": "assets/images/wm_hattusa_kings_gate.jpg",
+    "beatId": "name_03",
+    "key": "hattusa_kings_gate"
+  },
+  {
+    "start": 89.894,
+    "end": 91.752,
+    "file": "assets/images/wm_carchemish_relief.jpg",
+    "beatId": "name_03",
+    "key": "carchemish_relief"
+  },
+  {
+    "start": 91.752,
+    "end": 93.61,
+    "file": "assets/images/wm_hattusa_kings_gate.jpg",
+    "beatId": "name_03",
+    "key": "hattusa_kings_gate"
+  },
+  {
+    "start": 93.71,
+    "end": 94.713,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "archive_01",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 94.713,
+    "end": 95.716,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "archive_01",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 95.716,
+    "end": 100.958,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "archive_01",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 100.958,
+    "end": 106.2,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "archive_01",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 106.2,
+    "end": 109.527,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "archive_01",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 109.527,
+    "end": 112.854,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "archive_01",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 112.854,
+    "end": 115.851,
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "beatId": "archive_01",
+    "key": "istanbul_treaty_tablet"
+  },
+  {
+    "start": 115.851,
+    "end": 118.848,
+    "file": "assets/images/wm_kadesh_karnak.jpg",
+    "beatId": "archive_01",
+    "key": "kadesh_karnak"
+  },
+  {
+    "start": 118.848,
+    "end": 121.069,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "archive_01",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 121.069,
+    "end": 123.29,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "archive_01",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 123.39,
+    "end": 125.307,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "archive_02",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 125.307,
+    "end": 127.224,
+    "file": "assets/images/wm_hattusa_kings_gate.jpg",
+    "beatId": "archive_02",
+    "key": "hattusa_kings_gate"
+  },
+  {
+    "start": 127.224,
+    "end": 132.843,
+    "file": "assets/images/wm_bedrich_hrozny.jpg",
+    "beatId": "archive_02",
+    "key": "bedrich_hrozny"
+  },
+  {
+    "start": 132.843,
+    "end": 138.461,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "archive_02",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 138.461,
+    "end": 139.745,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "archive_02",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 139.745,
+    "end": 141.028,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "archive_02",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 141.028,
+    "end": 143.125,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "archive_02",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 143.125,
+    "end": 145.222,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "archive_02",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 145.222,
+    "end": 150.067,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "archive_02",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 150.067,
+    "end": 154.913,
+    "file": "assets/images/wm_hattusa_kings_gate.jpg",
+    "beatId": "archive_02",
+    "key": "hattusa_kings_gate"
+  },
+  {
+    "start": 154.913,
+    "end": 157.096,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "archive_02",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 157.096,
+    "end": 159.28,
+    "file": "assets/images/wm_hattusa_kings_gate.jpg",
+    "beatId": "archive_02",
+    "key": "hattusa_kings_gate"
+  },
+  {
+    "start": 159.38,
+    "end": 163.361,
+    "file": "assets/images/wm_hattite_relief_king.jpg",
+    "beatId": "rise_01",
+    "key": "hattite_relief_king"
+  },
+  {
+    "start": 163.361,
+    "end": 167.341,
+    "file": "assets/images/gen_babylon_1595.jpg",
+    "beatId": "rise_01",
+    "key": "gen_babylon_1595"
+  },
+  {
+    "start": 167.341,
+    "end": 169.538,
+    "file": "assets/images/wm_hattusa_yerkapi_walls.jpg",
+    "beatId": "rise_01",
+    "key": "hattusa_yerkapi_walls"
+  },
+  {
+    "start": 169.538,
+    "end": 171.736,
+    "file": "assets/images/wm_hattite_relief_king.jpg",
+    "beatId": "rise_01",
+    "key": "hattite_relief_king"
+  },
+  {
+    "start": 171.736,
+    "end": 176.938,
+    "file": "assets/images/gen_babylon_1595.jpg",
+    "beatId": "rise_01",
+    "key": "gen_babylon_1595"
+  },
+  {
+    "start": 176.938,
+    "end": 182.139,
+    "file": "assets/images/gen_babylon_1595.jpg",
+    "beatId": "rise_01",
+    "key": "gen_babylon_1595"
+  },
+  {
+    "start": 182.139,
+    "end": 184.31,
+    "file": "assets/images/wm_hattite_relief_king.jpg",
+    "beatId": "rise_01",
+    "key": "hattite_relief_king"
+  },
+  {
+    "start": 184.31,
+    "end": 186.48,
+    "file": "assets/images/gen_babylon_1595.jpg",
+    "beatId": "rise_01",
+    "key": "gen_babylon_1595"
+  },
+  {
+    "start": 186.58,
+    "end": 187.476,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "rise_02",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 187.476,
+    "end": 188.371,
+    "file": "assets/images/wm_hattusa_kings_gate.jpg",
+    "beatId": "rise_02",
+    "key": "hattusa_kings_gate"
+  },
+  {
+    "start": 188.371,
+    "end": 192.652,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "rise_02",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 192.652,
+    "end": 196.933,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "rise_02",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 196.933,
+    "end": 199.526,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "rise_02",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 199.526,
+    "end": 202.12,
+    "file": "assets/images/wm_hattusa_kings_gate.jpg",
+    "beatId": "rise_02",
+    "key": "hattusa_kings_gate"
+  },
+  {
+    "start": 202.22,
+    "end": 208.944,
+    "file": "assets/images/wm_hattite_relief_king.jpg",
+    "beatId": "great_king_01",
+    "key": "hattite_relief_king"
+  },
+  {
+    "start": 208.944,
+    "end": 211.659,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "great_king_01",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 211.659,
+    "end": 214.374,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "great_king_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 214.374,
+    "end": 217.372,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "great_king_01",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 217.372,
+    "end": 220.37,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "great_king_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 220.47,
+    "end": 222.629,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "great_king_02",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 222.629,
+    "end": 224.788,
+    "file": "assets/images/wm_kadesh_karnak.jpg",
+    "beatId": "great_king_02",
+    "key": "kadesh_karnak"
+  },
+  {
+    "start": 224.788,
+    "end": 226.77,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "great_king_02",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 226.77,
+    "end": 228.753,
+    "file": "assets/images/wm_orontes_river.jpg",
+    "beatId": "great_king_02",
+    "key": "orontes_river"
+  },
+  {
+    "start": 228.753,
+    "end": 231.354,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "great_king_02",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 231.354,
+    "end": 233.955,
+    "file": "assets/images/wm_kadesh_karnak.jpg",
+    "beatId": "great_king_02",
+    "key": "kadesh_karnak"
+  },
+  {
+    "start": 233.955,
+    "end": 235.83,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "great_king_02",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 235.83,
+    "end": 237.705,
+    "file": "assets/images/wm_orontes_river.jpg",
+    "beatId": "great_king_02",
+    "key": "orontes_river"
+  },
+  {
+    "start": 237.705,
+    "end": 239.748,
+    "file": "assets/images/wm_orontes_river.jpg",
+    "beatId": "great_king_02",
+    "key": "orontes_river"
+  },
+  {
+    "start": 239.748,
+    "end": 241.791,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "great_king_02",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 241.791,
+    "end": 242.698,
+    "file": "assets/images/wm_orontes_river.jpg",
+    "beatId": "great_king_02",
+    "key": "orontes_river"
+  },
+  {
+    "start": 242.698,
+    "end": 243.606,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "great_king_02",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 243.606,
+    "end": 246.528,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "great_king_02",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 246.528,
+    "end": 249.45,
+    "file": "assets/images/wm_kadesh_karnak.jpg",
+    "beatId": "great_king_02",
+    "key": "kadesh_karnak"
+  },
+  {
+    "start": 249.55,
+    "end": 250.762,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "plague_01",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 250.762,
+    "end": 251.973,
+    "file": "assets/images/wm_yazilikaya_reliefs.jpg",
+    "beatId": "plague_01",
+    "key": "yazilikaya_reliefs"
+  },
+  {
+    "start": 251.973,
+    "end": 254.312,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "plague_01",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 254.312,
+    "end": 256.651,
+    "file": "assets/images/wm_yazilikaya_reliefs.jpg",
+    "beatId": "plague_01",
+    "key": "yazilikaya_reliefs"
+  },
+  {
+    "start": 256.651,
+    "end": 257.813,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "plague_01",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 257.813,
+    "end": 258.976,
+    "file": "assets/images/wm_yazilikaya_reliefs.jpg",
+    "beatId": "plague_01",
+    "key": "yazilikaya_reliefs"
+  },
+  {
+    "start": 258.976,
+    "end": 260.636,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "plague_01",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 260.636,
+    "end": 262.296,
+    "file": "assets/images/wm_yazilikaya_reliefs.jpg",
+    "beatId": "plague_01",
+    "key": "yazilikaya_reliefs"
+  },
+  {
+    "start": 262.296,
+    "end": 266.106,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "plague_01",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 266.106,
+    "end": 269.917,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "plague_01",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 269.917,
+    "end": 272.45,
+    "file": "assets/images/wm_hattusa_temple_ruins.jpg",
+    "beatId": "plague_01",
+    "key": "hattusa_temple_ruins"
+  },
+  {
+    "start": 272.45,
+    "end": 274.984,
+    "file": "assets/images/wm_yazilikaya_reliefs.jpg",
+    "beatId": "plague_01",
+    "key": "yazilikaya_reliefs"
+  },
+  {
+    "start": 274.984,
+    "end": 279.242,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "plague_01",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 279.242,
+    "end": 283.5,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "plague_01",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 283.6,
+    "end": 285.678,
+    "file": "assets/images/wm_hittite_chariot_relief.jpg",
+    "beatId": "kadesh_01",
+    "key": "hittite_chariot_relief"
+  },
+  {
+    "start": 285.678,
+    "end": 287.757,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 287.757,
+    "end": 293.201,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 293.201,
+    "end": 298.644,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 298.644,
+    "end": 302.697,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 302.697,
+    "end": 306.749,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 306.749,
+    "end": 308.087,
+    "file": "assets/images/wm_hittite_chariot_relief.jpg",
+    "beatId": "kadesh_01",
+    "key": "hittite_chariot_relief"
+  },
+  {
+    "start": 308.087,
+    "end": 309.424,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 309.424,
+    "end": 310.902,
+    "file": "assets/images/wm_hittite_chariot_relief.jpg",
+    "beatId": "kadesh_01",
+    "key": "hittite_chariot_relief"
+  },
+  {
+    "start": 310.902,
+    "end": 312.381,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 312.381,
+    "end": 315.848,
+    "file": "assets/images/gen_kadesh_chariots.jpg",
+    "beatId": "kadesh_01",
+    "key": "gen_kadesh_chariots"
+  },
+  {
+    "start": 315.848,
+    "end": 319.316,
+    "file": "assets/images/wm_hittite_chariot_relief.jpg",
+    "beatId": "kadesh_01",
+    "key": "hittite_chariot_relief"
+  },
+  {
+    "start": 319.316,
+    "end": 322.353,
+    "file": "assets/images/gen_kadesh_chariots.jpg",
+    "beatId": "kadesh_01",
+    "key": "gen_kadesh_chariots"
+  },
+  {
+    "start": 322.353,
+    "end": 325.391,
+    "file": "assets/images/wm_hittite_chariot_relief.jpg",
+    "beatId": "kadesh_01",
+    "key": "hittite_chariot_relief"
+  },
+  {
+    "start": 325.391,
+    "end": 326.419,
+    "file": "assets/images/wm_hittite_chariot_relief.jpg",
+    "beatId": "kadesh_01",
+    "key": "hittite_chariot_relief"
+  },
+  {
+    "start": 326.419,
+    "end": 327.448,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 327.448,
+    "end": 331.803,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 331.803,
+    "end": 333.772,
+    "file": "assets/images/wm_hittite_chariot_relief.jpg",
+    "beatId": "kadesh_01",
+    "key": "hittite_chariot_relief"
+  },
+  {
+    "start": 333.772,
+    "end": 335.74,
+    "file": "assets/images/wm_kadesh_abu_simbel.jpg",
+    "beatId": "kadesh_01",
+    "key": "kadesh_abu_simbel"
+  },
+  {
+    "start": 335.84,
+    "end": 340.022,
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "beatId": "peace_01",
+    "key": "istanbul_treaty_tablet"
+  },
+  {
+    "start": 340.022,
+    "end": 344.204,
+    "file": "assets/images/wm_hittite_stamp_seal.jpg",
+    "beatId": "peace_01",
+    "key": "hittite_stamp_seal"
+  },
+  {
+    "start": 344.204,
+    "end": 347.827,
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "beatId": "peace_01",
+    "key": "istanbul_treaty_tablet"
+  },
+  {
+    "start": 347.827,
+    "end": 351.449,
+    "file": "assets/images/wm_hittite_stamp_seal.jpg",
+    "beatId": "peace_01",
+    "key": "hittite_stamp_seal"
+  },
+  {
+    "start": 351.449,
+    "end": 354.715,
+    "file": "assets/images/wm_kadesh_karnak.jpg",
+    "beatId": "peace_01",
+    "key": "kadesh_karnak"
+  },
+  {
+    "start": 354.715,
+    "end": 357.188,
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "beatId": "peace_01",
+    "key": "istanbul_treaty_tablet"
+  },
+  {
+    "start": 357.188,
+    "end": 364.191,
+    "file": "assets/images/wm_hittite_stamp_seal.jpg",
+    "beatId": "peace_01",
+    "key": "hittite_stamp_seal"
+  },
+  {
+    "start": 364.191,
+    "end": 366.254,
+    "file": "assets/images/wm_orontes_river.jpg",
+    "beatId": "peace_01",
+    "key": "orontes_river"
+  },
+  {
+    "start": 366.254,
+    "end": 368.317,
+    "file": "assets/images/wm_kadesh_karnak.jpg",
+    "beatId": "peace_01",
+    "key": "kadesh_karnak"
+  },
+  {
+    "start": 368.317,
+    "end": 371.009,
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "beatId": "peace_01",
+    "key": "istanbul_treaty_tablet"
+  },
+  {
+    "start": 371.009,
+    "end": 373.7,
+    "file": "assets/images/wm_hittite_stamp_seal.jpg",
+    "beatId": "peace_01",
+    "key": "hittite_stamp_seal"
+  },
+  {
+    "start": 373.8,
+    "end": 375.207,
+    "file": "assets/images/wm_hittite_tablet_2.jpg",
+    "beatId": "peace_02",
+    "key": "hittite_tablet_2"
+  },
+  {
+    "start": 375.207,
+    "end": 376.613,
+    "file": "assets/images/wm_ancient_iron_sword.png",
+    "beatId": "peace_02",
+    "key": "ancient_iron_sword"
+  },
+  {
+    "start": 376.613,
+    "end": 382.944,
+    "file": "assets/images/wm_ancient_iron_sword.png",
+    "beatId": "peace_02",
+    "key": "ancient_iron_sword"
+  },
+  {
+    "start": 382.944,
+    "end": 386.102,
+    "file": "assets/images/wm_ancient_iron_sword.png",
+    "beatId": "peace_02",
+    "key": "ancient_iron_sword"
+  },
+  {
+    "start": 386.102,
+    "end": 391.115,
+    "file": "assets/images/wm_ancient_iron_sword.png",
+    "beatId": "peace_02",
+    "key": "ancient_iron_sword"
+  },
+  {
+    "start": 391.115,
+    "end": 396.129,
+    "file": "assets/images/wm_ancient_iron_sword.png",
+    "beatId": "peace_02",
+    "key": "ancient_iron_sword"
+  },
+  {
+    "start": 396.129,
+    "end": 400.26,
+    "file": "assets/images/wm_ancient_iron_sword.png",
+    "beatId": "peace_02",
+    "key": "ancient_iron_sword"
+  },
+  {
+    "start": 400.26,
+    "end": 404.39,
+    "file": "assets/images/wm_ancient_iron_sword.png",
+    "beatId": "peace_02",
+    "key": "ancient_iron_sword"
+  },
+  {
+    "start": 404.49,
+    "end": 405.863,
+    "file": "assets/images/wm_cracked_earth_drought.jpg",
+    "beatId": "collapse_01",
+    "key": "cracked_earth_drought"
+  },
+  {
+    "start": 405.863,
+    "end": 407.236,
+    "file": "assets/images/wm_medinet_habu_sea_peoples.jpg",
+    "beatId": "collapse_01",
+    "key": "medinet_habu_sea_peoples"
+  },
+  {
+    "start": 407.236,
+    "end": 410.3,
+    "file": "assets/images/wm_cracked_earth_drought.jpg",
+    "beatId": "collapse_01",
+    "key": "cracked_earth_drought"
+  },
+  {
+    "start": 410.3,
+    "end": 413.365,
+    "file": "assets/images/wm_medinet_habu_sea_peoples.jpg",
+    "beatId": "collapse_01",
+    "key": "medinet_habu_sea_peoples"
+  },
+  {
+    "start": 413.365,
+    "end": 417.007,
+    "file": "assets/images/wm_cracked_earth_drought.jpg",
+    "beatId": "collapse_01",
+    "key": "cracked_earth_drought"
+  },
+  {
+    "start": 417.007,
+    "end": 422.269,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "collapse_01",
+    "key": "uluburun_ship"
+  },
+  {
+    "start": 422.269,
+    "end": 427.531,
+    "file": "assets/images/wm_uluburun_ship.jpg",
+    "beatId": "collapse_01",
+    "key": "uluburun_ship"
+  },
+  {
+    "start": 427.531,
+    "end": 433.19,
+    "file": "assets/images/wm_medinet_habu_sea_peoples.jpg",
+    "beatId": "collapse_01",
+    "key": "medinet_habu_sea_peoples"
+  },
+  {
+    "start": 433.19,
+    "end": 434.037,
+    "file": "assets/images/wm_cracked_earth_drought.jpg",
+    "beatId": "collapse_01",
+    "key": "cracked_earth_drought"
+  },
+  {
+    "start": 434.037,
+    "end": 434.884,
+    "file": "assets/images/wm_medinet_habu_sea_peoples.jpg",
+    "beatId": "collapse_01",
+    "key": "medinet_habu_sea_peoples"
+  },
+  {
+    "start": 434.884,
+    "end": 436.792,
+    "file": "assets/images/wm_cracked_earth_drought.jpg",
+    "beatId": "collapse_01",
+    "key": "cracked_earth_drought"
+  },
+  {
+    "start": 436.792,
+    "end": 438.7,
+    "file": "assets/images/wm_medinet_habu_sea_peoples.jpg",
+    "beatId": "collapse_01",
+    "key": "medinet_habu_sea_peoples"
+  },
+  {
+    "start": 438.8,
+    "end": 441.201,
+    "file": "assets/images/wm_hattusa_upper_city.jpg",
+    "beatId": "collapse_02",
+    "key": "hattusa_upper_city"
+  },
+  {
+    "start": 441.201,
+    "end": 443.602,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "collapse_02",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 443.602,
+    "end": 446.976,
+    "file": "assets/images/wm_hattusa_upper_city.jpg",
+    "beatId": "collapse_02",
+    "key": "hattusa_upper_city"
+  },
+  {
+    "start": 446.976,
+    "end": 450.349,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "collapse_02",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 450.349,
+    "end": 453.138,
+    "file": "assets/images/wm_hattusa_upper_city.jpg",
+    "beatId": "collapse_02",
+    "key": "hattusa_upper_city"
+  },
+  {
+    "start": 453.138,
+    "end": 455.927,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "collapse_02",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 455.927,
+    "end": 458.938,
+    "file": "assets/images/wm_hattusa_upper_city.jpg",
+    "beatId": "collapse_02",
+    "key": "hattusa_upper_city"
+  },
+  {
+    "start": 458.938,
+    "end": 461.95,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "collapse_02",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 462.05,
+    "end": 467.887,
+    "file": "assets/images/wm_carchemish_relief.jpg",
+    "beatId": "forgotten_01",
+    "key": "carchemish_relief"
+  },
+  {
+    "start": 467.887,
+    "end": 469.171,
+    "file": "assets/images/wm_carchemish_relief.jpg",
+    "beatId": "forgotten_01",
+    "key": "carchemish_relief"
+  },
+  {
+    "start": 469.171,
+    "end": 470.454,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "forgotten_01",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 470.454,
+    "end": 472.497,
+    "file": "assets/images/wm_carchemish_relief.jpg",
+    "beatId": "forgotten_01",
+    "key": "carchemish_relief"
+  },
+  {
+    "start": 472.497,
+    "end": 474.54,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "forgotten_01",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 474.54,
+    "end": 475.643,
+    "file": "assets/images/wm_carchemish_relief.jpg",
+    "beatId": "forgotten_01",
+    "key": "carchemish_relief"
+  },
+  {
+    "start": 475.643,
+    "end": 476.745,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "forgotten_01",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 476.745,
+    "end": 479.988,
+    "file": "assets/images/wm_bogazkoy_hills.jpg",
+    "beatId": "forgotten_01",
+    "key": "bogazkoy_hills"
+  },
+  {
+    "start": 479.988,
+    "end": 483.23,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "forgotten_01",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 483.33,
+    "end": 485.059,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "found_01",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 485.059,
+    "end": 486.788,
+    "file": "assets/images/wm_hattusa_lion_gate.jpg",
+    "beatId": "found_01",
+    "key": "hattusa_lion_gate"
+  },
+  {
+    "start": 486.788,
+    "end": 490.935,
+    "file": "assets/images/wm_hattusa_lion_gate.jpg",
+    "beatId": "found_01",
+    "key": "hattusa_lion_gate"
+  },
+  {
+    "start": 490.935,
+    "end": 495.081,
+    "file": "assets/images/wm_yazilikaya_reliefs.jpg",
+    "beatId": "found_01",
+    "key": "yazilikaya_reliefs"
+  },
+  {
+    "start": 495.081,
+    "end": 500.446,
+    "file": "assets/images/wm_cuneiform_tablet.jpg",
+    "beatId": "found_01",
+    "key": "cuneiform_tablet"
+  },
+  {
+    "start": 500.446,
+    "end": 505.81,
+    "file": "assets/images/wm_hattusa_ruins_wide.jpg",
+    "beatId": "found_01",
+    "key": "hattusa_ruins_wide"
+  },
+  {
+    "start": 505.91,
+    "end": 513.011,
+    "file": "assets/images/wm_istanbul_treaty_tablet.jpg",
+    "beatId": "ending_01",
+    "key": "istanbul_treaty_tablet"
+  },
+  {
+    "start": 513.011,
+    "end": 518.441,
+    "file": "assets/images/wm_un_headquarters.jpg",
+    "beatId": "ending_01",
+    "key": "un_headquarters"
+  },
+  {
+    "start": 518.441,
+    "end": 522.177,
+    "file": "assets/images/wm_hattusa_lion_gate.jpg",
+    "beatId": "ending_01",
+    "key": "hattusa_lion_gate"
+  },
+  {
+    "start": 522.177,
+    "end": 545.92,
+    "file": "assets/images/wm_un_headquarters.jpg",
+    "beatId": "ending_01",
+    "key": "un_headquarters"
+  }
+]

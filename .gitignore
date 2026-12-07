@@ -121,3 +121,8 @@ stage1-local-reports/
 
 # Old curated IG list: local only, read by no code (operator, 2026-10-31)
 python/src/thoth_control_plane/attribution/curated_accounts.json
+
+# ── Local virtualenvs & generated documentary media ─────────────────────────────
+.venv/
+projects/**/*.mp3
+projects/**/*.png

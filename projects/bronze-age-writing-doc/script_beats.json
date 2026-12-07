@@ -1,0 +1,256 @@
+{
+  "title": "The Bronze Age Writing No One Can Read",
+  "channel": "History Unfolded",
+  "language": "en",
+  "grade": "sepia_classic",
+  "beats": [
+    {
+      "id": "cold_01",
+      "section": "Cold Open: Two Silences",
+      "caption": "KNOSSOS, CRETE — SPRING 1900",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "Crete. The spring of 1900. On a hill outside the harbour town of Candia, an Englishman named Arthur Evans pays a crew of local workmen to dig into a mound of earth and burnt rubble. Within days, they hit walls. Within weeks, they hit something better. Clay tablets. In the end, thousands of them. Baked hard by the fire that destroyed the building, and covered in tiny, careful signs."
+    },
+    {
+      "id": "cold_02",
+      "section": "Cold Open: Two Silences",
+      "caption": "INDUS VALLEY — 4,100 KM EAST",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "More than four thousand kilometres to the east, a quarter of a century later, the world learns of an even older civilization. Brick cities laid out on a grid. Covered drains. And thousands of small stone seals, each carved with an animal and a short line of symbols."
+    },
+    {
+      "id": "cold_03",
+      "section": "Cold Open: Two Silences",
+      "caption": "",
+      "pauseAfter": 1.4,
+      "swell": true,
+      "text": "Two civilizations. Two systems of signs. We can read the Egyptians. We can read the Babylonians. We can even read the Hittites, whose language was forgotten for three thousand years. But the Minoans of Crete and the people of the Indus are still silent. This is the story of the codebreakers who tried to make them speak. Of one script that finally broke. And of the others that never have."
+    },
+    {
+      "id": "ch1_01",
+      "section": "I — The Palace of Signs",
+      "caption": "KNOSSOS, CRETE — 1900",
+      "pauseAfter": 0.8,
+      "swell": false,
+      "text": "Arthur Evans was rich, stubborn and brilliant, the keeper of the Ashmolean Museum in Oxford. He had first come to Crete chasing small engraved seal stones, convinced they carried a forgotten script. At Knossos he found far more than seals. He found a palace of staggering size, a maze of corridors and storerooms that he linked to the legend of King Minos. So he named its builders the Minoans."
+    },
+    {
+      "id": "ch1_02",
+      "section": "I — The Palace of Signs",
+      "caption": "CRETE — THREE SCRIPTS",
+      "pauseAfter": 0.8,
+      "swell": false,
+      "text": "And the Minoans, it turned out, had written in more than one way. First came a script of little pictures, now called Cretan hieroglyphs. Then a script of simple strokes scratched into clay, which Evans called Linear. And there were two of them. The older he named Linear A. The younger, Linear B."
+    },
+    {
+      "id": "ch1_03",
+      "section": "I — The Palace of Signs",
+      "caption": "",
+      "pauseAfter": 1.3,
+      "swell": true,
+      "text": "Evans copied the signs, sorted them and counted them. He was sure the language behind them was not Greek, but something native to Crete, something no one alive had ever spoken. For four decades, the man who had found the tablets could not read a single word of them. He died in 1941, with the code unbroken."
+    },
+    {
+      "id": "ch2_01",
+      "section": "II — The Woman with 180,000 Cards",
+      "caption": "BROOKLYN, NEW YORK — 1940s",
+      "pauseAfter": 0.8,
+      "swell": false,
+      "text": "In Brooklyn, New York, a classics teacher named Alice Kober attacked the problem from the other end. No guessing. No favourite theories. Just patterns. Paper was scarce after the Second World War, so she made her own index cards from scraps. By hand, she logged every sign of Linear B, in every word, in every position. Over the years, the cards grew to about one hundred and eighty thousand."
+    },
+    {
+      "id": "ch2_02",
+      "section": "II — The Woman with 180,000 Cards",
+      "caption": "",
+      "pauseAfter": 1.2,
+      "swell": true,
+      "text": "And the patterns came. Kober noticed that some words appeared in sets of three, sharing a beginning but changing at the end. Changing endings are the fingerprint of an inflected language, like Latin. Or Greek. Without knowing the sound of a single sign, she had shown which signs were linked. In May 1950, Alice Kober died. She was forty-three. Two years later, someone would finish what she had started."
+    },
+    {
+      "id": "ch3_01",
+      "section": "III — The Architect's Gamble",
+      "caption": "LONDON — 1936",
+      "pauseAfter": 0.8,
+      "swell": false,
+      "text": "Back in 1936, at an exhibition in London, the eighty-five-year-old Evans had spoken about the Minoan tablets to a party of schoolboys. One of them was fourteen. His name was Michael Ventris. He left with a single idea. He would read them. Ventris became an architect, not a scholar. In the Second World War he flew as a navigator with the Royal Air Force. But he kept coming back to the tablets."
+    },
+    {
+      "id": "ch3_02",
+      "section": "III — The Architect's Gamble",
+      "caption": "THE SYLLABARY GRID — 1952",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "His weapon was a grid. Down one side, unknown consonants. Across the top, unknown vowels. Each sign went into a box, and Kober's patterns decided which signs shared a sound. He sent his working notes to a small circle of scholars. And like Evans, he expected the language to be anything but Greek. Then, in 1952, he tested a few Cretan place names in the grid. Knossos. Amnisos. Tylissos. They fitted. And the other words that came out of the grid looked strangely familiar."
+    },
+    {
+      "id": "ch3_03",
+      "section": "III — The Architect's Gamble",
+      "caption": "BBC RADIO — 1 JULY 1952",
+      "pauseAfter": 1.3,
+      "swell": true,
+      "text": "On the first of July 1952, Michael Ventris went on BBC radio. He announced: the Knossos and Pylos tablets must, after all, be written in Greek — a difficult and archaic Greek, seeing that it is five hundred years older than Homer — but Greek nevertheless."
+    },
+    {
+      "id": "ch3_04",
+      "section": "III — The Architect's Gamble",
+      "caption": "PYLOS, GREECE — 1953",
+      "pauseAfter": 1.0,
+      "swell": false,
+      "text": "Many experts doubted him. Then a newly cleaned tablet from Pylos, on the Greek mainland, was read. It showed pictures of three-legged cauldrons. And beside them, spelled out with Ventris's values, the Greek word for tripod. Ventris and the Cambridge scholar John Chadwick wrote the book that made it official. But Ventris would not see it in print. In September 1956 he died in a car crash. He was thirty-four."
+    },
+    {
+      "id": "ch3_05",
+      "section": "III — The Architect's Gamble",
+      "caption": "",
+      "pauseAfter": 1.3,
+      "swell": true,
+      "text": "Linear B, though, had a parent. And when scholars turned the same key in Linear A, the key turned. But the door stayed shut."
+    },
+    {
+      "id": "ch4_01",
+      "section": "IV — Reading Without Understanding",
+      "caption": "MINOAN CRETE — LINEAR A",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "Here is the strange thing about Linear A. We can read it out loud. Linear B borrowed most of its signs from Linear A, so scholars assume many of them kept roughly the same sounds. A Linear A tablet can be spelled out, syllable by syllable. What comes out is not Greek. It is a language no one recognizes, known simply as Minoan."
+    },
+    {
+      "id": "ch4_02",
+      "section": "IV — Reading Without Understanding",
+      "caption": "HAGIA TRIADA, CRETE",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "There is not much of it. About fourteen hundred inscriptions, roughly seven thousand four hundred signs in all, many on broken tablets and short labels. About half come from a single site, Hagia Triada in southern Crete. A few words have given up their meaning from position alone. At the foot of lists, right before a sum, comes the word ku-ro. Total."
+    },
+    {
+      "id": "ch4_03",
+      "section": "IV — Reading Without Understanding",
+      "caption": "CRETE — C. 1450 BC",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "On stone offering tables from shrines across Crete, the same phrase appears again and again, a kind of prayer formula. We can pronounce it. We cannot translate it. Is Minoan related to the languages of Anatolia? To the Semitic languages of the Levant? Scholars have argued for both. No proposal has won. Around 1450 BC, destruction swept through the palaces and villas of Crete. Linear A disappeared from the record. Linear B, writing Greek, took its place."
+    },
+    {
+      "id": "ch4_04",
+      "section": "IV — Reading Without Understanding",
+      "caption": "KNOSSOS — 2025",
+      "pauseAfter": 1.3,
+      "swell": true,
+      "text": "Every new find adds a few more words. In 2025, archaeologists published the longest Linear A text ever found: an ivory ring from a sceptre at Knossos, carved with one hundred and nineteen signs, probably listing offerings for a ceremony. More text. Still no meaning. And far to the east lies a silence even deeper."
+    },
+    {
+      "id": "ch5_01",
+      "section": "V — The Seals of Meluhha",
+      "caption": "PUNJAB — 1875 TO 1924",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "In 1875, the British general and archaeologist Alexander Cunningham published a drawing of a strange stone seal from Harappa, in the Punjab. A bull, and above it, a row of unknown signs. No one knew what it was. Half a century later, they did. In September 1924, John Marshall, head of the Archaeological Survey of India, announced in The Illustrated London News that digs at Harappa and Mohenjo-daro had uncovered an entire forgotten civilization."
+    },
+    {
+      "id": "ch5_02",
+      "section": "V — The Seals of Meluhha",
+      "caption": "INDUS BASIN — C. 2600–1900 BC",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "At its height, between about 2600 and 1900 BC, it spread across what is now Pakistan and north-west India. Planned cities of baked brick. Standard weights. Drains under the streets. And it wrote. Around five thousand inscribed objects have been found, most of them small square seals of carved stone. A bull with a single horn, an elephant, a tiger, and above it, a short row of signs, usually read from right to left. The average inscription is about five signs long."
+    },
+    {
+      "id": "ch5_03",
+      "section": "V — The Seals of Meluhha",
+      "caption": "MESOPOTAMIA — C. 2300 BC",
+      "pauseAfter": 1.0,
+      "swell": false,
+      "text": "These seals travelled. Indus objects turn up in the cities of Mesopotamia. And Mesopotamian texts speak of a distant land called Meluhha, which most scholars identify with the Indus. Around 2300 BC, Sargon of Akkad made this boast in stone: The boats of Meluhha, the boats of Magan, and the boats of Dilmun at the quay of Agade he tied up. So the Mesopotamians knew these people. They traded with them. And never wrote down a word of their language for us."
+    },
+    {
+      "id": "ch5_04",
+      "section": "V — The Seals of Meluhha",
+      "caption": "DHOLAVIRA, GUJARAT",
+      "pauseAfter": 1.3,
+      "swell": true,
+      "text": "The longest Indus text is not on a seal at all. At Dholavira, in Gujarat, excavators found ten signs made of white gypsum, each about thirty-seven centimetres tall, lying near the city's northern gate. A signboard. Perhaps the name of the city, or of its ruler, or of a god. We simply do not know. And some scholars began to ask a more dangerous question."
+    },
+    {
+      "id": "ch6_01",
+      "section": "VI — Is It Even Writing?",
+      "caption": "THE GREAT DEBATE — 2004",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "In 2004, three researchers, Steve Farmer, Richard Sproat and Michael Witzel, published a paper with a blunt title: The Collapse of the Indus-Script Thesis. The inscriptions, they argued, are too short, with too many signs that appear only once. Maybe it was never writing at all. Maybe it was a set of symbols, like heraldry or road signs."
+    },
+    {
+      "id": "ch6_02",
+      "section": "VI — Is It Even Writing?",
+      "caption": "SCIENCE JOURNAL — 2009",
+      "pauseAfter": 0.9,
+      "swell": true,
+      "text": "The answer came back hard. In 2009, a team led by Rajesh Rao published a study in the journal Science. They measured how predictable each sign is from the one before it. The Indus sequences, they found, behave much like known languages such as Sumerian and Sanskrit. Their critics replied that this proves less than it seems. The fight goes on."
+    },
+    {
+      "id": "ch6_03",
+      "section": "VI — Is It Even Writing?",
+      "caption": "THE DRAVIDIAN HYPOTHESIS",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "Meanwhile, the slow work continued. In 1977, the Indian epigrapher Iravatham Mahadevan published a concordance listing four hundred and nineteen signs, so that any theory could be tested against the whole corpus. He and the Finnish scholar Asko Parpola argued that the language was probably an early form of Dravidian, the family that includes Tamil. It is the best-known theory. It is not proof."
+    },
+    {
+      "id": "ch6_04",
+      "section": "VI — Is It Even Writing?",
+      "caption": "TAMIL NADU — JANUARY 2025",
+      "pauseAfter": 1.3,
+      "swell": true,
+      "text": "Because the Indus script lacks the one thing behind almost every great decipherment. A bilingual: the same text written in a known language beside the unknown one. Egyptian had the Rosetta Stone. The Indus has nothing like it. In January 2025, a century after Marshall's announcement, the Chief Minister of Tamil Nadu offered a prize of one million dollars to anyone who could decipher it. As he put it: It remains a mystery even after one hundred years. So far, no decipherment has convinced the specialists."
+    },
+    {
+      "id": "ch7_01",
+      "section": "VII — What It Would Take",
+      "caption": "HATTUSA, ANATOLIA — 1915",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "So what would it take? Look at the Hittites. Their clay tablets turned up by the thousand at their capital, Hattusa. They were written in cuneiform, a script scholars could already sound out. And during the First World War, a Czech scholar named Bedrich Hrozny cracked the language from one short line: nu NINDA-an ezzatteni, watar-ma ekutteni — now you will eat bread, and drink water."
+    },
+    {
+      "id": "ch7_02",
+      "section": "VII — What It Would Take",
+      "caption": "THE CODEBREAKER'S FORMULA",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "The word for bread was written with a Sumerian sign he already knew. And watar looked a lot like water. Hittite turned out to be Indo-European, a distant cousin of English. A known script, one guessable word, and plenty of text. That was the key. Linear A has a known script, but an unknown language and too little text. The Indus has neither the sounds nor the language, and its texts are tiny. Codebreakers need lots of text, a clue to the language, or a bilingual. Right now, they have almost none of these."
+    },
+    {
+      "id": "ch7_03",
+      "section": "VII — What It Would Take",
+      "caption": "",
+      "pauseAfter": 1.3,
+      "swell": true,
+      "text": "But the ground is not finished with us. Every season, new tablets and new seals come out of the earth. Somewhere, perhaps in a trader's house in Mesopotamia or a shrine on Crete, a bilingual may be waiting. Until then, two of the great civilizations of the Bronze Age remain what they have been for nearly four thousand years. Visible. Admired. And silent."
+    },
+    {
+      "id": "epi_01",
+      "section": "Epilogue — The Stamped Disc",
+      "caption": "PHAISTOS, CRETE — 3 JULY 1908",
+      "pauseAfter": 0.9,
+      "swell": false,
+      "text": "One last object. On the third of July 1908, at the palace of Phaistos in southern Crete, the Italian archaeologist Luigi Pernier found a disc of fired clay, about sixteen centimetres across. Both sides are covered with a spiral of signs: forty-five different symbols, about two hundred and forty in all."
+    },
+    {
+      "id": "epi_02",
+      "section": "Epilogue — The Stamped Disc",
+      "caption": "",
+      "pauseAfter": 1.2,
+      "swell": true,
+      "text": "They were not drawn. They were stamped, each sign pressed into the soft clay with its own die, a kind of printing thousands of years before the printing press. Someone made a whole set of stamps, at least forty-five of them. You do not carve forty-five stamps to use them once. Yet in more than a century of digging, not one other object stamped with those dies has ever been found. One disc. One message. And no one on Earth can read it."
+    },
+    {
+      "id": "epi_03",
+      "section": "Epilogue — The Stamped Disc",
+      "caption": "",
+      "pauseAfter": 1.5,
+      "swell": false,
+      "text": "If you want to see how the world that made these scripts came crashing down, watch our episode on the Bronze Age Collapse next. And for the one script that did conquer the world, the alphabet, there is a short on screen now."
+    }
+  ]
+}

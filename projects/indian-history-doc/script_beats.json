@@ -1,0 +1,214 @@
+{
+  "title": "5000 Years of Indian History in 10 Minutes",
+  "channel": "History Unfolded",
+  "beats": [
+    {
+      "id": "hook_01",
+      "section": "Hook",
+      "caption": "Mohenjo-daro, c. 2500 BCE",
+      "pauseAfter": 1.0,
+      "swell": true,
+      "text": "Four and a half thousand years ago, in a city on the banks of the Indus River, someone built a covered drain. It ran beside a brick street laid out on a grid, carrying waste water away from homes that had their own bathing rooms. The city was Mohenjo-daro. Few places on Earth at that time had anything like it. And within a few centuries, the people who built it would fade from memory so completely that their city was not properly identified until the 1920s."
+    },
+    {
+      "id": "hook_02",
+      "section": "Hook",
+      "caption": "",
+      "titleCard": "5000 Years of Indian History",
+      "mapOverlay": "subcontinent",
+      "pauseAfter": 2.0,
+      "swell": true,
+      "text": "That is where the story of India begins. Five thousand years, from those brick streets to a single midnight in 1947. Let's unfold it."
+    },
+    {
+      "id": "indus_01",
+      "section": "The Indus Valley",
+      "caption": "c. 2600 to 1900 BCE",
+      "mapOverlay": "indus",
+      "pauseAfter": 1.0,
+      "text": "The Indus Valley Civilization, also called Harappan after the first city excavated, reached its height between about 2600 and 1900 BCE. It stretched across what is now Pakistan and north-west India, covering more land than ancient Egypt or Mesopotamia. Its cities used bricks of standard proportions and weights of standard size. Its merchants traded with Mesopotamia, where texts mention a distant land called Meluhha that many historians identify with the Indus region."
+    },
+    {
+      "id": "indus_02",
+      "section": "The Indus Valley",
+      "caption": "",
+      "pauseAfter": 1.0,
+      "text": "They also left writing: short inscriptions on small stone seals, often beside carvings of animals. No one has deciphered them. We can walk through their streets, but we cannot read a single sentence they wrote."
+    },
+    {
+      "id": "indus_03",
+      "section": "The Indus Valley",
+      "caption": "",
+      "pauseAfter": 2.0,
+      "text": "Around 1900 BCE, the great cities began to empty. The likeliest explanations involve shifting rivers and weakening monsoon rains, though historians still debate how much each mattered. There was no single dramatic collapse. People moved east and south into smaller villages, and the cities fell silent."
+    },
+    {
+      "id": "vedic_01",
+      "section": "The Vedic Age",
+      "caption": "c. 1500 BCE",
+      "pauseAfter": 1.0,
+      "text": "The next chapter is told mostly through sound. From around 1500 BCE, people speaking an early form of Sanskrit composed the Vedas, hymns memorized and recited with such precision that they were passed down by voice for many centuries before anyone wrote them down. The oldest, the Rigveda, is among the oldest religious texts still in use anywhere in the world."
+    },
+    {
+      "id": "vedic_02",
+      "section": "The Vedic Age",
+      "caption": "",
+      "pauseAfter": 2.0,
+      "text": "Across the plains of the Ganges, society grew more structured. Kingdoms formed, and the idea of varna, a social order that would later harden into the caste system, took shape."
+    },
+    {
+      "id": "buddha_01",
+      "section": "Buddha and Mahavira",
+      "caption": "6th to 5th century BCE",
+      "mapOverlay": "mahajanapadas",
+      "pauseAfter": 2.0,
+      "text": "By the sixth and fifth centuries BCE, northern India was a patchwork of sixteen major states, the Mahajanapadas. Cities grew again, and with them came new questions about how to live. A prince named Siddhartha Gautama left his palace to search for the cause of suffering, and became the Buddha. Around the same time, Mahavira taught the path that became Jainism, built on non-violence toward every living thing. Both movements challenged the authority of priestly ritual, and both would outlive every kingdom of their age."
+    },
+    {
+      "id": "maurya_01",
+      "section": "Alexander and the Mauryas",
+      "caption": "326 BCE",
+      "pauseAfter": 1.0,
+      "text": "In 326 BCE, Alexander the Great crossed into the Punjab. He defeated King Porus at the Hydaspes River, but his exhausted army refused to march any further east, and he turned back."
+    },
+    {
+      "id": "maurya_02",
+      "section": "Alexander and the Mauryas",
+      "caption": "",
+      "mapOverlay": "maurya",
+      "pauseAfter": 1.0,
+      "text": "Within a few years, a young ruler named Chandragupta Maurya seized power in the kingdom of Magadha and built the first empire to unite most of the subcontinent. His grandson Ashoka would become its most famous ruler, remembered less for his conquests than for what happened after one of them."
+    },
+    {
+      "id": "maurya_03",
+      "section": "Alexander and the Mauryas",
+      "caption": "Kalinga, c. 261 BCE",
+      "pauseAfter": 1.2,
+      "swell": true,
+      "text": "Around 261 BCE, Ashoka invaded Kalinga, on India's east coast. By his own account, later carved in stone, a hundred and fifty thousand people were deported and a hundred thousand were killed. Then he did something almost no conqueror does. He publicly expressed remorse."
+    },
+    {
+      "id": "maurya_04",
+      "section": "Alexander and the Mauryas",
+      "caption": "",
+      "pauseAfter": 2.0,
+      "text": "He embraced Buddhism and had his edicts, on tolerance, on kindness to animals, on respect for every faith, carved onto rocks and pillars across his empire. One of those pillars was crowned with four lions standing back to back. Today, that lion capital is the national emblem of India."
+    },
+    {
+      "id": "classical_01",
+      "section": "The Classical Age",
+      "caption": "",
+      "pauseAfter": 1.0,
+      "text": "After the Mauryas fell, India was divided again, but trade flourished. Indian pepper, cotton and gems flowed west to Rome, while Buddhism travelled along the Silk Road into Central Asia and China."
+    },
+    {
+      "id": "classical_02",
+      "section": "The Classical Age",
+      "caption": "Gupta Empire, 4th to 6th century CE",
+      "mapOverlay": "gupta",
+      "pauseAfter": 1.0,
+      "text": "Then, from the fourth century CE, the Gupta Empire ushered in what many historians call India's classical age. The poet Kalidasa wrote plays that are still performed today. In 499, the mathematician Aryabhata proposed that the Earth turns on its own axis."
+    },
+    {
+      "id": "classical_03",
+      "section": "The Classical Age",
+      "caption": "",
+      "pauseAfter": 2.0,
+      "text": "And Indian mathematicians developed the decimal place-value system, with zero treated as a number in its own right. Brahmagupta set out rules for calculating with zero in the seventh century. Arab scholars carried the system west, and today it appears on every screen in the world, including the one you are watching now."
+    },
+    {
+      "id": "chola_01",
+      "section": "The South and the Cholas",
+      "caption": "Chola Empire, c. 1010 CE",
+      "mapOverlay": "chola",
+      "pauseAfter": 2.0,
+      "text": "History did not only happen in the north. In the far south, the Chola dynasty built a power that reached across the sea. Around 1010, the king Rajaraja Chola completed the Brihadeeswarar Temple at Thanjavur, its great tower rising about sixty-six metres. His son Rajendra sent a fleet across the Bay of Bengal to attack the Srivijaya kingdom in South-East Asia, one of the very few overseas military campaigns by any Indian state before modern times."
+    },
+    {
+      "id": "mughal_01",
+      "section": "Sultans and Mughals",
+      "caption": "Delhi Sultanate, 1206",
+      "mapOverlay": "delhi_sultanate",
+      "pauseAfter": 1.0,
+      "text": "From the north-west, new powers arrived. In 1206 the Delhi Sultanate was founded, and for more than three centuries a series of dynasties ruled from Delhi, bringing Persian art, architecture and Islam deeper into Indian life. In the south, the Vijayanagara Empire rose to resist them, and its capital at Hampi grew into one of the largest cities of its time, until it was sacked after the Battle of Talikota in 1565."
+    },
+    {
+      "id": "mughal_02",
+      "section": "Sultans and Mughals",
+      "caption": "Mughal Empire, 1526",
+      "mapOverlay": "mughal",
+      "pauseAfter": 1.0,
+      "text": "In 1526, Babur, a descendant of both Timur and Genghis Khan, defeated the Sultan of Delhi at Panipat and founded the Mughal Empire. His grandson Akbar ruled for nearly fifty years, brought Hindu nobles into his government, and hosted debates between scholars of many faiths. Akbar's grandson, Shah Jahan, built the Taj Mahal as a tomb for his wife Mumtaz Mahal, who died giving birth to their fourteenth child."
+    },
+    {
+      "id": "mughal_03",
+      "section": "Sultans and Mughals",
+      "caption": "",
+      "mapOverlay": "maratha",
+      "pauseAfter": 2.0,
+      "text": "At its height, Mughal India was one of the richest places on Earth. The economic historian Angus Maddison estimated that around 1700 the subcontinent produced roughly a quarter of the world's economic output. But after the emperor Aurangzeb died in 1707, the empire began to fracture, and the Marathas, whose kingdom had been founded by Shivaji, rose to dominate much of India."
+    },
+    {
+      "id": "raj_01",
+      "section": "The Company and the Raj",
+      "caption": "1498 · 1757",
+      "mapOverlay": "eic",
+      "pauseAfter": 1.0,
+      "text": "Meanwhile, Europeans had arrived by sea. Vasco da Gama reached Calicut in 1498. In 1600, a group of London merchants received a royal charter as the East India Company. It came to trade. But in 1757, at the Battle of Plassey in Bengal, its forces defeated the Nawab, and a trading company began to govern land. Within a hundred years, with its own army, it controlled most of the subcontinent."
+    },
+    {
+      "id": "raj_02",
+      "section": "The Company and the Raj",
+      "caption": "1857 · 1858",
+      "pauseAfter": 2.0,
+      "text": "In 1857, Indian soldiers in the Company's army rebelled, and the uprising spread across the north. It was crushed, but it ended the Company's rule. In 1858, the British Crown took direct control, and the British Raj began."
+    },
+    {
+      "id": "freedom_01",
+      "section": "The Road to Freedom",
+      "caption": "1885 · 1915",
+      "pauseAfter": 1.0,
+      "text": "The Indian National Congress was founded in 1885. At first it asked for reforms. Over time, it demanded independence. Its most famous leader, Mohandas Gandhi, had developed a method of non-violent mass resistance in South Africa and brought it home in 1915."
+    },
+    {
+      "id": "freedom_02",
+      "section": "The Road to Freedom",
+      "caption": "Salt March, 1930",
+      "pauseAfter": 2.0,
+      "swell": true,
+      "text": "Britain held a monopoly on salt, and taxed it. In 1930, Gandhi, then sixty years old, walked with his followers about three hundred and eighty-five kilometres to the sea at Dandi, picked up a handful of salt, and broke the law. Tens of thousands followed him into prison. In 1942, the Quit India movement told Britain plainly to leave."
+    },
+    {
+      "id": "partition_01",
+      "section": "1947",
+      "caption": "15 August 1947",
+      "pauseAfter": 1.0,
+      "swell": true,
+      "text": "At midnight on the fifteenth of August 1947, India became independent. But freedom came with partition."
+    },
+    {
+      "id": "partition_02",
+      "section": "1947",
+      "caption": "",
+      "mapOverlay": "partition",
+      "pauseAfter": 1.0,
+      "swell": true,
+      "text": "British India was divided into two nations, India and Pakistan. Millions crossed the new borders in both directions, in one of the largest migrations in human history, and the violence that followed killed hundreds of thousands of people, perhaps as many as two million."
+    },
+    {
+      "id": "partition_03",
+      "section": "1947",
+      "caption": "26 January 1950",
+      "pauseAfter": 2.0,
+      "text": "Two and a half years later, on the twenty-sixth of January 1950, India adopted its constitution and became a republic."
+    },
+    {
+      "id": "ending_01",
+      "section": "Ending",
+      "caption": "",
+      "endCard": "History Unfolded",
+      "pauseAfter": 4.0,
+      "text": "Five thousand years ago, people on the Indus built covered drains beneath streets laid out on a grid, and then their cities fell silent. We still cannot read their words. But nearly everything that came after them is still written into India today: in the lions on its emblem, in the zero on every screen, in the temples of Thanjavur, and in a date, the fifteenth of August, that began with an old man walking to the sea for a handful of salt."
+    }
+  ]
+}

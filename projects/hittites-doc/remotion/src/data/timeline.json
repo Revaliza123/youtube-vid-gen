@@ -1,0 +1,1762 @@
+{
+  "title": "The Empire That Was Erased From History | The Hittites",
+  "channel": "History Unfolded",
+  "voice": "en-US-AndrewNeural",
+  "totalWords": 1367,
+  "totalDuration": 545.92,
+  "beats": [
+    {
+      "id": "hook_01",
+      "section": "Hook",
+      "caption": "",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": true,
+      "text": "On the wall of the United Nations headquarters in New York hangs a copper copy of a clay tablet. It records a peace agreement promising friendship, an end to war, and the return of refugees. Diplomats walk past it every day. It was signed more than three thousand years ago, and one of the two powers that signed it was so completely forgotten that, two centuries ago, historians were not sure it had ever really existed.",
+      "audioFile": "assets/narration/hook_01.mp3",
+      "audioDuration": 25.9,
+      "startTime": 0.25,
+      "endTime": 27.05,
+      "duration": 26.8
+    },
+    {
+      "id": "hook_02",
+      "section": "Hook",
+      "caption": "",
+      "titleCard": "The Empire That Was Erased From History",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": true,
+      "text": "Its people called their land Hatti. We call them the Hittites. This is how a great empire disappeared from history, and how it was found again.",
+      "audioFile": "assets/narration/hook_02.mp3",
+      "audioDuration": 8.78,
+      "startTime": 27.05,
+      "endTime": 37.63,
+      "duration": 10.58
+    },
+    {
+      "id": "name_01",
+      "section": "A Name Without a Past",
+      "caption": "19th century",
+      "titleCard": "",
+      "mapOverlay": "near_east_1800s",
+      "outro": false,
+      "swell": false,
+      "text": "For most of the last two thousand years, the Hittites survived only as a name. The Bible mentions them among the peoples of Canaan, and tells of Uriah the Hittite, a soldier in King David's army. Nothing else seemed to remain. Some scholars treated them as a minor tribe.",
+      "audioFile": "assets/narration/name_01.mp3",
+      "audioDuration": 16.75,
+      "startTime": 37.63,
+      "endTime": 55.28,
+      "duration": 17.65
+    },
+    {
+      "id": "name_02",
+      "section": "A Name Without a Past",
+      "caption": "Bo\u011fazk\u00f6y, 1834",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "In 1834, a French traveller named Charles Texier reached a small village called Bo\u011fazk\u00f6y in central Turkey. On the hills above it he found enormous stone walls, gateways carved with lions, and the ruins of a city far larger than anything the local history could explain. He did not know whose city it was.",
+      "audioFile": "assets/narration/name_02.mp3",
+      "audioDuration": 19.39,
+      "startTime": 55.28,
+      "endTime": 75.57,
+      "duration": 20.29
+    },
+    {
+      "id": "name_03",
+      "section": "A Name Without a Past",
+      "caption": "1880",
+      "titleCard": "",
+      "mapOverlay": "anatolia_syria_dots_1880",
+      "outro": false,
+      "swell": false,
+      "text": "In 1880, the British scholar Archibald Sayce made a bold claim. These scattered ruins and strange carvings across Anatolia and Syria, he argued, were the remains of a single forgotten empire: the Hittites. Many of his colleagues were not convinced.",
+      "audioFile": "assets/narration/name_03.mp3",
+      "audioDuration": 16.44,
+      "startTime": 75.57,
+      "endTime": 93.61,
+      "duration": 18.04
+    },
+    {
+      "id": "archive_01",
+      "section": "The Archive",
+      "caption": "Hattusa, 1906",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "The answer came out of the ground. In 1906, a German expedition led by Hugo Winckler began digging at Bo\u011fazk\u00f6y and uncovered a royal archive of more than ten thousand clay tablets. Some were written in Akkadian, the diplomatic language of the ancient Near East, which scholars could already read. Among them was a copy of a peace treaty with Egypt, a treaty already known from an Egyptian temple wall. The ruins were Hattusa, capital of the Hittite Empire.",
+      "audioFile": "assets/narration/archive_01.mp3",
+      "audioDuration": 28.78,
+      "startTime": 93.61,
+      "endTime": 123.29,
+      "duration": 29.68
+    },
+    {
+      "id": "archive_02",
+      "section": "The Archive",
+      "caption": "1915",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "But most of the tablets were written in a language no one understood. In 1915, a Czech scholar named Bed\u0159ich Hrozn\u00fd, working on copies while serving in the Austrian army during the First World War, noticed a familiar sign for bread. Next to it was a word that looked like \"watar.\" He realised the sentence meant, now you will eat bread and drink water. The Hittite language was Indo-European, a distant relative of English, German, Greek and Sanskrit, and the oldest member of that family ever written down. A silent civilisation could finally speak.",
+      "audioFile": "assets/narration/archive_02.mp3",
+      "audioDuration": 34.39,
+      "startTime": 123.29,
+      "endTime": 159.28,
+      "duration": 35.99
+    },
+    {
+      "id": "rise_01",
+      "section": "Rise of Hatti",
+      "caption": "c. 1650 BCE \u00b7 1595 BCE",
+      "titleCard": "",
+      "mapOverlay": "hatti_1650_1595",
+      "outro": false,
+      "swell": false,
+      "text": "What those tablets revealed was an empire that rose from the dry highlands of central Anatolia around 1650 BCE. An early king, Hattusili the First, made Hattusa his capital. His grandson, Mursili the First, led an army hundreds of miles south and in 1595 BCE sacked Babylon, the most famous city in the world. Then he came home and was murdered by his own brother-in-law.",
+      "audioFile": "assets/narration/rise_01.mp3",
+      "audioDuration": 26.3,
+      "startTime": 159.28,
+      "endTime": 186.48,
+      "duration": 27.2
+    },
+    {
+      "id": "rise_02",
+      "section": "Rise of Hatti",
+      "caption": "",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "That murder set a pattern. For generations, Hittite princes killed each other for the throne, until a king named Telipinu wrote down rules for who should inherit the crown. The kingdom survived its own family, but only just.",
+      "audioFile": "assets/narration/rise_02.mp3",
+      "audioDuration": 14.04,
+      "startTime": 186.48,
+      "endTime": 202.12,
+      "duration": 15.64
+    },
+    {
+      "id": "great_king_01",
+      "section": "The Great King",
+      "caption": "Suppiluliuma I, c. 1350 BCE",
+      "titleCard": "",
+      "mapOverlay": "hittite_height_1350",
+      "outro": false,
+      "swell": false,
+      "text": "Around 1350 BCE, a king named Suppiluliuma the First turned Hatti into a great power. He conquered northern Syria and stood as an equal to Egypt, Babylon and Assyria. And then, according to an account written by his son, a letter arrived from Egypt.",
+      "audioFile": "assets/narration/great_king_01.mp3",
+      "audioDuration": 17.35,
+      "startTime": 202.12,
+      "endTime": 220.37,
+      "duration": 18.25
+    },
+    {
+      "id": "great_king_02",
+      "section": "The Great King",
+      "caption": "",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "It came from a pharaoh's widow, most likely the widow of Tutankhamun. Her husband was dead, she wrote, and she had no son. She asked Suppiluliuma to send one of his sons to become her husband, and king of Egypt. Suppiluliuma suspected a trick and sent an envoy to check. Only after months of delay did he send his son, Prince Zannanza. The prince died on the journey. The Hittites believed the Egyptians had killed him, and war followed.",
+      "audioFile": "assets/narration/great_king_02.mp3",
+      "audioDuration": 27.48,
+      "startTime": 220.37,
+      "endTime": 249.45,
+      "duration": 29.08
+    },
+    {
+      "id": "plague_01",
+      "section": "Plague",
+      "caption": "c. 1320 BCE",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": true,
+      "text": "The war brought something worse back with it. Prisoners taken in Egyptian territory carried a plague into the Hittite lands. It raged for about twenty years. It killed Suppiluliuma himself, and then his heir. His younger son, Mursili the Second, inherited a dying kingdom and wrote prayers to the gods begging them to end the plague. In them he searched for the reason, and blamed his own father for breaking a sacred oath. Those prayers are among the most personal words to survive from the Bronze Age: a king asking why his people were dying.",
+      "audioFile": "assets/narration/plague_01.mp3",
+      "audioDuration": 32.45,
+      "startTime": 249.45,
+      "endTime": 283.5,
+      "duration": 34.05
+    },
+    {
+      "id": "kadesh_01",
+      "section": "Kadesh",
+      "caption": "Kadesh, 1274 BCE",
+      "titleCard": "",
+      "mapOverlay": "kadesh_1274",
+      "outro": false,
+      "swell": true,
+      "text": "Two generations later, the rivalry with Egypt reached its peak. In 1274 BCE, near the city of Kadesh in what is now western Syria, the Hittite king Muwatalli the Second met the young pharaoh Ramesses the Second. Ramesses' own account says that, on the march, his soldiers captured two local men who told him the Hittite army was far away to the north. It was a lie planted by the Hittites. Their army was hidden just behind the city. Thousands of chariots clashed on the plain beside the Orontes River, in one of the largest chariot battles ever recorded. The Hittites nearly destroyed the Egyptian army in a surprise attack, but Ramesses held on. Neither side won outright. Ramesses went home and carved his victory onto temple walls across Egypt. The Hittites kept control of Kadesh.",
+      "audioFile": "assets/narration/kadesh_01.mp3",
+      "audioDuration": 50.64,
+      "startTime": 283.5,
+      "endTime": 335.74,
+      "duration": 52.24
+    },
+    {
+      "id": "peace_01",
+      "section": "The First Peace",
+      "caption": "c. 1259 BCE",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "About fifteen years later, around 1259 BCE, the new Hittite king Hattusili the Third and Ramesses chose peace. Their treaty promised brotherhood, mutual defence, and the safe return of people who fled from one kingdom to the other. One version was carved in hieroglyphs at Karnak. The other was written on clay at Hattusa. Hattusili's queen, Puduhepa, wrote to Ramesses herself and placed her own seal beside her husband's. A Hittite princess later travelled to Egypt to marry the pharaoh. For the rest of the empire's life, the two old enemies never fought again.",
+      "audioFile": "assets/narration/peace_01.mp3",
+      "audioDuration": 37.06,
+      "startTime": 335.74,
+      "endTime": 373.7,
+      "duration": 37.96
+    },
+    {
+      "id": "peace_02",
+      "section": "The First Peace",
+      "caption": "",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "The tablets also correct a popular myth. Many older books claimed the Hittites held a secret monopoly on iron, and that this explained their power. In fact, iron was still rare and precious. When an Assyrian king asked for some, Hattusili the Third replied that good iron was not available in his storehouse at that moment, and sent a single iron blade instead. The Hittites worked iron early, but their strength came from chariots, diplomacy and a disciplined state.",
+      "audioFile": "assets/narration/peace_02.mp3",
+      "audioDuration": 29.09,
+      "startTime": 373.7,
+      "endTime": 404.39,
+      "duration": 30.69
+    },
+    {
+      "id": "collapse_01",
+      "section": "Collapse",
+      "caption": "c. 1200 BCE",
+      "titleCard": "",
+      "mapOverlay": "collapse_1200",
+      "outro": false,
+      "swell": true,
+      "text": "Peace with Egypt did not save the Hittites. In the decades around 1200 BCE, the whole eastern Mediterranean began to fail at once. Tree rings from Anatolia point to years of severe drought. Hittite letters from this period ask allied cities to send ships loaded with grain, and Egyptian records say Pharaoh Merneptah sent grain to keep the Hittite lands alive. Raiders from the sea, known to the Egyptians as the Sea Peoples, attacked coastal cities. Trade routes collapsed. Rival members of the royal family fought again.",
+      "audioFile": "assets/narration/collapse_01.mp3",
+      "audioDuration": 33.41,
+      "startTime": 404.39,
+      "endTime": 438.7,
+      "duration": 34.31
+    },
+    {
+      "id": "collapse_02",
+      "section": "Collapse",
+      "caption": "",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "Some time after 1200 BCE, Hattusa was abandoned. Archaeologists believe much of its population, and perhaps its court, had already left before parts of the city burned. The last known king, Suppiluliuma the Second, simply disappears from the record. After about four and a half centuries as an empire, Hatti was gone.",
+      "audioFile": "assets/narration/collapse_02.mp3",
+      "audioDuration": 21.65,
+      "startTime": 438.7,
+      "endTime": 461.95,
+      "duration": 23.25
+    },
+    {
+      "id": "forgotten_01",
+      "section": "Forgotten",
+      "caption": "12th \u2013 8th century BCE",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "Small kingdoms in Syria kept the Hittite name and some of its traditions for a few more centuries. These were the Hittites the Bible remembered. Then they too were conquered, and the name faded into a line of scripture. The language stopped being spoken. The clay tablets lay under the hills of Bo\u011fazk\u00f6y for more than three thousand years.",
+      "audioFile": "assets/narration/forgotten_01.mp3",
+      "audioDuration": 19.68,
+      "startTime": 461.95,
+      "endTime": 483.23,
+      "duration": 21.28
+    },
+    {
+      "id": "found_01",
+      "section": "Found Again",
+      "caption": "Hattusa, Today",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": false,
+      "swell": false,
+      "text": "Today Hattusa is a UNESCO World Heritage Site. Visitors walk through the Lion Gate and climb to the rock sanctuary of Yaz\u0131l\u0131kaya, where a procession of gods is still carved into the stone. And the empire that historians once doubted is now one of the best documented of the ancient world, because it kept its records on clay that could survive fire.",
+      "audioFile": "assets/narration/found_01.mp3",
+      "audioDuration": 20.98,
+      "startTime": 483.23,
+      "endTime": 505.81,
+      "duration": 22.58
+    },
+    {
+      "id": "ending_01",
+      "section": "Ending",
+      "caption": "",
+      "titleCard": "",
+      "mapOverlay": "",
+      "outro": true,
+      "swell": false,
+      "text": "The original tablet of the peace treaty, broken but readable, is kept in the archaeology museum in Istanbul. Its copper copy is still in New York, where nations come to argue about war and peace. The empire that signed it was forgotten for three thousand years. Its promise of peace now hangs where the nations of the world meet.",
+      "audioFile": "assets/narration/ending_01.mp3",
+      "audioDuration": 20.11,
+      "startTime": 505.81,
+      "endTime": 545.92,
+      "duration": 40.11
+    }
+  ],
+  "sentences": [
+    {
+      "text": "On the wall of the United Nations headquarters in New York hangs a copper copy of a clay tablet.",
+      "start": 0.35,
+      "end": 5.834,
+      "beatId": "hook_01",
+      "section": "Hook"
+    },
+    {
+      "text": "It records a peace agreement promising friendship, an end to war, and the return of refugees.",
+      "start": 6.227,
+      "end": 11.926,
+      "beatId": "hook_01",
+      "section": "Hook"
+    },
+    {
+      "text": "Diplomats walk past it every day.",
+      "start": 12.316,
+      "end": 14.319,
+      "beatId": "hook_01",
+      "section": "Hook"
+    },
+    {
+      "text": "It was signed more than three thousand years ago, and one of the two powers that signed it was so completely forgotten that, two centuries ago, historians were not sure it had ever really existed.",
+      "start": 14.709,
+      "end": 25.744,
+      "beatId": "hook_01",
+      "section": "Hook"
+    },
+    {
+      "text": "Its people called their land Hatti.",
+      "start": 27.15,
+      "end": 28.938,
+      "beatId": "hook_02",
+      "section": "Hook"
+    },
+    {
+      "text": "We call them the Hittites.",
+      "start": 29.331,
+      "end": 30.675,
+      "beatId": "hook_02",
+      "section": "Hook"
+    },
+    {
+      "text": "This is how a great empire disappeared from history, and how it was found again.",
+      "start": 31.065,
+      "end": 35.433,
+      "beatId": "hook_02",
+      "section": "Hook"
+    },
+    {
+      "text": "For most of the last two thousand years, the Hittites survived only as a name.",
+      "start": 37.73,
+      "end": 42.179,
+      "beatId": "name_01",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "The Bible mentions them among the peoples of Canaan, and tells of Uriah the Hittite, a soldier in King David's army.",
+      "start": 42.572,
+      "end": 49.414,
+      "beatId": "name_01",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "Nothing else seemed to remain.",
+      "start": 49.804,
+      "end": 51.255,
+      "beatId": "name_01",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "Some scholars treated them as a minor tribe.",
+      "start": 51.645,
+      "end": 53.984,
+      "beatId": "name_01",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "In 1834, a French traveller named Charles Texier reached a small village called Bo\u011fazk\u00f6y in central Turkey.",
+      "start": 55.38,
+      "end": 63.058,
+      "beatId": "name_02",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "On the hills above it he found enormous stone walls, gateways carved with lions, and the ruins of a city far larger than anything the local history could explain.",
+      "start": 63.072,
+      "end": 72.615,
+      "beatId": "name_02",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "He did not know whose city it was.",
+      "start": 72.628,
+      "end": 74.482,
+      "beatId": "name_02",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "In 1880, the British scholar Archibald Sayce made a bold claim.",
+      "start": 75.67,
+      "end": 80.324,
+      "beatId": "name_03",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "These scattered ruins and strange carvings across Anatolia and Syria, he argued, were the remains of a single forgotten empire: the Hittites.",
+      "start": 80.338,
+      "end": 89.881,
+      "beatId": "name_03",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "Many of his colleagues were not convinced.",
+      "start": 89.894,
+      "end": 91.801,
+      "beatId": "name_03",
+      "section": "A Name Without a Past"
+    },
+    {
+      "text": "The answer came out of the ground.",
+      "start": 93.71,
+      "end": 95.323,
+      "beatId": "archive_01",
+      "section": "The Archive"
+    },
+    {
+      "text": "In 1906, a German expedition led by Hugo Winckler began digging at Bo\u011fazk\u00f6y and uncovered a royal archive of more than ten thousand clay tablets.",
+      "start": 95.716,
+      "end": 106.187,
+      "beatId": "archive_01",
+      "section": "The Archive"
+    },
+    {
+      "text": "Some were written in Akkadian, the diplomatic language of the ancient Near East, which scholars could already read.",
+      "start": 106.2,
+      "end": 112.84,
+      "beatId": "archive_01",
+      "section": "The Archive"
+    },
+    {
+      "text": "Among them was a copy of a peace treaty with Egypt, a treaty already known from an Egyptian temple wall.",
+      "start": 112.854,
+      "end": 118.835,
+      "beatId": "archive_01",
+      "section": "The Archive"
+    },
+    {
+      "text": "The ruins were Hattusa, capital of the Hittite Empire.",
+      "start": 118.848,
+      "end": 122.18,
+      "beatId": "archive_01",
+      "section": "The Archive"
+    },
+    {
+      "text": "But most of the tablets were written in a language no one understood.",
+      "start": 123.39,
+      "end": 126.831,
+      "beatId": "archive_02",
+      "section": "The Archive"
+    },
+    {
+      "text": "In 1915, a Czech scholar named Bed\u0159ich Hrozn\u00fd, working on copies while serving in the Austrian army during the First World War, noticed a familiar sign for bread.",
+      "start": 127.224,
+      "end": 138.448,
+      "beatId": "archive_02",
+      "section": "The Archive"
+    },
+    {
+      "text": "Next to it was a word that looked like \"watar.\"",
+      "start": 138.461,
+      "end": 141.015,
+      "beatId": "archive_02",
+      "section": "The Archive"
+    },
+    {
+      "text": "He realised the sentence meant, now you will eat bread and drink water.",
+      "start": 141.028,
+      "end": 145.208,
+      "beatId": "archive_02",
+      "section": "The Archive"
+    },
+    {
+      "text": "The Hittite language was Indo-European, a distant relative of English, German, Greek and Sanskrit, and the oldest member of that family ever written down.",
+      "start": 145.222,
+      "end": 154.899,
+      "beatId": "archive_02",
+      "section": "The Archive"
+    },
+    {
+      "text": "A silent civilisation could finally speak.",
+      "start": 154.913,
+      "end": 157.478,
+      "beatId": "archive_02",
+      "section": "The Archive"
+    },
+    {
+      "text": "What those tablets revealed was an empire that rose from the dry highlands of central Anatolia around 1650 BCE.",
+      "start": 159.38,
+      "end": 166.947,
+      "beatId": "rise_01",
+      "section": "Rise of Hatti"
+    },
+    {
+      "text": "An early king, Hattusili the First, made Hattusa his capital.",
+      "start": 167.341,
+      "end": 171.346,
+      "beatId": "rise_01",
+      "section": "Rise of Hatti"
+    },
+    {
+      "text": "His grandson, Mursili the First, led an army hundreds of miles south and in 1595 BCE sacked Babylon, the most famous city in the world.",
+      "start": 171.736,
+      "end": 182.126,
+      "beatId": "rise_01",
+      "section": "Rise of Hatti"
+    },
+    {
+      "text": "Then he came home and was murdered by his own brother-in-law.",
+      "start": 182.139,
+      "end": 185.377,
+      "beatId": "rise_01",
+      "section": "Rise of Hatti"
+    },
+    {
+      "text": "That murder set a pattern.",
+      "start": 186.58,
+      "end": 187.978,
+      "beatId": "rise_02",
+      "section": "Rise of Hatti"
+    },
+    {
+      "text": "For generations, Hittite princes killed each other for the throne, until a king named Telipinu wrote down rules for who should inherit the crown.",
+      "start": 188.371,
+      "end": 196.543,
+      "beatId": "rise_02",
+      "section": "Rise of Hatti"
+    },
+    {
+      "text": "The kingdom survived its own family, but only just.",
+      "start": 196.933,
+      "end": 200.119,
+      "beatId": "rise_02",
+      "section": "Rise of Hatti"
+    },
+    {
+      "text": "Around 1350 BCE, a king named Suppiluliuma the First turned Hatti into a great power.",
+      "start": 202.22,
+      "end": 208.551,
+      "beatId": "great_king_01",
+      "section": "The Great King"
+    },
+    {
+      "text": "He conquered northern Syria and stood as an equal to Egypt, Babylon and Assyria.",
+      "start": 208.944,
+      "end": 213.985,
+      "beatId": "great_king_01",
+      "section": "The Great King"
+    },
+    {
+      "text": "And then, according to an account written by his son, a letter arrived from Egypt.",
+      "start": 214.374,
+      "end": 219.079,
+      "beatId": "great_king_01",
+      "section": "The Great King"
+    },
+    {
+      "text": "It came from a pharaoh's widow, most likely the widow of Tutankhamun.",
+      "start": 220.47,
+      "end": 224.395,
+      "beatId": "great_king_02",
+      "section": "The Great King"
+    },
+    {
+      "text": "Her husband was dead, she wrote, and she had no son.",
+      "start": 224.788,
+      "end": 228.364,
+      "beatId": "great_king_02",
+      "section": "The Great King"
+    },
+    {
+      "text": "She asked Suppiluliuma to send one of his sons to become her husband, and king of Egypt.",
+      "start": 228.753,
+      "end": 233.565,
+      "beatId": "great_king_02",
+      "section": "The Great King"
+    },
+    {
+      "text": "Suppiluliuma suspected a trick and sent an envoy to check.",
+      "start": 233.955,
+      "end": 237.315,
+      "beatId": "great_king_02",
+      "section": "The Great King"
+    },
+    {
+      "text": "Only after months of delay did he send his son, Prince Zannanza.",
+      "start": 237.705,
+      "end": 241.401,
+      "beatId": "great_king_02",
+      "section": "The Great King"
+    },
+    {
+      "text": "The prince died on the journey.",
+      "start": 241.791,
+      "end": 243.216,
+      "beatId": "great_king_02",
+      "section": "The Great King"
+    },
+    {
+      "text": "The Hittites believed the Egyptians had killed him, and war followed.",
+      "start": 243.606,
+      "end": 247.45,
+      "beatId": "great_king_02",
+      "section": "The Great King"
+    },
+    {
+      "text": "The war brought something worse back with it.",
+      "start": 249.55,
+      "end": 251.58,
+      "beatId": "plague_01",
+      "section": "Plague"
+    },
+    {
+      "text": "Prisoners taken in Egyptian territory carried a plague into the Hittite lands.",
+      "start": 251.973,
+      "end": 256.261,
+      "beatId": "plague_01",
+      "section": "Plague"
+    },
+    {
+      "text": "It raged for about twenty years.",
+      "start": 256.651,
+      "end": 258.586,
+      "beatId": "plague_01",
+      "section": "Plague"
+    },
+    {
+      "text": "It killed Suppiluliuma himself, and then his heir.",
+      "start": 258.976,
+      "end": 261.906,
+      "beatId": "plague_01",
+      "section": "Plague"
+    },
+    {
+      "text": "His younger son, Mursili the Second, inherited a dying kingdom and wrote prayers to the gods begging them to end the plague.",
+      "start": 262.296,
+      "end": 269.527,
+      "beatId": "plague_01",
+      "section": "Plague"
+    },
+    {
+      "text": "In them he searched for the reason, and blamed his own father for breaking a sacred oath.",
+      "start": 269.917,
+      "end": 274.594,
+      "beatId": "plague_01",
+      "section": "Plague"
+    },
+    {
+      "text": "Those prayers are among the most personal words to survive from the Bronze Age: a king asking why his people were dying.",
+      "start": 274.984,
+      "end": 281.503,
+      "beatId": "plague_01",
+      "section": "Plague"
+    },
+    {
+      "text": "Two generations later, the rivalry with Egypt reached its peak.",
+      "start": 283.6,
+      "end": 287.363,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "In 1274 BCE, near the city of Kadesh in what is now western Syria, the Hittite king Muwatalli the Second met the young pharaoh Ramesses the Second.",
+      "start": 287.757,
+      "end": 298.617,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "Ramesses' own account says that, on the march, his soldiers captured two local men who told him the Hittite army was far away to the north.",
+      "start": 298.644,
+      "end": 306.736,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "It was a lie planted by the Hittites.",
+      "start": 306.749,
+      "end": 309.41,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "Their army was hidden just behind the city.",
+      "start": 309.424,
+      "end": 312.367,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "Thousands of chariots clashed on the plain beside the Orontes River, in one of the largest chariot battles ever recorded.",
+      "start": 312.381,
+      "end": 319.303,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "The Hittites nearly destroyed the Egyptian army in a surprise attack, but Ramesses held on.",
+      "start": 319.316,
+      "end": 325.378,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "Neither side won outright.",
+      "start": 325.391,
+      "end": 327.434,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "Ramesses went home and carved his victory onto temple walls across Egypt.",
+      "start": 327.448,
+      "end": 331.789,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "The Hittites kept control of Kadesh.",
+      "start": 331.803,
+      "end": 333.925,
+      "beatId": "kadesh_01",
+      "section": "Kadesh"
+    },
+    {
+      "text": "About fifteen years later, around 1259 BCE, the new Hittite king Hattusili the Third and Ramesses chose peace.",
+      "start": 335.84,
+      "end": 343.81,
+      "beatId": "peace_01",
+      "section": "The First Peace"
+    },
+    {
+      "text": "Their treaty promised brotherhood, mutual defence, and the safe return of people who fled from one kingdom to the other.",
+      "start": 344.204,
+      "end": 351.059,
+      "beatId": "peace_01",
+      "section": "The First Peace"
+    },
+    {
+      "text": "One version was carved in hieroglyphs at Karnak.",
+      "start": 351.449,
+      "end": 354.325,
+      "beatId": "peace_01",
+      "section": "The First Peace"
+    },
+    {
+      "text": "The other was written on clay at Hattusa.",
+      "start": 354.715,
+      "end": 356.798,
+      "beatId": "peace_01",
+      "section": "The First Peace"
+    },
+    {
+      "text": "Hattusili's queen, Puduhepa, wrote to Ramesses herself and placed her own seal beside her husband's.",
+      "start": 357.188,
+      "end": 363.801,
+      "beatId": "peace_01",
+      "section": "The First Peace"
+    },
+    {
+      "text": "A Hittite princess later travelled to Egypt to marry the pharaoh.",
+      "start": 364.191,
+      "end": 367.927,
+      "beatId": "peace_01",
+      "section": "The First Peace"
+    },
+    {
+      "text": "For the rest of the empire's life, the two old enemies never fought again.",
+      "start": 368.317,
+      "end": 372.389,
+      "beatId": "peace_01",
+      "section": "The First Peace"
+    },
+    {
+      "text": "The tablets also correct a popular myth.",
+      "start": 373.8,
+      "end": 376.219,
+      "beatId": "peace_02",
+      "section": "The First Peace"
+    },
+    {
+      "text": "Many older books claimed the Hittites held a secret monopoly on iron, and that this explained their power.",
+      "start": 376.613,
+      "end": 382.554,
+      "beatId": "peace_02",
+      "section": "The First Peace"
+    },
+    {
+      "text": "In fact, iron was still rare and precious.",
+      "start": 382.944,
+      "end": 385.712,
+      "beatId": "peace_02",
+      "section": "The First Peace"
+    },
+    {
+      "text": "When an Assyrian king asked for some, Hattusili the Third replied that good iron was not available in his storehouse at that moment, and sent a single iron blade instead.",
+      "start": 386.102,
+      "end": 395.739,
+      "beatId": "peace_02",
+      "section": "The First Peace"
+    },
+    {
+      "text": "The Hittites worked iron early, but their strength came from chariots, diplomacy and a disciplined state.",
+      "start": 396.129,
+      "end": 402.392,
+      "beatId": "peace_02",
+      "section": "The First Peace"
+    },
+    {
+      "text": "Peace with Egypt did not save the Hittites.",
+      "start": 404.49,
+      "end": 406.842,
+      "beatId": "collapse_01",
+      "section": "Collapse"
+    },
+    {
+      "text": "In the decades around 1200 BCE, the whole eastern Mediterranean began to fail at once.",
+      "start": 407.236,
+      "end": 412.975,
+      "beatId": "collapse_01",
+      "section": "Collapse"
+    },
+    {
+      "text": "Tree rings from Anatolia point to years of severe drought.",
+      "start": 413.365,
+      "end": 416.617,
+      "beatId": "collapse_01",
+      "section": "Collapse"
+    },
+    {
+      "text": "Hittite letters from this period ask allied cities to send ships loaded with grain, and Egyptian records say Pharaoh Merneptah sent grain to keep the Hittite lands alive.",
+      "start": 417.007,
+      "end": 427.142,
+      "beatId": "collapse_01",
+      "section": "Collapse"
+    },
+    {
+      "text": "Raiders from the sea, known to the Egyptians as the Sea Peoples, attacked coastal cities.",
+      "start": 427.531,
+      "end": 432.8,
+      "beatId": "collapse_01",
+      "section": "Collapse"
+    },
+    {
+      "text": "Trade routes collapsed.",
+      "start": 433.19,
+      "end": 434.494,
+      "beatId": "collapse_01",
+      "section": "Collapse"
+    },
+    {
+      "text": "Rival members of the royal family fought again.",
+      "start": 434.884,
+      "end": 437.397,
+      "beatId": "collapse_01",
+      "section": "Collapse"
+    },
+    {
+      "text": "Some time after 1200 BCE, Hattusa was abandoned.",
+      "start": 438.8,
+      "end": 443.589,
+      "beatId": "collapse_02",
+      "section": "Collapse"
+    },
+    {
+      "text": "Archaeologists believe much of its population, and perhaps its court, had already left before parts of the city burned.",
+      "start": 443.602,
+      "end": 450.336,
+      "beatId": "collapse_02",
+      "section": "Collapse"
+    },
+    {
+      "text": "The last known king, Suppiluliuma the Second, simply disappears from the record.",
+      "start": 450.349,
+      "end": 455.914,
+      "beatId": "collapse_02",
+      "section": "Collapse"
+    },
+    {
+      "text": "After about four and a half centuries as an empire, Hatti was gone.",
+      "start": 455.927,
+      "end": 460.346,
+      "beatId": "collapse_02",
+      "section": "Collapse"
+    },
+    {
+      "text": "Small kingdoms in Syria kept the Hittite name and some of its traditions for a few more centuries.",
+      "start": 462.05,
+      "end": 467.494,
+      "beatId": "forgotten_01",
+      "section": "Forgotten"
+    },
+    {
+      "text": "These were the Hittites the Bible remembered.",
+      "start": 467.887,
+      "end": 470.064,
+      "beatId": "forgotten_01",
+      "section": "Forgotten"
+    },
+    {
+      "text": "Then they too were conquered, and the name faded into a line of scripture.",
+      "start": 470.454,
+      "end": 474.151,
+      "beatId": "forgotten_01",
+      "section": "Forgotten"
+    },
+    {
+      "text": "The language stopped being spoken.",
+      "start": 474.54,
+      "end": 476.355,
+      "beatId": "forgotten_01",
+      "section": "Forgotten"
+    },
+    {
+      "text": "The clay tablets lay under the hills of Bo\u011fazk\u00f6y for more than three thousand years.",
+      "start": 476.745,
+      "end": 481.234,
+      "beatId": "forgotten_01",
+      "section": "Forgotten"
+    },
+    {
+      "text": "Today Hattusa is a UNESCO World Heritage Site.",
+      "start": 483.33,
+      "end": 486.394,
+      "beatId": "found_01",
+      "section": "Found Again"
+    },
+    {
+      "text": "Visitors walk through the Lion Gate and climb to the rock sanctuary of Yaz\u0131l\u0131kaya, where a procession of gods is still carved into the stone.",
+      "start": 486.788,
+      "end": 494.691,
+      "beatId": "found_01",
+      "section": "Found Again"
+    },
+    {
+      "text": "And the empire that historians once doubted is now one of the best documented of the ancient world, because it kept its records on clay that could survive fire.",
+      "start": 495.081,
+      "end": 503.804,
+      "beatId": "found_01",
+      "section": "Found Again"
+    },
+    {
+      "text": "The original tablet of the peace treaty, broken but readable, is kept in the archaeology museum in Istanbul.",
+      "start": 505.91,
+      "end": 512.617,
+      "beatId": "ending_01",
+      "section": "Ending"
+    },
+    {
+      "text": "Its copper copy is still in New York, where nations come to argue about war and peace.",
+      "start": 513.011,
+      "end": 518.051,
+      "beatId": "ending_01",
+      "section": "Ending"
+    },
+    {
+      "text": "The empire that signed it was forgotten for three thousand years.",
+      "start": 518.441,
+      "end": 521.787,
+      "beatId": "ending_01",
+      "section": "Ending"
+    },
+    {
+      "text": "Its promise of peace now hangs where the nations of the world meet.",
+      "start": 522.177,
+      "end": 525.524,
+      "beatId": "ending_01",
+      "section": "Ending"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.35,
+      "end": 4.939,
+      "text": "On the wall of the United Nations\nheadquarters in New York hangs a copper copy"
+    },
+    {
+      "start": 4.853,
+      "end": 5.934,
+      "text": "of a clay tablet."
+    },
+    {
+      "start": 6.227,
+      "end": 9.029,
+      "text": "It records a peace agreement\npromising friendship,"
+    },
+    {
+      "start": 9.278,
+      "end": 12.026,
+      "text": "an end to war, and the return of refugees."
+    },
+    {
+      "start": 12.316,
+      "end": 14.419,
+      "text": "Diplomats walk past it every day."
+    },
+    {
+      "start": 14.709,
+      "end": 17.268,
+      "text": "It was signed more than\nthree thousand years ago,"
+    },
+    {
+      "start": 17.356,
+      "end": 21.166,
+      "text": "and one of the two powers that signed\nit was so completely forgotten that,"
+    },
+    {
+      "start": 21.523,
+      "end": 25.844,
+      "text": "two centuries ago, historians were\nnot sure it had ever really existed."
+    },
+    {
+      "start": 27.15,
+      "end": 29.038,
+      "text": "Its people called their land Hatti."
+    },
+    {
+      "start": 29.331,
+      "end": 30.775,
+      "text": "We call them the Hittites."
+    },
+    {
+      "start": 31.065,
+      "end": 34.082,
+      "text": "This is how a great empire\ndisappeared from history,"
+    },
+    {
+      "start": 34.237,
+      "end": 35.533,
+      "text": "and how it was found again."
+    },
+    {
+      "start": 37.73,
+      "end": 42.279,
+      "text": "For most of the last two thousand years,\nthe Hittites survived only as a name."
+    },
+    {
+      "start": 42.572,
+      "end": 45.267,
+      "text": "The Bible mentions them\namong the peoples of Canaan,"
+    },
+    {
+      "start": 45.516,
+      "end": 49.514,
+      "text": "and tells of Uriah the Hittite,\na soldier in King David's army."
+    },
+    {
+      "start": 49.804,
+      "end": 51.355,
+      "text": "Nothing else seemed to remain."
+    },
+    {
+      "start": 51.645,
+      "end": 54.084,
+      "text": "Some scholars treated\nthem as a minor tribe."
+    },
+    {
+      "start": 55.38,
+      "end": 61.555,
+      "text": "In 1834, a French traveller named Charles\nTexier reached a small village called"
+    },
+    {
+      "start": 61.469,
+      "end": 63.158,
+      "text": "Bo\u011fazk\u00f6y in central Turkey."
+    },
+    {
+      "start": 63.072,
+      "end": 66.465,
+      "text": "On the hills above it he\nfound enormous stone walls,"
+    },
+    {
+      "start": 66.378,
+      "end": 70.578,
+      "text": "gateways carved with lions, and the\nruins of a city far larger than anything"
+    },
+    {
+      "start": 70.491,
+      "end": 72.715,
+      "text": "the local history could explain."
+    },
+    {
+      "start": 72.628,
+      "end": 74.582,
+      "text": "He did not know whose city it was."
+    },
+    {
+      "start": 75.67,
+      "end": 80.424,
+      "text": "In 1880, the British scholar\nArchibald Sayce made a bold claim."
+    },
+    {
+      "start": 80.338,
+      "end": 84.793,
+      "text": "These scattered ruins and strange\ncarvings across Anatolia and Syria,"
+    },
+    {
+      "start": 84.706,
+      "end": 88.516,
+      "text": "he argued, were the remains\nof a single forgotten empire:"
+    },
+    {
+      "start": 88.429,
+      "end": 89.981,
+      "text": "the Hittites."
+    },
+    {
+      "start": 89.894,
+      "end": 91.901,
+      "text": "Many of his colleagues were not convinced."
+    },
+    {
+      "start": 93.71,
+      "end": 95.423,
+      "text": "The answer came out of the ground."
+    },
+    {
+      "start": 95.716,
+      "end": 102.281,
+      "text": "In 1906, a German expedition led by Hugo\nWinckler began digging at Bo\u011fazk\u00f6y and"
+    },
+    {
+      "start": 102.195,
+      "end": 106.287,
+      "text": "uncovered a royal archive of more\nthan ten thousand clay tablets."
+    },
+    {
+      "start": 106.2,
+      "end": 110.171,
+      "text": "Some were written in Akkadian,\nthe diplomatic language of the ancient Near"
+    },
+    {
+      "start": 110.394,
+      "end": 112.94,
+      "text": "East, which scholars could already read."
+    },
+    {
+      "start": 112.854,
+      "end": 115.601,
+      "text": "Among them was a copy of\na peace treaty with Egypt,"
+    },
+    {
+      "start": 115.515,
+      "end": 118.935,
+      "text": "a treaty already known from\nan Egyptian temple wall."
+    },
+    {
+      "start": 118.848,
+      "end": 122.28,
+      "text": "The ruins were Hattusa,\ncapital of the Hittite Empire."
+    },
+    {
+      "start": 123.39,
+      "end": 126.931,
+      "text": "But most of the tablets were written\nin a language no one understood."
+    },
+    {
+      "start": 127.224,
+      "end": 131.639,
+      "text": "In 1915, a Czech scholar\nnamed Bed\u0159ich Hrozn\u00fd,"
+    },
+    {
+      "start": 131.552,
+      "end": 135.591,
+      "text": "working on copies while serving in the\nAustrian army during the First World"
+    },
+    {
+      "start": 135.894,
+      "end": 138.548,
+      "text": "War, noticed a familiar sign for bread."
+    },
+    {
+      "start": 138.461,
+      "end": 141.115,
+      "text": "Next to it was a word\nthat looked like \"watar.\""
+    },
+    {
+      "start": 141.028,
+      "end": 145.308,
+      "text": "He realised the sentence meant,\nnow you will eat bread and drink water."
+    },
+    {
+      "start": 145.222,
+      "end": 149.905,
+      "text": "The Hittite language was Indo-European,\na distant relative of English,"
+    },
+    {
+      "start": 150.168,
+      "end": 154.435,
+      "text": "German, Greek and Sanskrit, and the\noldest member of that family ever written"
+    },
+    {
+      "start": 154.724,
+      "end": 154.999,
+      "text": "down."
+    },
+    {
+      "start": 154.913,
+      "end": 157.578,
+      "text": "A silent civilisation could finally speak."
+    },
+    {
+      "start": 159.38,
+      "end": 163.821,
+      "text": "What those tablets revealed was an empire\nthat rose from the dry highlands of"
+    },
+    {
+      "start": 163.735,
+      "end": 167.047,
+      "text": "central Anatolia around 1650 BCE."
+    },
+    {
+      "start": 167.341,
+      "end": 171.446,
+      "text": "An early king, Hattusili the First,\nmade Hattusa his capital."
+    },
+    {
+      "start": 171.736,
+      "end": 177.978,
+      "text": "His grandson, Mursili the First,\nled an army hundreds of miles south and in"
+    },
+    {
+      "start": 177.892,
+      "end": 182.226,
+      "text": "1595 BCE sacked Babylon,\nthe most famous city in the world."
+    },
+    {
+      "start": 182.139,
+      "end": 185.477,
+      "text": "Then he came home and was murdered\nby his own brother-in-law."
+    },
+    {
+      "start": 186.58,
+      "end": 188.078,
+      "text": "That murder set a pattern."
+    },
+    {
+      "start": 188.371,
+      "end": 192.06,
+      "text": "For generations, Hittite princes\nkilled each other for the throne,"
+    },
+    {
+      "start": 192.323,
+      "end": 196.643,
+      "text": "until a king named Telipinu wrote down\nrules for who should inherit the crown."
+    },
+    {
+      "start": 196.933,
+      "end": 200.219,
+      "text": "The kingdom survived its own family,\nbut only just."
+    },
+    {
+      "start": 202.22,
+      "end": 208.153,
+      "text": "Around 1350 BCE, a king named Suppiluliuma\nthe First turned Hatti into a great"
+    },
+    {
+      "start": 208.067,
+      "end": 208.651,
+      "text": "power."
+    },
+    {
+      "start": 208.944,
+      "end": 212.243,
+      "text": "He conquered northern Syria\nand stood as an equal to Egypt,"
+    },
+    {
+      "start": 212.533,
+      "end": 214.085,
+      "text": "Babylon and Assyria."
+    },
+    {
+      "start": 214.374,
+      "end": 217.31,
+      "text": "And then, according to an\naccount written by his son,"
+    },
+    {
+      "start": 217.6,
+      "end": 219.179,
+      "text": "a letter arrived from Egypt."
+    },
+    {
+      "start": 220.47,
+      "end": 224.495,
+      "text": "It came from a pharaoh's widow,\nmost likely the widow of Tutankhamun."
+    },
+    {
+      "start": 224.788,
+      "end": 228.464,
+      "text": "Her husband was dead,\nshe wrote, and she had no son."
+    },
+    {
+      "start": 228.753,
+      "end": 232.348,
+      "text": "She asked Suppiluliuma to send one\nof his sons to become her husband,"
+    },
+    {
+      "start": 232.597,
+      "end": 233.665,
+      "text": "and king of Egypt."
+    },
+    {
+      "start": 233.955,
+      "end": 237.415,
+      "text": "Suppiluliuma suspected a trick\nand sent an envoy to check."
+    },
+    {
+      "start": 237.705,
+      "end": 240.332,
+      "text": "Only after months of\ndelay did he send his son,"
+    },
+    {
+      "start": 240.501,
+      "end": 241.501,
+      "text": "Prince Zannanza."
+    },
+    {
+      "start": 241.791,
+      "end": 243.316,
+      "text": "The prince died on the journey."
+    },
+    {
+      "start": 243.606,
+      "end": 246.286,
+      "text": "The Hittites believed the\nEgyptians had killed him,"
+    },
+    {
+      "start": 246.576,
+      "end": 247.55,
+      "text": "and war followed."
+    },
+    {
+      "start": 249.55,
+      "end": 251.68,
+      "text": "The war brought something\nworse back with it."
+    },
+    {
+      "start": 251.973,
+      "end": 256.361,
+      "text": "Prisoners taken in Egyptian territory\ncarried a plague into the Hittite lands."
+    },
+    {
+      "start": 256.651,
+      "end": 258.686,
+      "text": "It raged for about twenty years."
+    },
+    {
+      "start": 258.976,
+      "end": 262.006,
+      "text": "It killed Suppiluliuma himself,\nand then his heir."
+    },
+    {
+      "start": 262.296,
+      "end": 267.221,
+      "text": "His younger son, Mursili the Second,\ninherited a dying kingdom and wrote"
+    },
+    {
+      "start": 267.134,
+      "end": 269.627,
+      "text": "prayers to the gods begging\nthem to end the plague."
+    },
+    {
+      "start": 269.917,
+      "end": 273.861,
+      "text": "In them he searched for the reason,\nand blamed his own father for breaking a"
+    },
+    {
+      "start": 273.774,
+      "end": 274.694,
+      "text": "sacred oath."
+    },
+    {
+      "start": 274.984,
+      "end": 279.251,
+      "text": "Those prayers are among the most personal\nwords to survive from the Bronze Age:"
+    },
+    {
+      "start": 279.487,
+      "end": 281.603,
+      "text": "a king asking why his people were dying."
+    },
+    {
+      "start": 283.6,
+      "end": 287.463,
+      "text": "Two generations later,\nthe rivalry with Egypt reached its peak."
+    },
+    {
+      "start": 287.757,
+      "end": 293.26,
+      "text": "In 1274 BCE, near the city of Kadesh\nin what is now western Syria,"
+    },
+    {
+      "start": 293.174,
+      "end": 297.669,
+      "text": "the Hittite king Muwatalli the Second\nmet the young pharaoh Ramesses the"
+    },
+    {
+      "start": 297.959,
+      "end": 298.717,
+      "text": "Second."
+    },
+    {
+      "start": 298.644,
+      "end": 301.177,
+      "text": "Ramesses' own account says that,\non the march,"
+    },
+    {
+      "start": 301.09,
+      "end": 305.747,
+      "text": "his soldiers captured two local men who\ntold him the Hittite army was far away"
+    },
+    {
+      "start": 305.66,
+      "end": 306.836,
+      "text": "to the north."
+    },
+    {
+      "start": 306.749,
+      "end": 309.51,
+      "text": "It was a lie planted by the Hittites."
+    },
+    {
+      "start": 309.424,
+      "end": 312.467,
+      "text": "Their army was hidden\njust behind the city."
+    },
+    {
+      "start": 312.381,
+      "end": 316.204,
+      "text": "Thousands of chariots clashed on\nthe plain beside the Orontes River,"
+    },
+    {
+      "start": 316.117,
+      "end": 319.403,
+      "text": "in one of the largest chariot\nbattles ever recorded."
+    },
+    {
+      "start": 319.316,
+      "end": 323.529,
+      "text": "The Hittites nearly destroyed the\nEgyptian army in a surprise attack,"
+    },
+    {
+      "start": 323.442,
+      "end": 325.478,
+      "text": "but Ramesses held on."
+    },
+    {
+      "start": 325.391,
+      "end": 327.534,
+      "text": "Neither side won outright."
+    },
+    {
+      "start": 327.448,
+      "end": 331.889,
+      "text": "Ramesses went home and carved his\nvictory onto temple walls across Egypt."
+    },
+    {
+      "start": 331.803,
+      "end": 334.025,
+      "text": "The Hittites kept control of Kadesh."
+    },
+    {
+      "start": 335.84,
+      "end": 339.73,
+      "text": "About fifteen years later,\naround 1259 BCE,"
+    },
+    {
+      "start": 339.886,
+      "end": 343.91,
+      "text": "the new Hittite king Hattusili the\nThird and Ramesses chose peace."
+    },
+    {
+      "start": 344.204,
+      "end": 347.315,
+      "text": "Their treaty promised brotherhood,\nmutual defence,"
+    },
+    {
+      "start": 347.524,
+      "end": 351.159,
+      "text": "and the safe return of people who\nfled from one kingdom to the other."
+    },
+    {
+      "start": 351.449,
+      "end": 354.425,
+      "text": "One version was carved in\nhieroglyphs at Karnak."
+    },
+    {
+      "start": 354.715,
+      "end": 356.898,
+      "text": "The other was written on clay at Hattusa."
+    },
+    {
+      "start": 357.188,
+      "end": 362.758,
+      "text": "Hattusili's queen, Puduhepa, wrote to\nRamesses herself and placed her own seal"
+    },
+    {
+      "start": 362.672,
+      "end": 363.901,
+      "text": "beside her husband's."
+    },
+    {
+      "start": 364.191,
+      "end": 368.027,
+      "text": "A Hittite princess later travelled\nto Egypt to marry the pharaoh."
+    },
+    {
+      "start": 368.317,
+      "end": 372.489,
+      "text": "For the rest of the empire's life,\nthe two old enemies never fought again."
+    },
+    {
+      "start": 373.8,
+      "end": 376.319,
+      "text": "The tablets also correct a popular myth."
+    },
+    {
+      "start": 376.613,
+      "end": 380.732,
+      "text": "Many older books claimed the Hittites\nheld a secret monopoly on iron,"
+    },
+    {
+      "start": 381.008,
+      "end": 382.654,
+      "text": "and that this explained their power."
+    },
+    {
+      "start": 382.944,
+      "end": 385.812,
+      "text": "In fact, iron was still rare and precious."
+    },
+    {
+      "start": 386.102,
+      "end": 390.463,
+      "text": "When an Assyrian king asked for some,\nHattusili the Third replied that good"
+    },
+    {
+      "start": 390.376,
+      "end": 393.433,
+      "text": "iron was not available in his\nstorehouse at that moment,"
+    },
+    {
+      "start": 393.737,
+      "end": 395.839,
+      "text": "and sent a single iron blade instead."
+    },
+    {
+      "start": 396.129,
+      "end": 400.194,
+      "text": "The Hittites worked iron early,\nbut their strength came from chariots,"
+    },
+    {
+      "start": 400.363,
+      "end": 402.492,
+      "text": "diplomacy and a disciplined state."
+    },
+    {
+      "start": 404.49,
+      "end": 406.942,
+      "text": "Peace with Egypt did\nnot save the Hittites."
+    },
+    {
+      "start": 407.236,
+      "end": 412.51,
+      "text": "In the decades around 1200 BCE, the\nwhole eastern Mediterranean began to fail"
+    },
+    {
+      "start": 412.424,
+      "end": 413.075,
+      "text": "at once."
+    },
+    {
+      "start": 413.365,
+      "end": 416.717,
+      "text": "Tree rings from Anatolia point\nto years of severe drought."
+    },
+    {
+      "start": 417.007,
+      "end": 421.381,
+      "text": "Hittite letters from this period ask\nallied cities to send ships loaded with"
+    },
+    {
+      "start": 421.295,
+      "end": 425.951,
+      "text": "grain, and Egyptian records say Pharaoh\nMerneptah sent grain to keep the"
+    },
+    {
+      "start": 425.865,
+      "end": 427.242,
+      "text": "Hittite lands alive."
+    },
+    {
+      "start": 427.531,
+      "end": 431.26,
+      "text": "Raiders from the sea,\nknown to the Egyptians as the Sea Peoples,"
+    },
+    {
+      "start": 431.429,
+      "end": 432.9,
+      "text": "attacked coastal cities."
+    },
+    {
+      "start": 433.19,
+      "end": 434.594,
+      "text": "Trade routes collapsed."
+    },
+    {
+      "start": 434.884,
+      "end": 437.497,
+      "text": "Rival members of the\nroyal family fought again."
+    },
+    {
+      "start": 438.8,
+      "end": 443.689,
+      "text": "Some time after 1200 BCE,\nHattusa was abandoned."
+    },
+    {
+      "start": 443.602,
+      "end": 445.866,
+      "text": "Archaeologists believe\nmuch of its population,"
+    },
+    {
+      "start": 445.78,
+      "end": 450.436,
+      "text": "and perhaps its court, had already\nleft before parts of the city burned."
+    },
+    {
+      "start": 450.349,
+      "end": 453.877,
+      "text": "The last known king,\nSuppiluliuma the Second,"
+    },
+    {
+      "start": 453.79,
+      "end": 456.014,
+      "text": "simply disappears from the record."
+    },
+    {
+      "start": 455.927,
+      "end": 459.616,
+      "text": "After about four and a half\ncenturies as an empire,"
+    },
+    {
+      "start": 459.53,
+      "end": 460.446,
+      "text": "Hatti was gone."
+    },
+    {
+      "start": 462.05,
+      "end": 466.438,
+      "text": "Small kingdoms in Syria kept the Hittite\nname and some of its traditions for a"
+    },
+    {
+      "start": 466.351,
+      "end": 467.594,
+      "text": "few more centuries."
+    },
+    {
+      "start": 467.887,
+      "end": 470.164,
+      "text": "These were the Hittites\nthe Bible remembered."
+    },
+    {
+      "start": 470.454,
+      "end": 474.251,
+      "text": "Then they too were conquered,\nand the name faded into a line of scripture."
+    },
+    {
+      "start": 474.54,
+      "end": 476.455,
+      "text": "The language stopped being spoken."
+    },
+    {
+      "start": 476.745,
+      "end": 480.863,
+      "text": "The clay tablets lay under the hills of\nBo\u011fazk\u00f6y for more than three thousand"
+    },
+    {
+      "start": 480.777,
+      "end": 481.334,
+      "text": "years."
+    },
+    {
+      "start": 483.33,
+      "end": 486.494,
+      "text": "Today Hattusa is a UNESCO\nWorld Heritage Site."
+    },
+    {
+      "start": 486.788,
+      "end": 490.611,
+      "text": "Visitors walk through the Lion Gate\nand climb to the rock sanctuary of"
+    },
+    {
+      "start": 490.525,
+      "end": 494.791,
+      "text": "Yaz\u0131l\u0131kaya, where a procession of\ngods is still carved into the stone."
+    },
+    {
+      "start": 495.081,
+      "end": 499.455,
+      "text": "And the empire that historians once\ndoubted is now one of the best documented"
+    },
+    {
+      "start": 499.369,
+      "end": 503.42,
+      "text": "of the ancient world, because it kept\nits records on clay that could survive"
+    },
+    {
+      "start": 503.334,
+      "end": 503.904,
+      "text": "fire."
+    },
+    {
+      "start": 505.91,
+      "end": 509.545,
+      "text": "The original tablet of the peace treaty,\nbroken but readable,"
+    },
+    {
+      "start": 509.741,
+      "end": 512.717,
+      "text": "is kept in the archaeology\nmuseum in Istanbul."
+    },
+    {
+      "start": 513.011,
+      "end": 517.573,
+      "text": "Its copper copy is still in New York,\nwhere nations come to argue about war and"
+    },
+    {
+      "start": 517.486,
+      "end": 518.151,
+      "text": "peace."
+    },
+    {
+      "start": 518.441,
+      "end": 521.887,
+      "text": "The empire that signed it was\nforgotten for three thousand years."
+    },
+    {
+      "start": 522.177,
+      "end": 525.624,
+      "text": "Its promise of peace now hangs\nwhere the nations of the world meet."
+    }
+  ]
+}
