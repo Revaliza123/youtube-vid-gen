@@ -126,3 +126,11 @@ python/src/thoth_control_plane/attribution/curated_accounts.json
 .venv/
 projects/**/*.mp3
 projects/**/*.png
+
+# ── History Unfolded epic engine (generated / downloaded) ──────────────────────
+projects/history-engine/remotion/public/episodes/
+projects/history-engine/remotion/.smoke/
+projects/*-doc/epic/build/
+projects/*-doc/epic/assets/music/
+projects/*-doc/epic/assets/narration/
+projects/*-doc/output/

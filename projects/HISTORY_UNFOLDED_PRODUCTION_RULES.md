@@ -5,22 +5,22 @@
 - Script word count guide: **1,200 to 3,400 words** (~135–145 WPM with natural documentary pauses).
 - Resolution & frame rate: **1920x1080 (16:9), 30 fps**, H.264 MP4.
 
-## 1. VISUAL HIERARCHY & MIX (VIDEO-DOMINATED DOCUMENTARY)
-History Unfolded episodes must feel like real cinematic documentaries, NOT still-image slideshows:
-- **60–75% Real Documentary & Archival Video Footage (Minimum 55%)**:
-  - Prioritize moving video clips that directly depict what the narration is describing (e.g., for Indonesian Navy history: real warships at sea, naval bases, historical harbors/ports, maritime patrols, archival newsreels).
-  - Source from Wikimedia Commons Video (`filetype:video`), Internet Archive (`mediatype:movies`), Pexels Video, Pixabay Video, or verified Public Domain / Creative Commons archival footage.
-  - Pre-trim and normalize every clip to 1920x1080, 30 fps, H.264, muted, and match the episode's color grade (`archival_warm`, `naval_steel`, `sepia_classic`, or `neutral_cinematic`).
-- **15–30% Smooth 3D Animations (WebGL Three.js)**:
-  - Use smooth, data-driven 3D animations whenever archival video does not exist for a subject, or to explain geography, naval/military formations, timelines, treaties, or force comparisons:
-    - `3d_tactical_map` (3D elevated map with animated sea/land routes & glowing pins)
-    - `3d_naval_fleet` (3D warships sailing in formation on animated ocean)
-    - `3d_timeline_corridor` (smooth 3D camera flythrough across chronological milestones)
-    - `3d_document_artifact` (3D archival document/treaty showcase with quote callout)
-    - `3d_force_comparison` (3D animated scale/strength comparison bars)
-- **At Most 10–20% Still Images (Hard Cap 25%)**:
-  - Use still photographs, paintings, or museum artifacts ONLY when neither video footage nor a 3D scene fits (e.g., verified portraits of historical leaders, primary inscriptions, rare archival photos).
-  - Never leave a still image on screen longer than **8 seconds**; always apply slow Ken Burns motion.
+## 1. VISUAL SYSTEM (STANDARD v2, EPIC-HISTORY STYLE)
+v2 replaces the old "55% stock video" rule: stock clips rarely showed the right subject (wrong city,
+wrong century, modern objects). Every beat is now one of five asset types, rendered by the EpicDoc
+composition (`projects/history-engine/remotion/src/epic/`) from the standard shot list:
+- **MAP (≈35–45%)**: aged parchment over real Natural Earth geography, serif labels, one muted colour
+  per faction, animated pins, dots, routes, territories, fire icons, date label. Drawn in code, never by an image AI.
+- **LIVING PAINTING (≈30–40%)**: painterly (not photoreal) image with 2.5D push/pan, a separate foreground
+  plane and particles (dust, embers, smoke, fog, rain).
+- **3D DIORAMA (≈10–20%)**: aerial "living tabletop" image with tilt, glide and tilt-shift depth.
+- **REAL ARTEFACT (≈5–15%)**: openly licensed museum photo with Ken Burns and raking light, credited on
+  screen. Until a cleared photo exists, a code-drawn stand-in (Linear A/B tablet, Indus seal, Phaistos disc)
+  labelled "illustration" or a "photo pending" plate is shown. Never ship an unlicensed photo.
+- **TYPOGRAPHY CARD**: title, chapter, quote, number, comparison table, sign diagrams, end screen,
+  on dark parchment with a thin gold frame.
+- Nothing static: every beat moves. Crossfades between beats, dip-to-black around chapter cards, film grain + vignette.
+- No readable text inside AI images; all text is added by the renderer.
 
 ## 2. AUDIO
 - Final mix: integrated loudness **-14 LUFS**, true peak no higher than **-1.0 dBTP**. Measure it and report the numbers before export.
@@ -33,9 +33,9 @@ History Unfolded episodes must feel like real cinematic documentaries, NOT still
 - Keep every visual in the same era as the narration. Avoid modern objects, signs, tourists, or watermarks in sections about historical periods.
 
 ## 4. MAPS
-- Every map must accurately reflect the territory, sea lanes, bases, and era the narration describes.
-- Prefer `3d_tactical_map` with smooth orbital camera motion and clean gold-serif labels.
-- No maps with clashing modern UI labels or unreadable foreign-language text.
+- Every map must reflect the territory, routes and era the narration describes (coordinates in the episode's `beat_specs.py`).
+- Check framing before rendering: `python -m engine.epic_mapcheck <timeline.json> <sheet.jpg>` lists any pin or label that ends up off screen.
+- No modern borders or UI labels; serif labels only.
 
 ## 5. PEOPLE AND PORTRAITS
 - Only show a real person when their identity is verified and they are the person named in that sentence. Add a `subjectCaption` with their name and dates.
