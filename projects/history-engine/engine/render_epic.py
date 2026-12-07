@@ -27,6 +27,12 @@ def render_epic(project_dir: Path, scale: float = 1.0, frames: str | None = None
                 narration: bool = True, subtitles_burned: bool = False, crf: int = 18) -> Path:
     episode = project_dir / "epic"
     slug = project_dir.name.removesuffix("-doc")
+    if not (REMOTION_DIR / "public" / "epic" / "parchment.jpg").exists():
+        from . import epic_textures  # textures are git-ignored; they are generated, seeded and identical every time
+        epic_textures.main()
+    paintings = episode / "assets" / "paintings"
+    if not paintings.exists() or not any(paintings.iterdir()):
+        raise RuntimeError(f"paintings missing: unzip the episode's paintings into {paintings}")
     build_epic(episode, slug, show_subtitles=subtitles_burned)
     build = episode / "build"
     timeline = json.loads((build / "timeline.json").read_text())
