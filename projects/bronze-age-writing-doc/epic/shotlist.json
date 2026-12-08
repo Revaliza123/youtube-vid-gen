@@ -1,0 +1,1821 @@
+{
+  "video": "The Bronze Age Writing No One Can Read",
+  "channel": "History Unfolded",
+  "total_runtime": "15:04",
+  "narration_wpm": 145,
+  "chapters": [
+    {
+      "chapter": "cold_open",
+      "title": "Cold open: Two Silences",
+      "beats": [
+        {
+          "id": "cold_open-001",
+          "start": "0:00",
+          "duration_s": 6.3,
+          "type": "MAP",
+          "narration": "Crete. The spring of 1900. [pause 0.5s] On a hill outside the harbour town of Candia,",
+          "visual": "Aged parchment map of the Eastern Mediterranean; Crete in muted ochre; label 'Knossos' inks on",
+          "animation": "slow push-in from the whole sea to north-central Crete",
+          "overlay": "DATE: \"Knossos, Crete — spring 1900\"",
+          "sfx": "sea wind, parchment rustle, distant gulls"
+        },
+        {
+          "id": "cold_open-002",
+          "start": "0:06",
+          "duration_s": 4.3,
+          "type": "PAINTING",
+          "narration": "an Englishman named Arthur Evans pays a crew of local workmen to dig into a mound of earth and burnt rubble.",
+          "image_prompt": "Arthur Evans, an English gentleman around 50, short and sturdy, neatly trimmed greying moustache, tweed Norfolk jacket, waistcoat with a gold watch chain, walking stick, pale linen field hat, standing on a sunlit Cretan hillside of olive trees and rubble while Cretan workmen in 1900 clothing swing picks and carry baskets of earth — shot 1 of 2: wide establishing angle, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow parallax push-in on Evans, dust particles in the light; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "pickaxes on stone, workmen calling, cicadas"
+        },
+        {
+          "id": "cold_open-003",
+          "start": "0:11",
+          "duration_s": 4.3,
+          "type": "PAINTING",
+          "narration": "(continues)",
+          "image_prompt": "Arthur Evans, an English gentleman around 50, short and sturdy, neatly trimmed greying moustache, tweed Norfolk jacket, waistcoat with a gold watch chain, walking stick, pale linen field hat, standing on a sunlit Cretan hillside of olive trees and rubble while Cretan workmen in 1900 clothing swing picks and carry baskets of earth — shot 2 of 2: closer angle on the main subject, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow parallax push-in on Evans, dust particles in the light; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "pickaxes on stone, workmen calling, cicadas"
+        },
+        {
+          "id": "cold_open-004",
+          "start": "0:15",
+          "duration_s": 5.1,
+          "type": "DIORAMA",
+          "narration": "Within days, they hit walls. Within weeks, they hit something better. [pause 0.5s]",
+          "image_prompt": "Aerial tabletop diorama of the 1900 excavation at Knossos: a hillside cut by trenches, early stone walls emerging, tiny workmen with baskets and wheelbarrows, a tent and a mule track, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow drone descent into the main trench, drifting dust; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "brush strokes on stone, low murmur, rising string swell"
+        },
+        {
+          "id": "cold_open-005",
+          "start": "0:20",
+          "duration_s": 4.0,
+          "type": "ARTEFACT",
+          "narration": "Clay tablets. In the end, thousands of them.",
+          "visual": "Real Linear B clay tablets from Knossos (museum open-access photo; credit the museum)",
+          "animation": "Ken Burns push across three tablets, shallow depth of field",
+          "sfx": "clay scrape, single low drum hit"
+        },
+        {
+          "id": "cold_open-006",
+          "start": "0:24",
+          "duration_s": 6.2,
+          "type": "PAINTING",
+          "narration": "Baked hard by the fire that destroyed the building, and covered in tiny, careful signs.",
+          "image_prompt": "A Minoan palace storeroom engulfed in fire at night, flames licking clay tablets stacked on wooden shelves, jars cracking, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in through smoke, embers rising; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "roaring fire, crackle, clay jar cracking"
+        },
+        {
+          "id": "cold_open-007",
+          "start": "0:30",
+          "duration_s": 9.1,
+          "type": "MAP",
+          "narration": "More than four thousand kilometres to the east, a quarter of a century later, the world learns of an even older civilization.",
+          "visual": "Map pulls out from Crete and sweeps east over Mesopotamia to the Indus valley; labels 'Harappa', 'Mohenjo-daro'; dashed distance line '≈4,100 km'",
+          "animation": "fast pull-out then glide east, route line draws on",
+          "overlay": "DATE: \"Indus valley — 1924\"",
+          "sfx": "whoosh, parchment rustle, wind"
+        },
+        {
+          "id": "cold_open-008",
+          "start": "0:39",
+          "duration_s": 4.0,
+          "type": "DIORAMA",
+          "narration": "Brick cities laid out on a grid. Covered drains.",
+          "image_prompt": "Aerial living-tabletop diorama of a Bronze Age Indus city of baked red brick: straight streets on a grid, covered drains, flat roofs, a great bath, people and carts at dawn, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow drone glide over the grid streets, haze; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "market bustle, cart wheels, water trickling in drains"
+        },
+        {
+          "id": "cold_open-009",
+          "start": "0:43",
+          "duration_s": 7.0,
+          "type": "ARTEFACT",
+          "narration": "And thousands of small stone seals, each carved with an animal and a short line of symbols.",
+          "visual": "Real Indus steatite seal with the one-horned bull (museum open-access photo; credit)",
+          "animation": "slow rotation-feel Ken Burns, raking light across the carving",
+          "sfx": "stone tap, soft wind"
+        },
+        {
+          "id": "cold_open-010",
+          "start": "0:50",
+          "duration_s": 4.0,
+          "type": "MAP",
+          "narration": "Two civilizations. Two systems of signs. [pause 0.5s]",
+          "visual": "Wide parchment map from the Aegean to the Indus: Crete glows amber, the Indus valley glows green, a thin line joins them; small Linear A tablet and Indus seal icons sit on each",
+          "animation": "slow pull-out to frame both glows",
+          "sfx": "low cello note, heartbeat-like drum"
+        },
+        {
+          "id": "cold_open-011",
+          "start": "0:54",
+          "duration_s": 5.5,
+          "type": "ARTEFACT",
+          "narration": "We can read the Egyptians. We can read the Babylonians. We can even read the Hittites, whose language was forgotten for three thousand years. [pause 1s]",
+          "visual": "Quick montage of real artefacts: Egyptian hieroglyph relief, Babylonian cuneiform tablet, Hittite cuneiform tablet; each lights up gold as it is named — shot 1 of 2: wide establishing angle",
+          "animation": "hard cuts on each name, gold glow sweeps across each",
+          "sfx": "three soft chimes, one per script"
+        },
+        {
+          "id": "cold_open-012",
+          "start": "1:00",
+          "duration_s": 5.5,
+          "type": "ARTEFACT",
+          "narration": "(continues)",
+          "visual": "Quick montage of real artefacts: Egyptian hieroglyph relief, Babylonian cuneiform tablet, Hittite cuneiform tablet; each lights up gold as it is named — shot 2 of 2: closer angle on the main subject",
+          "animation": "hard cuts on each name, gold glow sweeps across each",
+          "sfx": "three soft chimes, one per script"
+        },
+        {
+          "id": "cold_open-013",
+          "start": "1:05",
+          "duration_s": 5.8,
+          "type": "PAINTING",
+          "narration": "But the Minoans of Crete and the people of the Indus are still silent.",
+          "image_prompt": "an anonymous Minoan scribe, young man with long black curled hair, bare chest, colourful patterned kilt, bronze bracelet on the left and an anonymous Indus craftsman, dark skin, short beard, white cotton wrap over one shoulder, simple bead necklace on the right, both looking at the viewer in candlelight, mouths closed, background fading to black, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "very slow push-in, candle flicker, light dims; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "all sound drops to a single sustained low note",
+          "shorts_moment": true
+        },
+        {
+          "id": "cold_open-014",
+          "start": "1:11",
+          "duration_s": 5.4,
+          "type": "PAINTING",
+          "narration": "This is the story of the codebreakers who tried to make them speak.",
+          "image_prompt": "Michael Ventris, a slim Englishman around 30, neatly parted dark hair, intense dark eyes, clean-shaven, 1950s white shirt with rolled sleeves and loosened dark tie, seen from behind, lamplight on a wall covered in sign grids at night, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in over his shoulder; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "pencil scratching, clock ticking"
+        },
+        {
+          "id": "cold_open-015",
+          "start": "1:16",
+          "duration_s": 5.9,
+          "type": "ARTEFACT",
+          "narration": "Of one script that finally broke. [pause 0.5s] And of the others that never have.",
+          "visual": "A Linear B tablet lit warmly, then the light slides to a Linear A tablet that stays in cold shadow",
+          "animation": "light sweep left to right, then hold",
+          "sfx": "riser building to the title hit"
+        },
+        {
+          "id": "cold_open-016",
+          "start": "1:22",
+          "duration_s": 5.0,
+          "type": "CARD",
+          "narration": "",
+          "visual": "TITLE CARD: 'The Bronze Age Writing No One Can Read' in serif type on dark parchment with ornate thin frame",
+          "animation": "dip from black, slow scale-up",
+          "overlay": "TITLE CARD",
+          "sfx": "orchestral HIT with timpani, then reverb tail"
+        }
+      ]
+    },
+    {
+      "chapter": "ch1",
+      "title": "I — The Palace of Signs",
+      "beats": [
+        {
+          "id": "ch1-017",
+          "start": "1:27",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "",
+          "visual": "CHAPTER CARD 'I — The Palace of Signs', serif on parchment",
+          "animation": "dip to black, fade in",
+          "overlay": "CHAPTER CARD",
+          "sfx": "soft hit, parchment rustle"
+        },
+        {
+          "id": "ch1-018",
+          "start": "1:31",
+          "duration_s": 6.2,
+          "type": "PAINTING",
+          "narration": "Arthur Evans was rich, stubborn and brilliant, the keeper of the Ashmolean Museum in Oxford.",
+          "image_prompt": "Arthur Evans, an English gentleman around 50, short and sturdy, neatly trimmed greying moustache, tweed Norfolk jacket, waistcoat with a gold watch chain, walking stick, pale linen field hat, standing in a Victorian museum gallery full of glass cases of antiquities, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow parallax dolly past cases toward Evans; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NAMEPLATE: \"Sir Arthur Evans — Keeper of the Ashmolean Museum, excavator of Knossos\"",
+          "sfx": "footsteps on wooden floor, museum hush"
+        },
+        {
+          "id": "ch1-019",
+          "start": "1:38",
+          "duration_s": 7.0,
+          "type": "MAP",
+          "narration": "He had first come to Crete chasing small engraved seal stones, convinced they carried a forgotten script.",
+          "visual": "Parchment map of Europe: a route line draws from Oxford to Crete; a small seal-stone icon rides along it",
+          "animation": "route line draws on, zoom to Crete",
+          "sfx": "parchment rustle, ship bell"
+        },
+        {
+          "id": "ch1-020",
+          "start": "1:45",
+          "duration_s": 6.2,
+          "type": "DIORAMA",
+          "narration": "At Knossos he found far more than seals. He found a palace of staggering size, a maze of corridors and storerooms that he linked to the legend of King Minos.",
+          "image_prompt": "Aerial tabletop diorama of the Minoan palace of Knossos reconstructed: central court, red columns tapering downward, light wells, storerooms of giant jars, hills behind — shot 1 of 2: wide establishing angle, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow orbit around the palace, light clouds drifting; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "wind across hills, faint echo of bull bellow"
+        },
+        {
+          "id": "ch1-021",
+          "start": "1:51",
+          "duration_s": 6.2,
+          "type": "DIORAMA",
+          "narration": "(continues)",
+          "image_prompt": "Aerial tabletop diorama of the Minoan palace of Knossos reconstructed: central court, red columns tapering downward, light wells, storerooms of giant jars, hills behind — shot 2 of 2: closer angle on the main subject, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow orbit around the palace, light clouds drifting; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "wind across hills, faint echo of bull bellow"
+        },
+        {
+          "id": "ch1-022",
+          "start": "1:57",
+          "duration_s": 4.0,
+          "type": "ARTEFACT",
+          "narration": "So he named its builders the Minoans.",
+          "visual": "Real Bull-Leaping fresco from Knossos (open-access photo; credit)",
+          "animation": "slow push along the leaping figure",
+          "sfx": "soft hit, crowd murmur far away"
+        },
+        {
+          "id": "ch1-023",
+          "start": "2:01",
+          "duration_s": 10.4,
+          "type": "MAP",
+          "narration": "And the Minoans, it turned out, had written in more than one way. [pause 0.5s] First came a script of little pictures, now called Cretan hieroglyphs.",
+          "visual": "Parchment map of Crete; dots ink on at Knossos, Phaistos, Hagia Triada, Mallia; Minoan sites in amber",
+          "animation": "map holds, dots pop in one by one",
+          "sfx": "parchment rustle, quill scratch per dot"
+        },
+        {
+          "id": "ch1-024",
+          "start": "2:11",
+          "duration_s": 5.4,
+          "type": "ARTEFACT",
+          "narration": "Then a script of simple strokes scratched into clay, which Evans called Linear.",
+          "visual": "Real Linear A tablet from Hagia Triada (open-access photo; credit)",
+          "animation": "raking light sweeps across the strokes",
+          "sfx": "stylus scratch on clay"
+        },
+        {
+          "id": "ch1-025",
+          "start": "2:17",
+          "duration_s": 6.6,
+          "type": "CARD",
+          "narration": "And there were two of them. The older he named Linear A. The younger, Linear B.",
+          "visual": "Comparison card: Linear A tablet photo left, Linear B tablet photo right, labels 'Linear A' and 'Linear B' added in editor",
+          "animation": "cards slide in from each side",
+          "sfx": "two soft hits"
+        },
+        {
+          "id": "ch1-026",
+          "start": "2:23",
+          "duration_s": 4.0,
+          "type": "PAINTING",
+          "narration": "Evans copied the signs, sorted them and counted them.",
+          "image_prompt": "Arthur Evans, an English gentleman around 50, short and sturdy, neatly trimmed greying moustache, tweed Norfolk jacket, waistcoat with a gold watch chain, walking stick, pale linen field hat, at a desk under an oil lamp copying signs from a tablet into a notebook, tablets laid out in rows, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in to the notebook, lamp flicker; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "pen nib scratching, page turns"
+        },
+        {
+          "id": "ch1-027",
+          "start": "2:27",
+          "duration_s": 4.6,
+          "type": "PAINTING",
+          "narration": "He was sure the language behind them was not Greek, but something native to Crete, something no one alive had ever spoken.",
+          "image_prompt": "an anonymous Minoan scribe, young man with long black curled hair, bare chest, colourful patterned kilt, bronze bracelet speaking to another scribe in a palace corridor, rendered as a faded ghostly memory over the ruined walls of Knossos — shot 1 of 2: wide establishing angle, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow cross-fade from ruins to the scene, fog drifting; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "whispering voices, indistinct, reversed reverb"
+        },
+        {
+          "id": "ch1-028",
+          "start": "2:32",
+          "duration_s": 4.6,
+          "type": "PAINTING",
+          "narration": "(continues)",
+          "image_prompt": "an anonymous Minoan scribe, young man with long black curled hair, bare chest, colourful patterned kilt, bronze bracelet speaking to another scribe in a palace corridor, rendered as a faded ghostly memory over the ruined walls of Knossos — shot 2 of 2: closer angle on the main subject, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow cross-fade from ruins to the scene, fog drifting; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "whispering voices, indistinct, reversed reverb"
+        },
+        {
+          "id": "ch1-029",
+          "start": "2:37",
+          "duration_s": 8.4,
+          "type": "ARTEFACT",
+          "narration": "For four decades, the man who had found the tablets could not read a single word of them. [pause 1s]",
+          "visual": "Real early-1900s excavation photograph of Arthur Evans at Knossos (public domain; credit)",
+          "animation": "slow Ken Burns push on Evans",
+          "sfx": "film projector hum, quiet strings"
+        },
+        {
+          "id": "ch1-030",
+          "start": "2:45",
+          "duration_s": 4.0,
+          "type": "PAINTING",
+          "narration": "He died in 1941, with the code unbroken.",
+          "image_prompt": "An empty study at dusk: tablets and notebooks on the desk, an oil lamp just extinguished, smoke curling, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "static frame, smoke rises slowly; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "DATE: \"1941\"",
+          "sfx": "lamp snuffed, silence, single cello note"
+        }
+      ]
+    },
+    {
+      "chapter": "ch2",
+      "title": "II — The Woman with 180,000 Cards",
+      "beats": [
+        {
+          "id": "ch2-031",
+          "start": "2:49",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "",
+          "visual": "CHAPTER CARD 'II — The Woman with 180,000 Cards'",
+          "animation": "dip to black, fade in",
+          "overlay": "CHAPTER CARD",
+          "sfx": "soft hit"
+        },
+        {
+          "id": "ch2-032",
+          "start": "2:53",
+          "duration_s": 7.5,
+          "type": "MAP",
+          "narration": "In Brooklyn, New York, a classics teacher named Alice Kober attacked the problem from the other end. [pause 0.5s]",
+          "visual": "Parchment map of the North Atlantic: a dashed line draws from Crete to London to New York; pin 'Brooklyn'",
+          "animation": "line draws on, slow zoom to New York",
+          "overlay": "DATE: \"Brooklyn, New York — 1940s\"",
+          "sfx": "parchment rustle, distant ship horn"
+        },
+        {
+          "id": "ch2-033",
+          "start": "3:00",
+          "duration_s": 4.0,
+          "type": "PAINTING",
+          "narration": "No guessing. No favourite theories. Just patterns.",
+          "image_prompt": "Alice Kober, an American woman in her early 40s, dark hair pinned back, reading glasses, plain dark 1940s blouse and grey cardigan, seated at a cluttered wooden desk at night under a single lamp, looking down at rows of small cards in shallow boxes, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in to her face; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NAMEPLATE: \"Alice Kober — classicist, Brooklyn College\"",
+          "sfx": "radiator hiss, typewriter in the next room"
+        },
+        {
+          "id": "ch2-034",
+          "start": "3:04",
+          "duration_s": 7.0,
+          "type": "PAINTING",
+          "narration": "Paper was scarce after the Second World War, so she made her own index cards from scraps.",
+          "image_prompt": "Close shot of the hands of Alice Kober, an American woman in her early 40s, dark hair pinned back, reading glasses, plain dark 1940s blouse and grey cardigan, cutting scrap paper into small cards with scissors, a pile growing, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow top-down drift; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "scissors snipping, paper slide"
+        },
+        {
+          "id": "ch2-035",
+          "start": "3:12",
+          "duration_s": 6.2,
+          "type": "PAINTING",
+          "narration": "By hand, she logged every sign of Linear B, in every word, in every position.",
+          "image_prompt": "Alice Kober, an American woman in her early 40s, dark hair pinned back, reading glasses, plain dark 1940s blouse and grey cardigan, writing tiny symbols onto small cards with a fountain pen, photographs of clay tablets pinned around the desk, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in to the pen nib; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "soft paper flicks in rhythm"
+        },
+        {
+          "id": "ch2-036",
+          "start": "3:18",
+          "duration_s": 5.4,
+          "type": "CARD",
+          "narration": "Over the years, the cards grew to about one hundred and eighty thousand.",
+          "visual": "Number card: counter rolls up to '180,000' with a wall of card boxes behind",
+          "animation": "counter rolls, camera pulls back to reveal the wall",
+          "overlay": "NUMBER: \"≈180,000 cards\"",
+          "sfx": "rapid paper riffle into a hit",
+          "shorts_moment": true
+        },
+        {
+          "id": "ch2-037",
+          "start": "3:23",
+          "duration_s": 4.8,
+          "type": "PAINTING",
+          "narration": "And the patterns came. Kober noticed that some words appeared in sets of three, sharing a beginning but changing at the end. [pause 0.5s]",
+          "image_prompt": "Alice Kober, an American woman in her early 40s, dark hair pinned back, reading glasses, plain dark 1940s blouse and grey cardigan, holding three cards side by side under the lamp, eyes narrowed — shot 1 of 2: wide establishing angle, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in to the three cards; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "clock ticking, soft piano"
+        },
+        {
+          "id": "ch2-038",
+          "start": "3:28",
+          "duration_s": 4.8,
+          "type": "PAINTING",
+          "narration": "(continues)",
+          "image_prompt": "Alice Kober, an American woman in her early 40s, dark hair pinned back, reading glasses, plain dark 1940s blouse and grey cardigan, holding three cards side by side under the lamp, eyes narrowed — shot 2 of 2: closer angle on the main subject, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in to the three cards; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "clock ticking, soft piano"
+        },
+        {
+          "id": "ch2-039",
+          "start": "3:33",
+          "duration_s": 5.4,
+          "type": "CARD",
+          "narration": "Changing endings are the fingerprint of an inflected language, like Latin. Or Greek.",
+          "visual": "Diagram card: three Linear B sign groups share their first signs, the changing last signs glow amber. Use a real triplet such as ko-no-so / ko-no-si-jo / ko-no-si-ja and check the signs against a Linear B sign chart",
+          "animation": "signs highlight in sequence",
+          "sfx": "three soft chimes"
+        },
+        {
+          "id": "ch2-040",
+          "start": "3:38",
+          "duration_s": 6.2,
+          "type": "PAINTING",
+          "narration": "Without knowing the sound of a single sign, she had shown which signs were linked.",
+          "image_prompt": "The desk of Alice Kober, an American woman in her early 40s, dark hair pinned back, reading glasses, plain dark 1940s blouse and grey cardigan seen from above, only her hands visible: cards connected by thin red threads into a web, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow rotating top-down drift; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "thread pulled taut, soft string swell"
+        },
+        {
+          "id": "ch2-041",
+          "start": "3:44",
+          "duration_s": 4.7,
+          "type": "PAINTING",
+          "narration": "In May 1950, Alice Kober died. She was forty-three. [pause 1s]",
+          "image_prompt": "Kober's empty desk at night, lamp off, boxes of cards closed and tied with string, rain on the window, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "static, rain streaks on glass; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "DATE: \"May 1950\"",
+          "sfx": "rain, a single piano note"
+        },
+        {
+          "id": "ch2-042",
+          "start": "3:49",
+          "duration_s": 4.1,
+          "type": "MAP",
+          "narration": "Two years later, someone would finish what she had started.",
+          "visual": "Parchment map: a dashed line draws back across the Atlantic from New York to London; the London pin flickers",
+          "animation": "line draws on, zoom to London",
+          "sfx": "riser begins"
+        }
+      ]
+    },
+    {
+      "chapter": "ch3",
+      "title": "III — The Architect's Gamble",
+      "beats": [
+        {
+          "id": "ch3-043",
+          "start": "3:53",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "",
+          "visual": "CHAPTER CARD 'III — The Architect's Gamble'",
+          "animation": "dip to black, fade in",
+          "overlay": "CHAPTER CARD",
+          "sfx": "soft hit"
+        },
+        {
+          "id": "ch3-044",
+          "start": "3:57",
+          "duration_s": 9.1,
+          "type": "MAP",
+          "narration": "Back in 1936, at an exhibition in London, the eighty-five-year-old Evans had spoken about the Minoan tablets to a party of schoolboys.",
+          "visual": "Parchment map of London; pin 'Burlington House, Piccadilly'",
+          "animation": "slow push-in to the pin",
+          "overlay": "DATE: \"London — 1936\"",
+          "sfx": "London street ambience 1930s, parchment rustle"
+        },
+        {
+          "id": "ch3-045",
+          "start": "4:06",
+          "duration_s": 4.4,
+          "type": "PAINTING",
+          "narration": "One of them was fourteen. His name was Michael Ventris. [pause 0.5s] He left with a single idea. He would read them.",
+          "image_prompt": "Michael Ventris aged 14, an English schoolboy with neatly parted dark hair and intense dark eyes, 1930s school blazer and tie in the foreground; behind him, slightly out of focus, Arthur Evans aged 85, a frail English gentleman with white hair and a white moustache, dark three-piece suit, walking stick speaking to a group of schoolboys — shot 1 of 2: wide establishing angle, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "rack focus from Evans to the boy, slow push-in on the boy's eyes; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "murmuring gallery crowd fades out, single heartbeat",
+          "shorts_moment": true
+        },
+        {
+          "id": "ch3-046",
+          "start": "4:11",
+          "duration_s": 4.4,
+          "type": "PAINTING",
+          "narration": "(continues)",
+          "image_prompt": "Michael Ventris aged 14, an English schoolboy with neatly parted dark hair and intense dark eyes, 1930s school blazer and tie in the foreground; behind him, slightly out of focus, Arthur Evans aged 85, a frail English gentleman with white hair and a white moustache, dark three-piece suit, walking stick speaking to a group of schoolboys — shot 2 of 2: closer angle on the main subject, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "rack focus from Evans to the boy, slow push-in on the boy's eyes; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "murmuring gallery crowd fades out, single heartbeat"
+        },
+        {
+          "id": "ch3-047",
+          "start": "4:15",
+          "duration_s": 4.0,
+          "type": "PAINTING",
+          "narration": "Ventris became an architect, not a scholar.",
+          "image_prompt": "Michael Ventris, a slim Englishman around 30, neatly parted dark hair, intense dark eyes, clean-shaven, 1950s white shirt with rolled sleeves and loosened dark tie at a drafting table with architectural plans and T-square, daylight from a tall window, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow dolly along the drafting table; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NAMEPLATE: \"Michael Ventris — architect and codebreaker\"",
+          "sfx": "pencil on paper, T-square slide"
+        },
+        {
+          "id": "ch3-048",
+          "start": "4:19",
+          "duration_s": 4.8,
+          "type": "DIORAMA",
+          "narration": "In the Second World War he flew as a navigator with the Royal Air Force. But he kept coming back to the tablets.",
+          "image_prompt": "Tabletop diorama: a single RAF bomber flying above night clouds under moonlight, seen from above — shot 1 of 2: wide establishing angle, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow drone follow above the aircraft; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "propeller drone, wind"
+        },
+        {
+          "id": "ch3-049",
+          "start": "4:24",
+          "duration_s": 4.8,
+          "type": "DIORAMA",
+          "narration": "(continues)",
+          "image_prompt": "Tabletop diorama: a single RAF bomber flying above night clouds under moonlight, seen from above — shot 2 of 2: closer angle on the main subject, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow drone follow above the aircraft; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "propeller drone, wind"
+        },
+        {
+          "id": "ch3-050",
+          "start": "4:29",
+          "duration_s": 6.2,
+          "type": "CARD",
+          "narration": "His weapon was a grid. Down one side, unknown consonants. Across the top, unknown vowels.",
+          "visual": "Motion graphic: an empty grid draws itself on graph paper, rows marked '?', columns marked '?'",
+          "animation": "lines draw on to the beat",
+          "sfx": "pen on paper, ticking ostinato"
+        },
+        {
+          "id": "ch3-051",
+          "start": "4:35",
+          "duration_s": 6.2,
+          "type": "PAINTING",
+          "narration": "Each sign went into a box, and Kober's patterns decided which signs shared a sound.",
+          "image_prompt": "Michael Ventris, a slim Englishman around 30, neatly parted dark hair, intense dark eyes, clean-shaven, 1950s white shirt with rolled sleeves and loosened dark tie, filling small symbols into a large grid at night, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in to his pencil; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "pencil scratch, ostinato builds"
+        },
+        {
+          "id": "ch3-052",
+          "start": "4:41",
+          "duration_s": 9.5,
+          "type": "MAP",
+          "narration": "He sent his working notes to a small circle of scholars. And like Evans, he expected the language to be anything but Greek.",
+          "visual": "Parchment map of Europe and North America: envelope icons fly from London along route arrows to several cities",
+          "animation": "arrows draw on, envelopes travel",
+          "sfx": "paper envelopes, postal stamp thumps"
+        },
+        {
+          "id": "ch3-053",
+          "start": "4:50",
+          "duration_s": 7.1,
+          "type": "MAP",
+          "narration": "Then, in 1952, he tested a few Cretan place names in the grid. Knossos. Amnisos. Tylissos. [pause 0.5s]",
+          "visual": "Parchment map of Crete: the names 'Knossos', 'Amnisos', 'Tylissos' light up gold one by one",
+          "animation": "each name glows on the narration",
+          "overlay": "DATE: \"1952\"",
+          "sfx": "three rising chimes"
+        },
+        {
+          "id": "ch3-054",
+          "start": "4:58",
+          "duration_s": 7.2,
+          "type": "CARD",
+          "narration": "They fitted. And the other words that came out of the grid looked strangely familiar. [pause 1s]",
+          "visual": "Motion graphic: grid cells fill with sounds; ghostly Greek letters fade in beside the signs",
+          "animation": "cells fill fast, then hold",
+          "sfx": "riser then 1–2 s of SILENCE"
+        },
+        {
+          "id": "ch3-055",
+          "start": "5:05",
+          "duration_s": 5.0,
+          "type": "PAINTING",
+          "narration": "On the first of July 1952, Michael Ventris went on BBC radio.",
+          "image_prompt": "Michael Ventris, a slim Englishman around 30, neatly parted dark hair, intense dark eyes, clean-shaven, 1950s white shirt with rolled sleeves and loosened dark tie in a 1950s BBC radio studio, speaking into a large ribbon microphone, red ON AIR lamp glowing (lamp without letters), classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in to the microphone; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "DATE: \"1 July 1952\"",
+          "sfx": "studio room tone, faint radio crackle"
+        },
+        {
+          "id": "ch3-056",
+          "start": "5:10",
+          "duration_s": 5.8,
+          "type": "CARD",
+          "narration": "…the Knossos and Pylos tablets must, after all be written in Greek… a difficult and archaic Greek, seeing that it's 500 years older than Homer… but Greek nevertheless.",
+          "visual": "QUOTE CARD on dark parchment with ornate frame; attribution 'Michael Ventris, BBC broadcast, 1 July 1952' — shot 1 of 2: wide establishing angle",
+          "animation": "words reveal line by line",
+          "overlay": "QUOTE CARD",
+          "sfx": "full orchestra swell, choir enters, triumphant"
+        },
+        {
+          "id": "ch3-057",
+          "start": "5:16",
+          "duration_s": 5.8,
+          "type": "CARD",
+          "narration": "(continues)",
+          "visual": "QUOTE CARD on dark parchment with ornate frame; attribution 'Michael Ventris, BBC broadcast, 1 July 1952' — shot 2 of 2: closer angle on the main subject",
+          "animation": "words reveal line by line",
+          "sfx": "full orchestra swell, choir enters, triumphant"
+        },
+        {
+          "id": "ch3-058",
+          "start": "5:21",
+          "duration_s": 7.0,
+          "type": "MAP",
+          "narration": "Many experts doubted him. Then a newly cleaned tablet from Pylos, on the Greek mainland, was read.",
+          "visual": "Parchment map of Greece: pin 'Pylos' on the south-west Peloponnese",
+          "animation": "zoom from Crete across the sea to Pylos",
+          "sfx": "parchment rustle, sea"
+        },
+        {
+          "id": "ch3-059",
+          "start": "5:28",
+          "duration_s": 8.4,
+          "type": "ARTEFACT",
+          "narration": "It showed pictures of three-legged cauldrons. [pause 0.5s] And beside them, spelled out with Ventris's values, the Greek word for tripod.",
+          "visual": "Real Pylos tablet Ta 641 with tripod pictograms (open-access photo or drawing; credit); editor circles the tripod and the word",
+          "animation": "push-in to the tripod drawing, circle draws on",
+          "sfx": "brass hit on 'tripod'",
+          "shorts_moment": true
+        },
+        {
+          "id": "ch3-060",
+          "start": "5:37",
+          "duration_s": 5.8,
+          "type": "PAINTING",
+          "narration": "Ventris and the Cambridge scholar John Chadwick wrote the book that made it official.",
+          "image_prompt": "Michael Ventris, a slim Englishman around 30, neatly parted dark hair, intense dark eyes, clean-shaven, 1950s white shirt with rolled sleeves and loosened dark tie and John Chadwick, an English scholar in his early 30s, round face, short dark hair, round spectacles, tweed jacket and knitted tie at a shared desk piled with typed pages and photographs of tablets, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow parallax push-in; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NAMEPLATE: \"John Chadwick — Cambridge philologist\"",
+          "sfx": "typewriter keys, pages stacking"
+        },
+        {
+          "id": "ch3-061",
+          "start": "5:43",
+          "duration_s": 8.3,
+          "type": "PAINTING",
+          "narration": "But Ventris would not see it in print. In September 1956 he died in a car crash. He was thirty-four.",
+          "image_prompt": "An empty English country road at night, wet tarmac, a single pair of headlights fading into fog; no crash shown, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "static, headlights fade out; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "DATE: \"September 1956\"",
+          "sfx": "rain, engine passing then silence"
+        },
+        {
+          "id": "ch3-062",
+          "start": "5:51",
+          "duration_s": 10.9,
+          "type": "MAP",
+          "narration": "Linear B, though, had a parent. And when scholars turned the same key in Linear A, [pause 1s] the key turned. But the door stayed shut.",
+          "visual": "Parchment map of Crete: Knossos glows blue for Linear B, the Linear A sites glow amber; a key icon turns over the amber sites, which stay dark",
+          "animation": "key icon turns, amber dots flicker and stay dark",
+          "sfx": "metal key turning, heavy door thud"
+        }
+      ]
+    },
+    {
+      "chapter": "ch4",
+      "title": "IV — Reading Without Understanding",
+      "beats": [
+        {
+          "id": "ch4-063",
+          "start": "6:02",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "",
+          "visual": "CHAPTER CARD 'IV — Reading Without Understanding'",
+          "animation": "dip to black, fade in",
+          "overlay": "CHAPTER CARD",
+          "sfx": "soft hit"
+        },
+        {
+          "id": "ch4-064",
+          "start": "6:06",
+          "duration_s": 6.3,
+          "type": "ARTEFACT",
+          "narration": "Here is the strange thing about Linear A. [pause 0.5s] We can read it out loud.",
+          "visual": "Real Linear A tablet from Hagia Triada, close-up (open-access photo; credit)",
+          "animation": "slow push-in on the signs",
+          "sfx": "low drone, clay scrape"
+        },
+        {
+          "id": "ch4-065",
+          "start": "6:12",
+          "duration_s": 4.3,
+          "type": "CARD",
+          "narration": "Linear B borrowed most of its signs from Linear A, so scholars assume many of them kept roughly the same sounds.",
+          "visual": "Comparison card: pairs of matching Linear A and Linear B signs (Unicode fonts in editor) linked by thin lines — shot 1 of 2: wide establishing angle",
+          "animation": "pairs connect one by one",
+          "sfx": "soft clicks per pair"
+        },
+        {
+          "id": "ch4-066",
+          "start": "6:16",
+          "duration_s": 4.3,
+          "type": "CARD",
+          "narration": "(continues)",
+          "visual": "Comparison card: pairs of matching Linear A and Linear B signs (Unicode fonts in editor) linked by thin lines — shot 2 of 2: closer angle on the main subject",
+          "animation": "pairs connect one by one",
+          "sfx": "soft clicks per pair"
+        },
+        {
+          "id": "ch4-067",
+          "start": "6:21",
+          "duration_s": 4.6,
+          "type": "CARD",
+          "narration": "A Linear A tablet can be spelled out, syllable by syllable.",
+          "visual": "Tablet photo with syllables appearing under the signs one at a time (add transliteration only from a checked source)",
+          "animation": "syllables pop in left to right",
+          "sfx": "soft syllable ticks"
+        },
+        {
+          "id": "ch4-068",
+          "start": "6:25",
+          "duration_s": 7.0,
+          "type": "PAINTING",
+          "narration": "What comes out is not Greek. It is a language no one recognizes, known simply as Minoan.",
+          "image_prompt": "an anonymous Minoan scribe, young man with long black curled hair, bare chest, colourful patterned kilt, bronze bracelet, reading a tablet aloud in a palace storeroom, his voice shown as drifting golden dust, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in, dust swirls; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "whispered unintelligible syllables, low drone"
+        },
+        {
+          "id": "ch4-069",
+          "start": "6:32",
+          "duration_s": 10.3,
+          "type": "MAP",
+          "narration": "There is not much of it. About fourteen hundred inscriptions, roughly seven thousand four hundred signs in all, many on broken tablets and short labels.",
+          "visual": "Parchment map of Crete and the Aegean islands with find-spot dots; counter '≈1,400 inscriptions · ≈7,400 signs'",
+          "animation": "dots pop, counters roll",
+          "overlay": "NUMBER: \"≈1,400 inscriptions · ≈7,400 signs\"",
+          "sfx": "parchment rustle, ticking"
+        },
+        {
+          "id": "ch4-070",
+          "start": "6:43",
+          "duration_s": 5.0,
+          "type": "MAP",
+          "narration": "About half come from a single site, Hagia Triada in southern Crete.",
+          "visual": "Map zooms to southern Crete; Hagia Triada pulses; half the dots slide into it",
+          "animation": "zoom and pulse",
+          "sfx": "whoosh, soft hit"
+        },
+        {
+          "id": "ch4-071",
+          "start": "6:48",
+          "duration_s": 5.4,
+          "type": "ARTEFACT",
+          "narration": "A few words have given up their meaning from position alone. At the foot of lists, right before a sum, comes the word ku-ro. [pause 0.5s] Total.",
+          "visual": "Real Linear A account tablet ending in KU-RO and a numeral (choose and credit a tablet; verify the KU-RO line); editor underlines KU-RO and the number — shot 1 of 2: wide establishing angle",
+          "animation": "push-in to the last line, underline draws on 'Total'",
+          "sfx": "abacus click, single hit on 'Total'",
+          "shorts_moment": true
+        },
+        {
+          "id": "ch4-072",
+          "start": "6:53",
+          "duration_s": 5.4,
+          "type": "ARTEFACT",
+          "narration": "(continues)",
+          "visual": "Real Linear A account tablet ending in KU-RO and a numeral (choose and credit a tablet; verify the KU-RO line); editor underlines KU-RO and the number — shot 2 of 2: closer angle on the main subject",
+          "animation": "push-in to the last line, underline draws on 'Total'",
+          "sfx": "abacus click, single hit on 'Total'"
+        },
+        {
+          "id": "ch4-073",
+          "start": "6:58",
+          "duration_s": 8.3,
+          "type": "ARTEFACT",
+          "narration": "On stone offering tables from shrines across Crete, the same phrase appears again and again, a kind of prayer formula.",
+          "visual": "Real inscribed Minoan stone libation table (Heraklion Museum open-access photo; credit)",
+          "animation": "slow orbit-feel Ken Burns",
+          "sfx": "stone resonance, wind on a mountain"
+        },
+        {
+          "id": "ch4-074",
+          "start": "7:07",
+          "duration_s": 4.0,
+          "type": "PAINTING",
+          "narration": "We can pronounce it. We cannot translate it.",
+          "image_prompt": "an anonymous Minoan priestess, long black curled hair, flounced patterned skirt in ochre and blue, short-sleeved bodice, gold jewellery pouring a libation from a jug onto a stone offering table at a mountain peak sanctuary at dusk, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in, liquid pours in slow motion, mist; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "pouring liquid, distant chant without words"
+        },
+        {
+          "id": "ch4-075",
+          "start": "7:11",
+          "duration_s": 10.4,
+          "type": "MAP",
+          "narration": "Is Minoan related to the languages of Anatolia? To the Semitic languages of the Levant? Scholars have argued for both. [pause 0.5s] No proposal has won.",
+          "visual": "Parchment map of the East Mediterranean: dashed arrows from Crete to Anatolia and to the Levant, each ending in a question mark that fades",
+          "animation": "arrows draw on, then fade",
+          "sfx": "parchment rustle, unresolved chord"
+        },
+        {
+          "id": "ch4-076",
+          "start": "7:21",
+          "duration_s": 5.0,
+          "type": "MAP",
+          "narration": "Around 1450 BC, destruction swept through the palaces and villas of Crete.",
+          "visual": "Map of Crete: fire icons spread across palace and villa sites",
+          "animation": "fire icons ignite in sequence",
+          "overlay": "DATE: \"c. 1450 BC\"",
+          "sfx": "fire whoosh per icon, war drum"
+        },
+        {
+          "id": "ch4-077",
+          "start": "7:26",
+          "duration_s": 5.4,
+          "type": "DIORAMA",
+          "narration": "Linear A disappeared from the record. Linear B, writing Greek, took its place.",
+          "image_prompt": "Aerial tabletop diorama of a Minoan palace burning at night, smoke columns, ships in the harbour, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow orbit through smoke; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "fire roar, timbers collapsing"
+        },
+        {
+          "id": "ch4-078",
+          "start": "7:32",
+          "duration_s": 5.6,
+          "type": "ARTEFACT",
+          "narration": "Every new find adds a few more words. In 2025, archaeologists published the longest Linear A text ever found: an ivory ring from a sceptre at Knossos,",
+          "visual": "Published photo of the Knossos ivory sceptre ring (credit A. Kanta et al.; get permission) or a painted reconstruction if rights are unavailable — shot 1 of 2: wide establishing angle",
+          "animation": "slow rotation-feel push-in",
+          "overlay": "DATE: \"2025\"",
+          "sfx": "soft discovery chime"
+        },
+        {
+          "id": "ch4-079",
+          "start": "7:37",
+          "duration_s": 5.6,
+          "type": "ARTEFACT",
+          "narration": "(continues)",
+          "visual": "Published photo of the Knossos ivory sceptre ring (credit A. Kanta et al.; get permission) or a painted reconstruction if rights are unavailable — shot 2 of 2: closer angle on the main subject",
+          "animation": "slow rotation-feel push-in",
+          "sfx": "soft discovery chime"
+        },
+        {
+          "id": "ch4-080",
+          "start": "7:43",
+          "duration_s": 6.7,
+          "type": "PAINTING",
+          "narration": "carved with 119 signs, probably listing offerings for a ceremony. [pause 0.5s] More text. Still no meaning.",
+          "image_prompt": "an anonymous Minoan priestess, long black curled hair, flounced patterned skirt in ochre and blue, short-sleeved bodice, gold jewellery raising the ivory sceptre in a torch-lit shrine during a ceremony, offerings of grain and oil on the altar, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in, torch flicker; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NUMBER: \"119 signs\"",
+          "sfx": "torch crackle, low chant"
+        },
+        {
+          "id": "ch4-081",
+          "start": "7:49",
+          "duration_s": 4.1,
+          "type": "MAP",
+          "narration": "And far to the east lies a silence even deeper.",
+          "visual": "Map pulls out from Crete and glides east to the Indus valley, which darkens",
+          "animation": "pull-out and glide",
+          "sfx": "wind, deep low note"
+        }
+      ]
+    },
+    {
+      "chapter": "ch5",
+      "title": "V — The Seals of Meluhha",
+      "beats": [
+        {
+          "id": "ch5-082",
+          "start": "7:54",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "",
+          "visual": "CHAPTER CARD 'V — The Seals of Meluhha'",
+          "animation": "dip to black, fade in",
+          "overlay": "CHAPTER CARD",
+          "sfx": "soft hit"
+        },
+        {
+          "id": "ch5-083",
+          "start": "7:58",
+          "duration_s": 4.6,
+          "type": "ARTEFACT",
+          "narration": "In 1875, the British general and archaeologist Alexander Cunningham published a drawing of a strange stone seal from Harappa, in the Punjab.",
+          "visual": "Cunningham's 1875 drawing of the Harappa seal (Archaeological Survey report, public domain) — shot 1 of 2: wide establishing angle",
+          "animation": "Ken Burns across the drawing",
+          "overlay": "DATE: \"Punjab — 1875\"",
+          "sfx": "old paper rustle"
+        },
+        {
+          "id": "ch5-084",
+          "start": "8:02",
+          "duration_s": 4.6,
+          "type": "ARTEFACT",
+          "narration": "(continues)",
+          "visual": "Cunningham's 1875 drawing of the Harappa seal (Archaeological Survey report, public domain) — shot 2 of 2: closer angle on the main subject",
+          "animation": "Ken Burns across the drawing",
+          "sfx": "old paper rustle"
+        },
+        {
+          "id": "ch5-085",
+          "start": "8:07",
+          "duration_s": 6.6,
+          "type": "ARTEFACT",
+          "narration": "A bull, and above it, a row of unknown signs. No one knew what it was.",
+          "visual": "Close-up of the seal drawing: the bull, then the signs above",
+          "animation": "push-in from bull up to the signs",
+          "sfx": "faint tabla tap"
+        },
+        {
+          "id": "ch5-086",
+          "start": "8:13",
+          "duration_s": 7.4,
+          "type": "PAINTING",
+          "narration": "Half a century later, they did. In September 1924, John Marshall, head of the Archaeological Survey of India,",
+          "image_prompt": "John Marshall, a British official around 48, upright posture, neat moustache, pale tropical suit and white sun helmet, overlooking workers excavating brick streets at Mohenjo-daro, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow parallax push-in; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NAMEPLATE: \"Sir John Marshall — Director-General, Archaeological Survey of India\"",
+          "sfx": "trowels, workers calling, hot wind"
+        },
+        {
+          "id": "ch5-087",
+          "start": "8:21",
+          "duration_s": 7.4,
+          "type": "ARTEFACT",
+          "narration": "announced in The Illustrated London News that digs at Harappa and Mohenjo-daro had uncovered an entire forgotten civilization.",
+          "visual": "The September 1924 Illustrated London News page announcing the discovery (check rights in your region)",
+          "animation": "Ken Burns down the page",
+          "overlay": "DATE: \"September 1924\"",
+          "sfx": "newspaper rustle, printing press thump"
+        },
+        {
+          "id": "ch5-088",
+          "start": "8:28",
+          "duration_s": 7.9,
+          "type": "MAP",
+          "narration": "At its height, between about 2600 and 1900 BC, it spread across what is now Pakistan and north-west India.",
+          "visual": "Parchment map of South Asia: the Indus civilization's territory grows in muted green; sites Harappa, Mohenjo-daro, Dholavira, Lothal ink on",
+          "animation": "territory grows, dots appear",
+          "overlay": "DATE: \"c. 2600–1900 BC\"",
+          "sfx": "parchment rustle, rising strings"
+        },
+        {
+          "id": "ch5-089",
+          "start": "8:36",
+          "duration_s": 4.6,
+          "type": "DIORAMA",
+          "narration": "Planned cities of baked brick. Standard weights. Drains under the streets.",
+          "image_prompt": "Aerial tabletop diorama of Mohenjo-daro at midday: citadel mound, great bath, grid streets, covered drains, stacks of cubic stone weights at a market stall, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow drone descent toward the market; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "market bustle, water, stone weights clinking",
+          "shorts_moment": true
+        },
+        {
+          "id": "ch5-090",
+          "start": "8:41",
+          "duration_s": 4.4,
+          "type": "ARTEFACT",
+          "narration": "And it wrote. [pause 0.5s] Around five thousand inscribed objects have been found, most of them small square seals of carved stone.",
+          "visual": "Real grid of Indus seals (museum open-access photos; credit) — shot 1 of 2: wide establishing angle",
+          "animation": "slow pull-back revealing more seals",
+          "overlay": "NUMBER: \"≈5,000 inscribed objects\"",
+          "sfx": "stone taps multiplying"
+        },
+        {
+          "id": "ch5-091",
+          "start": "8:45",
+          "duration_s": 4.4,
+          "type": "ARTEFACT",
+          "narration": "(continues)",
+          "visual": "Real grid of Indus seals (museum open-access photos; credit) — shot 2 of 2: closer angle on the main subject",
+          "animation": "slow pull-back revealing more seals",
+          "sfx": "stone taps multiplying"
+        },
+        {
+          "id": "ch5-092",
+          "start": "8:49",
+          "duration_s": 5.0,
+          "type": "ARTEFACT",
+          "narration": "A bull with a single horn, an elephant, a tiger, and above it, a short row of signs, usually read from right to left.",
+          "visual": "Montage: one-horned bull seal, elephant seal, tiger seal; editor arrow runs right to left over the signs — shot 1 of 2: wide establishing angle",
+          "animation": "hard cuts per animal, arrow draws right to left",
+          "sfx": "animal-tinted soft hits (low bull, trumpet-like brass, growl texture)"
+        },
+        {
+          "id": "ch5-093",
+          "start": "8:54",
+          "duration_s": 5.0,
+          "type": "ARTEFACT",
+          "narration": "(continues)",
+          "visual": "Montage: one-horned bull seal, elephant seal, tiger seal; editor arrow runs right to left over the signs — shot 2 of 2: closer angle on the main subject",
+          "animation": "hard cuts per animal, arrow draws right to left",
+          "sfx": "animal-tinted soft hits (low bull, trumpet-like brass, growl texture)"
+        },
+        {
+          "id": "ch5-094",
+          "start": "8:59",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "The average inscription is about five signs long.",
+          "visual": "Number card: five sign-shaped slots light up, '≈5 signs'",
+          "animation": "slots light one by one",
+          "overlay": "NUMBER: \"≈5 signs\"",
+          "sfx": "five ticks"
+        },
+        {
+          "id": "ch5-095",
+          "start": "9:03",
+          "duration_s": 5.0,
+          "type": "MAP",
+          "narration": "These seals travelled. Indus objects turn up in the cities of Mesopotamia.",
+          "visual": "Map: trade arrows from the Indus mouth along the Gulf coast to Mesopotamia; seal icons travel the route",
+          "animation": "arrows draw on, icons move",
+          "sfx": "waves, ship creak"
+        },
+        {
+          "id": "ch5-096",
+          "start": "9:08",
+          "duration_s": 7.0,
+          "type": "MAP",
+          "narration": "And Mesopotamian texts speak of a distant land called Meluhha, which most scholars identify with the Indus.",
+          "visual": "Map labels ink on: 'Meluhha?' over the Indus, 'Magan', 'Dilmun', 'Agade'",
+          "animation": "labels ink on",
+          "sfx": "quill scratch"
+        },
+        {
+          "id": "ch5-097",
+          "start": "9:15",
+          "duration_s": 4.6,
+          "type": "ARTEFACT",
+          "narration": "Around 2300 BC, Sargon of Akkad made this boast in stone:",
+          "visual": "Real bronze head of an Akkadian ruler from Nineveh (often linked to Sargon; identity uncertain, so do not caption it as Sargon); credit",
+          "animation": "slow push-in, raking light",
+          "overlay": "DATE: \"c. 2300 BC\"",
+          "sfx": "low brass, war horn"
+        },
+        {
+          "id": "ch5-098",
+          "start": "9:20",
+          "duration_s": 4.3,
+          "type": "CARD",
+          "narration": "The boats of Meluhha, the boats of Magan, and the boats of Dilmun at the quay of Agade he tied up.",
+          "visual": "QUOTE CARD; attribution 'Sargon of Akkad, royal inscription' — shot 1 of 2: wide establishing angle",
+          "animation": "words reveal line by line",
+          "overlay": "QUOTE CARD",
+          "sfx": "brass phrase, water lapping"
+        },
+        {
+          "id": "ch5-099",
+          "start": "9:24",
+          "duration_s": 4.3,
+          "type": "CARD",
+          "narration": "(continues)",
+          "visual": "QUOTE CARD; attribution 'Sargon of Akkad, royal inscription' — shot 2 of 2: closer angle on the main subject",
+          "animation": "words reveal line by line",
+          "sfx": "brass phrase, water lapping"
+        },
+        {
+          "id": "ch5-100",
+          "start": "9:29",
+          "duration_s": 4.6,
+          "type": "DIORAMA",
+          "narration": "So the Mesopotamians knew these people. They traded with them. [pause 0.5s] And never wrote down a word of their language for us.",
+          "image_prompt": "Aerial tabletop diorama of a Mesopotamian river quay: wooden ships unloading jars and timber, merchants in different dress, mud-brick city walls — shot 1 of 2: wide establishing angle, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow drone glide along the quay; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "dock bustle, ropes, water"
+        },
+        {
+          "id": "ch5-101",
+          "start": "9:33",
+          "duration_s": 4.6,
+          "type": "DIORAMA",
+          "narration": "(continues)",
+          "image_prompt": "Aerial tabletop diorama of a Mesopotamian river quay: wooden ships unloading jars and timber, merchants in different dress, mud-brick city walls — shot 2 of 2: closer angle on the main subject, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow drone glide along the quay; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "dock bustle, ropes, water"
+        },
+        {
+          "id": "ch5-102",
+          "start": "9:38",
+          "duration_s": 4.8,
+          "type": "ARTEFACT",
+          "narration": "The longest Indus text is not on a seal at all. At Dholavira, in Gujarat, excavators found ten signs made of white gypsum,",
+          "visual": "Real photo of the Dholavira signboard signs (Archaeological Survey of India; check licence) — shot 1 of 2: wide establishing angle",
+          "animation": "slow Ken Burns along the ten signs",
+          "overlay": "DATE: \"Dholavira, Gujarat\"",
+          "sfx": "desert wind"
+        },
+        {
+          "id": "ch5-103",
+          "start": "9:43",
+          "duration_s": 4.8,
+          "type": "ARTEFACT",
+          "narration": "(continues)",
+          "visual": "Real photo of the Dholavira signboard signs (Archaeological Survey of India; check licence) — shot 2 of 2: closer angle on the main subject",
+          "animation": "slow Ken Burns along the ten signs",
+          "sfx": "desert wind"
+        },
+        {
+          "id": "ch5-104",
+          "start": "9:47",
+          "duration_s": 5.9,
+          "type": "PAINTING",
+          "narration": "each about thirty-seven centimetres tall, lying near the city's northern gate. [pause 0.5s] A signboard.",
+          "image_prompt": "Reconstruction of Dholavira's north gate in daylight with a long wooden board fixed above it, the board left blank for symbols added in the editor; an anonymous Indus craftsman, dark skin, short beard, white cotton wrap over one shoulder, simple bead necklace and townspeople walking beneath, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow tilt up from the crowd to the board; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NUMBER: \"10 signs · ≈37 cm each\"",
+          "sfx": "crowd, footsteps on stone, hit on 'signboard'",
+          "shorts_moment": true
+        },
+        {
+          "id": "ch5-105",
+          "start": "9:53",
+          "duration_s": 8.4,
+          "type": "CARD",
+          "narration": "[pause 0.5s] Perhaps the name of the city, or of its ruler, or of a god. We simply do not know.",
+          "visual": "Card: three faint options appear under the signboard photo, 'city?', 'ruler?', 'god?', then fade",
+          "animation": "options fade in, then out",
+          "sfx": "three soft chimes, then silence"
+        },
+        {
+          "id": "ch5-106",
+          "start": "10:02",
+          "duration_s": 4.1,
+          "type": "MAP",
+          "narration": "And some scholars began to ask a more dangerous question.",
+          "visual": "Map of the Indus region darkens; a single seal icon remains lit",
+          "animation": "darken and slow push-in",
+          "sfx": "low string tremolo"
+        }
+      ]
+    },
+    {
+      "chapter": "ch6",
+      "title": "VI — Is It Even Writing?",
+      "beats": [
+        {
+          "id": "ch6-107",
+          "start": "10:06",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "",
+          "visual": "CHAPTER CARD 'VI — Is It Even Writing?'",
+          "animation": "dip to black, fade in",
+          "overlay": "CHAPTER CARD",
+          "sfx": "soft hit"
+        },
+        {
+          "id": "ch6-108",
+          "start": "10:10",
+          "duration_s": 5.0,
+          "type": "PAINTING",
+          "narration": "In 2004, three researchers, Steve Farmer, Richard Sproat and Michael Witzel, published a paper with a blunt title: The Collapse of the Indus-Script Thesis.",
+          "image_prompt": "A modern scholar's desk at night seen from above, no people: printed papers, a laptop glow, scattered photographs of Indus seals, a red pen; paper title added in the editor — shot 1 of 2: wide establishing angle, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow top-down push-in; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "DATE: \"2004\"",
+          "sfx": "typewriter burst, slam"
+        },
+        {
+          "id": "ch6-109",
+          "start": "10:15",
+          "duration_s": 5.0,
+          "type": "PAINTING",
+          "narration": "(continues)",
+          "image_prompt": "A modern scholar's desk at night seen from above, no people: printed papers, a laptop glow, scattered photographs of Indus seals, a red pen; paper title added in the editor — shot 2 of 2: closer angle on the main subject, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow top-down push-in; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "typewriter burst, slam"
+        },
+        {
+          "id": "ch6-110",
+          "start": "10:20",
+          "duration_s": 6.2,
+          "type": "ARTEFACT",
+          "narration": "The inscriptions, they argued, are too short, with too many signs that appear only once.",
+          "visual": "Real Indus seals; editor highlights signs that appear only once",
+          "animation": "highlights pop on",
+          "sfx": "alarm-like string stab"
+        },
+        {
+          "id": "ch6-111",
+          "start": "10:26",
+          "duration_s": 7.9,
+          "type": "CARD",
+          "narration": "Maybe it was never writing at all. Maybe it was a set of symbols, like heraldry or road signs.",
+          "visual": "Motion graphic: seal signs morph into heraldic shields and modern road-sign icons",
+          "animation": "morph transitions on the beat",
+          "sfx": "whoosh per morph",
+          "shorts_moment": true
+        },
+        {
+          "id": "ch6-112",
+          "start": "10:34",
+          "duration_s": 8.3,
+          "type": "CARD",
+          "narration": "The answer came back hard. In 2009, a team led by Rajesh Rao published a study in the journal Science.",
+          "visual": "Typography card: journal name and year (no likenesses)",
+          "animation": "snap-in typography",
+          "overlay": "DATE: \"2009\"",
+          "sfx": "percussion hit"
+        },
+        {
+          "id": "ch6-113",
+          "start": "10:42",
+          "duration_s": 5.0,
+          "type": "CARD",
+          "narration": "They measured how predictable each sign is from the one before it.",
+          "visual": "Motion graphic: a row of signs with arrows from each to the next, probability bars rising and falling",
+          "animation": "arrows draw, bars animate",
+          "sfx": "data ticks, pulsing percussion"
+        },
+        {
+          "id": "ch6-114",
+          "start": "10:47",
+          "duration_s": 6.2,
+          "type": "CARD",
+          "narration": "The Indus sequences, they found, behave much like known languages such as Sumerian and Sanskrit.",
+          "visual": "Illustrative chart card: a scale from 'rigid' to 'random' with known languages in the middle band and the Indus marker landing among them (label as illustrative)",
+          "animation": "marker slides into the middle band",
+          "sfx": "rising strings into a hit"
+        },
+        {
+          "id": "ch6-115",
+          "start": "10:53",
+          "duration_s": 6.3,
+          "type": "PAINTING",
+          "narration": "Their critics replied that this proves less than it seems. [pause 0.5s] The fight goes on.",
+          "image_prompt": "Two anonymous scholars in silhouette arguing across a long table covered in seal photographs, one lamp between them, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in, lamp flicker; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "muffled voices, paper slap"
+        },
+        {
+          "id": "ch6-116",
+          "start": "11:00",
+          "duration_s": 4.0,
+          "type": "MAP",
+          "narration": "Meanwhile, the slow work continued.",
+          "visual": "Map of India: pin on Chennai",
+          "animation": "slow push-in to Chennai",
+          "sfx": "parchment rustle, calmer strings"
+        },
+        {
+          "id": "ch6-117",
+          "start": "11:04",
+          "duration_s": 5.0,
+          "type": "PAINTING",
+          "narration": "In 1977, the Indian epigrapher Iravatham Mahadevan published a concordance listing 419 signs, so that any theory could be tested against the whole corpus.",
+          "image_prompt": "Iravatham Mahadevan, an Indian scholar in his late 40s, short grey-black hair, rectangular spectacles, white shirt, turning the pages of a thick printed concordance — shot 1 of 2: wide establishing angle, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow parallax push-in; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NAMEPLATE: \"Iravatham Mahadevan — epigrapher\"",
+          "sfx": "page turns, ceiling fan"
+        },
+        {
+          "id": "ch6-118",
+          "start": "11:09",
+          "duration_s": 5.0,
+          "type": "PAINTING",
+          "narration": "(continues)",
+          "image_prompt": "Iravatham Mahadevan, an Indian scholar in his late 40s, short grey-black hair, rectangular spectacles, white shirt, turning the pages of a thick printed concordance — shot 2 of 2: closer angle on the main subject, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow parallax push-in; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "page turns, ceiling fan"
+        },
+        {
+          "id": "ch6-119",
+          "start": "11:14",
+          "duration_s": 9.5,
+          "type": "MAP",
+          "narration": "He and the Finnish scholar Asko Parpola argued that the language was probably an early form of Dravidian, the family that includes Tamil.",
+          "visual": "Language map: the Dravidian family area in South India shaded; dashed arrow back toward the Indus with a question mark",
+          "animation": "shading spreads, arrow draws",
+          "sfx": "parchment rustle"
+        },
+        {
+          "id": "ch6-120",
+          "start": "11:23",
+          "duration_s": 4.2,
+          "type": "CARD",
+          "narration": "[pause 0.5s] It is the best-known theory. It is not proof.",
+          "visual": "Text card: 'Hypothesis' stamped in red over 'Dravidian?' (editor)",
+          "animation": "stamp lands",
+          "sfx": "stamp thud"
+        },
+        {
+          "id": "ch6-121",
+          "start": "11:27",
+          "duration_s": 6.1,
+          "type": "ARTEFACT",
+          "narration": "Because the Indus script lacks the one thing behind almost every great decipherment. [pause 1s] A bilingual: the same text written in a known language beside the unknown one.",
+          "visual": "The Rosetta Stone (museum photo; check licence and credit) — shot 1 of 2: wide establishing angle",
+          "animation": "slow push across the three scripts",
+          "sfx": "deep resonant hit on 'bilingual'"
+        },
+        {
+          "id": "ch6-122",
+          "start": "11:34",
+          "duration_s": 6.1,
+          "type": "ARTEFACT",
+          "narration": "(continues)",
+          "visual": "The Rosetta Stone (museum photo; check licence and credit) — shot 2 of 2: closer angle on the main subject",
+          "animation": "slow push across the three scripts",
+          "sfx": "deep resonant hit on 'bilingual'"
+        },
+        {
+          "id": "ch6-123",
+          "start": "11:40",
+          "duration_s": 5.1,
+          "type": "ARTEFACT",
+          "narration": "Egyptian had the Rosetta Stone. [pause 0.5s] The Indus has nothing like it.",
+          "visual": "A single Indus seal alone on black",
+          "animation": "slow push-in, light fades",
+          "sfx": "silence then a single low note"
+        },
+        {
+          "id": "ch6-124",
+          "start": "11:45",
+          "duration_s": 11.2,
+          "type": "MAP",
+          "narration": "In January 2025, a century after Marshall's announcement, the Chief Minister of Tamil Nadu offered a prize of one million dollars to anyone who could decipher it.",
+          "visual": "Map of Tamil Nadu: pin on Chennai; number '$1,000,000' appears",
+          "animation": "pin drops, number counts up",
+          "overlay": "DATE: \"January 2025\"",
+          "sfx": "coin shimmer, hit"
+        },
+        {
+          "id": "ch6-125",
+          "start": "11:56",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "It remains a mystery even after 100 years.",
+          "visual": "QUOTE CARD; attribution 'M. K. Stalin, Chief Minister of Tamil Nadu, January 2025' (no likeness)",
+          "animation": "words reveal",
+          "overlay": "QUOTE CARD",
+          "sfx": "sustained string chord"
+        },
+        {
+          "id": "ch6-126",
+          "start": "12:00",
+          "duration_s": 4.3,
+          "type": "CARD",
+          "narration": "[pause 1s] So far, no decipherment has convinced the specialists.",
+          "visual": "Text card: 'No accepted decipherment' on dark parchment",
+          "animation": "fade in, hold",
+          "sfx": "silence, then low drone"
+        }
+      ]
+    },
+    {
+      "chapter": "ch7",
+      "title": "VII — What It Would Take",
+      "beats": [
+        {
+          "id": "ch7-127",
+          "start": "12:04",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "",
+          "visual": "CHAPTER CARD 'VII — What It Would Take'",
+          "animation": "dip to black, fade in",
+          "overlay": "CHAPTER CARD",
+          "sfx": "soft hit"
+        },
+        {
+          "id": "ch7-128",
+          "start": "12:08",
+          "duration_s": 8.7,
+          "type": "MAP",
+          "narration": "So what would it take? Look at the Hittites. Their clay tablets turned up by the thousand at their capital, Hattusa.",
+          "visual": "Parchment map of Anatolia: pin 'Hattusa'; tablet icons pile up at the pin",
+          "animation": "zoom to Hattusa, icons stack",
+          "sfx": "parchment rustle, clay clatter"
+        },
+        {
+          "id": "ch7-129",
+          "start": "12:17",
+          "duration_s": 5.0,
+          "type": "ARTEFACT",
+          "narration": "They were written in cuneiform, a script scholars could already sound out.",
+          "visual": "Real Hittite cuneiform tablet (open-access photo; credit)",
+          "animation": "raking light Ken Burns",
+          "sfx": "stylus on clay"
+        },
+        {
+          "id": "ch7-130",
+          "start": "12:22",
+          "duration_s": 7.9,
+          "type": "PAINTING",
+          "narration": "And during the First World War, a Czech scholar named Bedřich Hrozný cracked the language from one short line.",
+          "image_prompt": "Bedřich Hrozný, a Czech scholar in his mid 30s, dark hair combed back, full dark moustache, high-collared shirt and dark 1910s suit, studying a tablet late at night, gas lamp on the desk, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in to the tablet; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NAMEPLATE: \"Bedřich Hrozný — Czech orientalist\"",
+          "sfx": "gas lamp hiss, distant artillery very faint"
+        },
+        {
+          "id": "ch7-131",
+          "start": "12:30",
+          "duration_s": 5.8,
+          "type": "CARD",
+          "narration": "nu NINDA-an ezzatteni, watar-ma ekutteni — now you will eat bread, and drink water.",
+          "visual": "QUOTE CARD with the Hittite words on top and the English below; attribution 'Hittite text, as read by Bedřich Hrozný'",
+          "animation": "Hittite words reveal, English fades in under them",
+          "overlay": "QUOTE CARD",
+          "sfx": "soft chime per word"
+        },
+        {
+          "id": "ch7-132",
+          "start": "12:36",
+          "duration_s": 8.3,
+          "type": "CARD",
+          "narration": "The word for bread was written with a Sumerian sign he already knew. And watar looked a lot like water.",
+          "visual": "Motion graphic: the NINDA sign links to 'bread'; 'watar' slides next to 'water' and the matching letters glow",
+          "animation": "links draw on, letters glow",
+          "sfx": "two satisfying clicks",
+          "shorts_moment": true
+        },
+        {
+          "id": "ch7-133",
+          "start": "12:44",
+          "duration_s": 10.8,
+          "type": "MAP",
+          "narration": "Hittite turned out to be Indo-European, a distant cousin of English. [pause 0.5s] A known script, one guessable word, and plenty of text. That was the key.",
+          "visual": "Map: Indo-European language branches spread from a central area to Anatolia, Europe and India",
+          "animation": "branches draw on",
+          "sfx": "parchment rustle, warm strings"
+        },
+        {
+          "id": "ch7-134",
+          "start": "12:55",
+          "duration_s": 5.8,
+          "type": "CARD",
+          "narration": "Linear A has a known script, but an unknown language and too little text. The Indus has neither the sounds nor the language, and its texts are tiny.",
+          "visual": "Comparison card: three columns Hittite / Linear A / Indus; rows 'script sounds', 'language', 'amount of text'; ticks and crosses appear — shot 1 of 2: wide establishing angle",
+          "animation": "rows fill one by one",
+          "sfx": "tick and cross sounds"
+        },
+        {
+          "id": "ch7-135",
+          "start": "13:00",
+          "duration_s": 5.8,
+          "type": "CARD",
+          "narration": "(continues)",
+          "visual": "Comparison card: three columns Hittite / Linear A / Indus; rows 'script sounds', 'language', 'amount of text'; ticks and crosses appear — shot 2 of 2: closer angle on the main subject",
+          "animation": "rows fill one by one",
+          "sfx": "tick and cross sounds"
+        },
+        {
+          "id": "ch7-136",
+          "start": "13:06",
+          "duration_s": 4.6,
+          "type": "PAINTING",
+          "narration": "Codebreakers need lots of text, a clue to the language, or a bilingual. [pause 0.5s] Right now, they have almost none of these.",
+          "image_prompt": "Three ancient bronze keys on a dark wooden table in candlelight; two of them crumble into dust — shot 1 of 2: wide establishing angle, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in as two keys crumble; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "metal key jingle, then dull thud"
+        },
+        {
+          "id": "ch7-137",
+          "start": "13:11",
+          "duration_s": 4.6,
+          "type": "PAINTING",
+          "narration": "(continues)",
+          "image_prompt": "Three ancient bronze keys on a dark wooden table in candlelight; two of them crumble into dust — shot 2 of 2: closer angle on the main subject, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in as two keys crumble; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "metal key jingle, then dull thud"
+        },
+        {
+          "id": "ch7-138",
+          "start": "13:15",
+          "duration_s": 8.3,
+          "type": "DIORAMA",
+          "narration": "But the ground is not finished with us. Every season, new tablets and new seals come out of the earth.",
+          "image_prompt": "Aerial tabletop diorama of a modern excavation trench at sunrise with grid strings, anonymous archaeologists brushing a tablet, aerial living tabletop diorama, miniature terrain, strategy-game camera, painterly textures, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+          "motion_prompt": "slow drone descent into the trench; smooth drone movement, smoke and particles, 8-second clip",
+          "sfx": "trowels, birds at dawn"
+        },
+        {
+          "id": "ch7-139",
+          "start": "13:24",
+          "duration_s": 7.4,
+          "type": "PAINTING",
+          "narration": "Somewhere, perhaps in a trader's house in Mesopotamia or a shrine on Crete, a bilingual may be waiting.",
+          "image_prompt": "Cross-section of soil layers showing a buried clay tablet glowing faintly beneath centuries of earth, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in toward the tablet; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "deep earth rumble, hopeful strings"
+        },
+        {
+          "id": "ch7-140",
+          "start": "13:31",
+          "duration_s": 8.7,
+          "type": "MAP",
+          "narration": "Until then, two of the great civilizations of the Bronze Age remain what they have been for nearly four thousand years.",
+          "visual": "Wide parchment map from Crete to the Indus; both regions glow softly",
+          "animation": "slow pull-out",
+          "sfx": "wide orchestral pad"
+        },
+        {
+          "id": "ch7-141",
+          "start": "13:40",
+          "duration_s": 4.0,
+          "type": "PAINTING",
+          "narration": "[pause 1s] Visible. Admired. [pause 0.5s] And silent.",
+          "image_prompt": "an anonymous Minoan scribe, young man with long black curled hair, bare chest, colourful patterned kilt, bronze bracelet and an anonymous Indus craftsman, dark skin, short beard, white cotton wrap over one shoulder, simple bead necklace in a split frame, still and silent, light fading, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "fade to black; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "music drops to silence",
+          "shorts_moment": true
+        }
+      ]
+    },
+    {
+      "chapter": "epilogue",
+      "title": "Epilogue — The Stamped Disc",
+      "beats": [
+        {
+          "id": "epilogue-142",
+          "start": "13:44",
+          "duration_s": 4.0,
+          "type": "CARD",
+          "narration": "",
+          "visual": "CHAPTER CARD 'Epilogue — The Stamped Disc'",
+          "animation": "dip to black, fade in",
+          "overlay": "CHAPTER CARD",
+          "sfx": "soft hit"
+        },
+        {
+          "id": "epilogue-143",
+          "start": "13:48",
+          "duration_s": 7.5,
+          "type": "MAP",
+          "narration": "One last object. [pause 0.5s] On the third of July 1908, at the palace of Phaistos in southern Crete,",
+          "visual": "Parchment map of Crete: pin 'Phaistos'",
+          "animation": "push-in to Phaistos",
+          "overlay": "DATE: \"Phaistos, Crete — 3 July 1908\"",
+          "sfx": "parchment rustle, cicadas"
+        },
+        {
+          "id": "epilogue-144",
+          "start": "13:55",
+          "duration_s": 6.2,
+          "type": "PAINTING",
+          "narration": "the Italian archaeologist Luigi Pernier found a disc of fired clay, about sixteen centimetres across.",
+          "image_prompt": "Luigi Pernier, an Italian archaeologist in his mid 30s, dark hair and dark beard, light linen field suit and straw hat, kneeling in the trench, lifting the round clay disc into the sunlight, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in to the disc; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "overlay": "NAMEPLATE: \"Luigi Pernier — archaeologist\"",
+          "sfx": "trowel, dust, soft gasp"
+        },
+        {
+          "id": "epilogue-145",
+          "start": "14:02",
+          "duration_s": 7.9,
+          "type": "ARTEFACT",
+          "narration": "Both sides are covered with a spiral of signs: forty-five different symbols, about two hundred and forty in all.",
+          "visual": "Real Phaistos Disc, side A then side B (public-domain or open-access photo; credit Heraklion Archaeological Museum)",
+          "animation": "slow rotation-feel spiral Ken Burns following the spiral",
+          "overlay": "NUMBER: \"45 signs · ≈241 in all\"",
+          "sfx": "soft clay resonance"
+        },
+        {
+          "id": "epilogue-146",
+          "start": "14:09",
+          "duration_s": 7.4,
+          "type": "ARTEFACT",
+          "narration": "They were not drawn. They were stamped, each sign pressed into the soft clay with its own die,",
+          "visual": "Macro close-up of stamped signs on the disc",
+          "animation": "macro push-in",
+          "sfx": "soft press thud"
+        },
+        {
+          "id": "epilogue-147",
+          "start": "14:17",
+          "duration_s": 4.6,
+          "type": "PAINTING",
+          "narration": "a kind of printing thousands of years before the printing press.",
+          "image_prompt": "an anonymous Minoan scribe, young man with long black curled hair, bare chest, colourful patterned kilt, bronze bracelet pressing a small carved stamp into a soft clay disc on a workbench, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow push-in, the stamp lifts to reveal its print; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "press thud, clay squelch",
+          "shorts_moment": true
+        },
+        {
+          "id": "epilogue-148",
+          "start": "14:21",
+          "duration_s": 4.8,
+          "type": "PAINTING",
+          "narration": "Someone made a whole set of stamps, at least forty-five of them. [pause 0.5s] You do not carve forty-five stamps to use them once.",
+          "image_prompt": "A workbench with dozens of small carved stamps laid in rows, lamplight, no letters visible — shot 1 of 2: wide establishing angle, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow dolly along the rows; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "wooden stamps clinking"
+        },
+        {
+          "id": "epilogue-149",
+          "start": "14:26",
+          "duration_s": 4.8,
+          "type": "PAINTING",
+          "narration": "(continues)",
+          "image_prompt": "A workbench with dozens of small carved stamps laid in rows, lamplight, no letters visible — shot 2 of 2: closer angle on the main subject, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+          "motion_prompt": "slow dolly along the rows; subtle 2.5D parallax, 8-second clip, no morphing faces, no text",
+          "sfx": "wooden stamps clinking"
+        },
+        {
+          "id": "epilogue-150",
+          "start": "14:31",
+          "duration_s": 8.3,
+          "type": "MAP",
+          "narration": "Yet in more than a century of digging, not one other object stamped with those dies has ever been found.",
+          "visual": "Map of Crete: excavation sites pop on and turn grey one by one",
+          "animation": "dots appear and grey out",
+          "sfx": "parchment rustle, ticks"
+        },
+        {
+          "id": "epilogue-151",
+          "start": "14:39",
+          "duration_s": 6.5,
+          "type": "ARTEFACT",
+          "narration": "[pause 1s] One disc. One message. [pause 0.5s] And no one on Earth can read it.",
+          "visual": "The Phaistos Disc alone in darkness, a thin rim of light",
+          "animation": "very slow push-in, fade to black",
+          "sfx": "silence, a single harp note",
+          "shorts_moment": true
+        },
+        {
+          "id": "epilogue-152",
+          "start": "14:46",
+          "duration_s": 5.9,
+          "type": "CARD",
+          "narration": "If you want to see how the world that made these scripts came crashing down, watch our episode on the Bronze Age Collapse next. And for the one script that did conquer the world, the alphabet, there is a short on screen now.",
+          "visual": "END SCREEN: parchment background with two video tiles (Bronze Age Collapse, alphabet Short) and subscribe button area — shot 1 of 3: wide establishing angle",
+          "animation": "tiles slide in",
+          "overlay": "END SCREEN",
+          "sfx": "outro music resolves"
+        },
+        {
+          "id": "epilogue-153",
+          "start": "14:52",
+          "duration_s": 5.9,
+          "type": "CARD",
+          "narration": "(continues)",
+          "visual": "END SCREEN: parchment background with two video tiles (Bronze Age Collapse, alphabet Short) and subscribe button area — shot 2 of 3: closer angle on the main subject",
+          "animation": "tiles slide in",
+          "sfx": "outro music resolves"
+        },
+        {
+          "id": "epilogue-154",
+          "start": "14:58",
+          "duration_s": 5.9,
+          "type": "CARD",
+          "narration": "(continues)",
+          "visual": "END SCREEN: parchment background with two video tiles (Bronze Age Collapse, alphabet Short) and subscribe button area — shot 3 of 3: detail insert",
+          "animation": "tiles slide in",
+          "sfx": "outro music resolves"
+        }
+      ]
+    }
+  ],
+  "music_cues": [
+    {
+      "cue": "M1",
+      "mood": "mystery → tension",
+      "intensity": "4–7",
+      "bpm": 70,
+      "instruments": "low cello drone, frame drum, Minoan-style lyre plucks, string riser",
+      "entry": "0:00",
+      "exit": "1:27",
+      "length_s": 87,
+      "library_keywords": "bronze age mystery cinematic, ancient discovery, slow build",
+      "ai_music_prompt": "Slow cinematic orchestral opening, low cello drone and sparse lyre plucks over a soft frame drum, 70 BPM, mysterious and archaeological, building with a string riser to a single huge timpani hit"
+    },
+    {
+      "cue": "M2",
+      "mood": "context → mystery",
+      "intensity": "4–5",
+      "bpm": 80,
+      "instruments": "string pads, harp, lyre, soft double pipe",
+      "entry": "1:27",
+      "exit": "2:49",
+      "length_s": 82,
+      "library_keywords": "ancient mediterranean documentary, minoan, palace",
+      "ai_music_prompt": "Warm orchestral string pads with harp and lyre, light Mediterranean colour from a double pipe, 80 BPM, curious and stately, fading into an unresolved low chord"
+    },
+    {
+      "cue": "M3",
+      "mood": "reflection → grief",
+      "intensity": "3",
+      "bpm": 66,
+      "instruments": "solo piano, cello, light strings",
+      "entry": "2:49",
+      "exit": "3:53",
+      "length_s": 64,
+      "library_keywords": "melancholy piano cello, scholar, quiet determination",
+      "ai_music_prompt": "Intimate solo piano with a cello line, 66 BPM, patient and reflective, turning sorrowful at the end with a single held piano note"
+    },
+    {
+      "cue": "M4",
+      "mood": "tension → triumph",
+      "intensity": "6–9",
+      "bpm": 100,
+      "instruments": "string ostinato, percussion, full brass, timpani, choir",
+      "entry": "3:53",
+      "exit": "5:43",
+      "length_s": 110,
+      "library_keywords": "codebreaking tension ostinato build triumph",
+      "ai_music_prompt": "Driving string ostinato at 100 BPM with ticking percussion, steadily building tension, then a full stop of silence, then a triumphant brass, timpani and choir release"
+    },
+    {
+      "cue": "M5",
+      "mood": "grief → mystery",
+      "intensity": "3–4",
+      "bpm": 72,
+      "instruments": "low strings, glass harmonica, lyre",
+      "entry": "5:43",
+      "exit": "7:21",
+      "length_s": 98,
+      "library_keywords": "eerie ancient mystery, unanswered",
+      "ai_music_prompt": "Sparse low strings and glass harmonica with distant lyre, 72 BPM, eerie and unresolved"
+    },
+    {
+      "cue": "M6",
+      "mood": "tension (destruction)",
+      "intensity": "7",
+      "bpm": 90,
+      "instruments": "taiko and frame drums, low brass, strings",
+      "entry": "7:21",
+      "exit": "7:32",
+      "length_s": 10,
+      "library_keywords": "bronze age destruction fire drums",
+      "ai_music_prompt": "Dark percussion-led cue, frame drums and low brass at 90 BPM, fire and collapse, short and heavy"
+    },
+    {
+      "cue": "M7",
+      "mood": "mystery",
+      "intensity": "4",
+      "bpm": 72,
+      "instruments": "low strings, lyre, soft choir pad",
+      "entry": "7:32",
+      "exit": "7:54",
+      "length_s": 22,
+      "library_keywords": "mystery ancient script discovery",
+      "ai_music_prompt": "Return of the mystery theme: low strings, lyre and a soft wordless choir pad, 72 BPM"
+    },
+    {
+      "cue": "M8",
+      "mood": "awe → context",
+      "intensity": "5–6",
+      "bpm": 84,
+      "instruments": "strings, bansuri flute, tanpura drone, light tabla, brass for Sargon",
+      "entry": "7:54",
+      "exit": "9:53",
+      "length_s": 120,
+      "library_keywords": "indus valley civilization documentary, ancient india, awe",
+      "ai_music_prompt": "Majestic orchestral strings with bansuri flute over a tanpura drone and light tabla, 84 BPM, awe at a lost civilization, a short brass fanfare for an ancient king"
+    },
+    {
+      "cue": "M9",
+      "mood": "tension → action",
+      "intensity": "7–8",
+      "bpm": 110,
+      "instruments": "pulsing strings, low percussion, staccato brass",
+      "entry": "9:53",
+      "exit": "11:00",
+      "length_s": 66,
+      "library_keywords": "debate tension pulsing documentary",
+      "ai_music_prompt": "Pulsing strings and low percussion at 110 BPM, staccato brass stabs, an intellectual duel, ending on a sustained unresolved chord"
+    },
+    {
+      "cue": "M10",
+      "mood": "context",
+      "intensity": "4",
+      "bpm": 76,
+      "instruments": "strings, tanpura drone, piano",
+      "entry": "11:00",
+      "exit": "11:27",
+      "length_s": 28,
+      "library_keywords": "calm scholarly research, south asia",
+      "ai_music_prompt": "Calm strings and piano over a tanpura drone, 76 BPM, patient scholarship"
+    },
+    {
+      "cue": "M11",
+      "mood": "tension",
+      "intensity": "6",
+      "bpm": 80,
+      "instruments": "low strings, timpani rolls",
+      "entry": "11:27",
+      "exit": "12:04",
+      "length_s": 37,
+      "library_keywords": "suspense unresolved mystery",
+      "ai_music_prompt": "Low string suspense with timpani rolls, 80 BPM, ending in silence"
+    },
+    {
+      "cue": "M12",
+      "mood": "reflection → hope",
+      "intensity": "4–6",
+      "bpm": 76,
+      "instruments": "piano, strings, oud, warm horns",
+      "entry": "12:04",
+      "exit": "13:44",
+      "length_s": 100,
+      "library_keywords": "hopeful reflective orchestral archaeology",
+      "ai_music_prompt": "Reflective piano and strings with an oud melody, 76 BPM, slowly warming into hopeful horns, then dropping to silence on the final words"
+    },
+    {
+      "cue": "M13",
+      "mood": "mystery → quiet",
+      "intensity": "2–3",
+      "bpm": 60,
+      "instruments": "solo cello, harp, music-box texture",
+      "entry": "13:44",
+      "exit": "15:04",
+      "length_s": 80,
+      "library_keywords": "quiet mystery epilogue cello harp",
+      "ai_music_prompt": "Very quiet solo cello with harp and a faint music-box texture, 60 BPM, intimate mystery, resolving gently for the end screen"
+    }
+  ]
+}

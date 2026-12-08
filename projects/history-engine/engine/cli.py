@@ -32,7 +32,7 @@ def main() -> None:
     )
     parser.add_argument(
         "command",
-        choices=["init", "narration", "fetch", "shotlist", "music", "render", "qc", "all"],
+        choices=["init", "narration", "fetch", "shotlist", "music", "render", "qc", "all", "epic-build", "epic-fetch", "epic-render"],
         help="Pipeline stage to execute",
     )
     parser.add_argument("--project", required=True, help="Path to episode project directory")
@@ -50,6 +50,9 @@ def main() -> None:
     )
     parser.add_argument("--frames", default=None, help="Optional Remotion frame range e.g. 0-180")
     parser.add_argument("--concurrency", type=int, default=2)
+    parser.add_argument("--scale", type=float, default=1.0, help="epic-render: 0.5 renders a quick 960x540 check")
+    parser.add_argument("--no-narration", action="store_true", help="epic-render: music only (narration not downloaded)")
+    parser.add_argument("--burn-subtitles", action="store_true", help="epic-build/epic-render: draw subtitles into the picture")
     parser.add_argument(
         "--allow-short",
         action="store_true",
@@ -64,6 +67,22 @@ def main() -> None:
     args = parser.parse_args()
     project_dir = Path(args.project).resolve()
 
+    if args.command.startswith("epic-"):
+        import importlib
+
+        pkg = __package__ or "engine"
+        build_epic = importlib.import_module(f"{pkg}.build_epic").build_epic
+        fetch_artefacts = importlib.import_module(f"{pkg}.fetch_artefacts").fetch_artefacts
+        render_epic = importlib.import_module(f"{pkg}.render_epic").render_epic
+
+        if args.command == "epic-build":
+            build_epic(project_dir / "epic", project_dir.name.removesuffix("-doc"), show_subtitles=args.burn_subtitles)
+        elif args.command == "epic-fetch":
+            fetch_artefacts(project_dir / "epic")
+        else:
+            render_epic(project_dir, scale=args.scale, frames=args.frames, concurrency=args.concurrency,
+                        narration=not args.no_narration, subtitles_burned=args.burn_subtitles)
+        return
     if args.command == "init":
         init_project(project_dir, title=args.title, language=args.lang, grade=args.grade, mood=args.mood)
     elif args.command == "narration":

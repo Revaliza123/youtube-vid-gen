@@ -1,0 +1,17 @@
+{
+ "music": {
+  "M1": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/a658a291-76a3-4c96-93be-146720ee5509.mp3",
+  "M2": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/5bb63349-5f5c-4c7c-b994-91d7458691ce.mp3",
+  "M3": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/070c9595-3a1b-4a1e-aa29-bf25560c3978.mp3",
+  "M4": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/3a62094e-e490-4da2-8617-2b7ca1047fc3.mp3",
+  "M5": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/473b17f6-d93a-4c4f-a20e-47f7d2e03438.mp3",
+  "M6": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/3995b4bf-5182-49a8-8eb5-06fba193c386.mp3",
+  "M7": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/13ccb2b6-57f4-4c84-9e2c-4d2b567a3ba5.mp3",
+  "M8": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/879d8d62-86de-4102-a713-1a1c0ba2b425.mp3",
+  "M9": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/49f7a6fd-d083-4069-91b0-c47922f6fcdf.mp3",
+  "M10": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/7a34f35e-13ed-4b4f-8ffc-1d2544a5ce9d.mp3",
+  "M11": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/df1cfb3c-aefa-498a-8157-9098dca3f745.mp3",
+  "M12": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/e1466380-892c-43dc-907e-d4224f847ac2.mp3",
+  "M13": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/f3ea1dfc-b705-4b92-8bf5-c6747e5581ed/eeae09ea-cdac-4201-b8da-ff180e9e5d74.mp3"
+ }
+}

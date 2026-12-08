@@ -1,0 +1,1638 @@
+{
+ "video": "Who Were the Sea Peoples?",
+ "channel": "History Unfolded",
+ "chapters": [
+  {
+   "chapter": "CO",
+   "title": "Cold open",
+   "beats": [
+    {
+     "id": "CO-01",
+     "start": "0:00",
+     "duration_s": 10,
+     "type": "MAP",
+     "narration": "The mouths of the Nile. [pause 0.5s] Around 1177 BCE.",
+     "visual": "Eastern Mediterranean zooms down to the Nile Delta; Egypt glows gold-ochre; date label c. 1177 BCE",
+     "animation": "slow zoom-in",
+     "sfx": "parchment rustle, low wind, distant gulls",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Eastern Mediterranean zooms down to the Nile Delta; Egypt glows gold-ochre; date label c. 1177 BCE",
+     "overlay": "DATE: \"c. 1177 BCE — Year 8 of Ramesses III\""
+    },
+    {
+     "id": "CO-02",
+     "start": "0:10",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "In the channels of the Delta, Egyptian warships wait among the reeds.",
+     "visual": "Several [SHIP-EG] hidden among tall papyrus reeds in a Nile channel at dawn, mist on the water",
+     "animation": "slow push-in, parallax through the reeds, drifting mist",
+     "sfx": "water lapping, reeds rustling, oar creak",
+     "image_prompt": "Several Egyptian war galley, long low hull with a lion-head prow, rows of oars, single mast with a square sail, archers in white kilts on deck, painted in the style of a classical oil history painting hidden among tall papyrus reeds in a Nile channel at dawn, mist on the water, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, parallax through the reeds, drifting mist; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "CO-03",
+     "start": "0:16",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "On the riverbanks, archers stand shoulder to shoulder.",
+     "visual": "A long line of Egyptian archers in white kilts on a muddy riverbank, bows half drawn, low golden sun behind them",
+     "animation": "lateral track along the line, dust motes",
+     "sfx": "bowstrings creaking, soft armour shuffle",
+     "image_prompt": "A long line of Egyptian archers in white kilts on a muddy riverbank, bows half drawn, low golden sun behind them, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: lateral track along the line, dust motes; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "CO-04",
+     "start": "0:21",
+     "duration_s": 7,
+     "type": "DIORAMA",
+     "narration": "And out on the open sea, a fleet is coming. Ships with prows carved like the heads of birds.",
+     "visual": "Dozens of [SHIP-SP] on a dark grey sea approaching a low green delta coastline under storm clouds",
+     "animation": "slow drone glide toward the coast",
+     "sfx": "wind in sails, rope creak, rolling waves",
+     "image_prompt": "Dozens of Sea Peoples warship, single mast with a brailed square sail and a crow's nest, curved hull with tall stem and stern posts carved as bird heads, round shields along the rails, painted in the style of a classical oil history painting on a dark grey sea approaching a low green delta coastline under storm clouds, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 7 seconds: slow drone glide toward the coast; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "CO-05",
+     "start": "0:28",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "Warriors in horned helmets, and in tall crowns of feathers.",
+     "visual": "A [SHER] and a [PELE] standing at the rail of a ship, sea spray, grim faces turned toward a distant shore",
+     "animation": "push-in, spray particles",
+     "sfx": "sea spray, distant war horn",
+     "image_prompt": "A Sherden warrior, young Mediterranean man, short dark beard, bronze helmet with two curved horns and a round disc between them, ribbed corselet of bronze strips, short kilt, round bronze shield with studs, long straight bronze sword, painted in the style of a classical oil history painting and a Peleset warrior, young Mediterranean man, clean-shaven, tall crown of upright reeds or feathers fixed to a patterned headband with a chin strap, ribbed linen corselet, short tasselled kilt, round shield, two short spears, painted in the style of a classical oil history painting standing at the rail of a ship, sea spray, grim faces turned toward a distant shore, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: push-in, spray particles; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "CO-06",
+     "start": "0:34",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "Pharaoh Ramesses the Third knows what these people have already done.",
+     "visual": "[RAM3] standing in a gilded war chariot on a dune at dawn, looking out to sea, two horses with plumes",
+     "animation": "slow push-in, wind in plumes [NAMEPLATE in editor]",
+     "sfx": "horse snort, chariot creak, wind",
+     "image_prompt": "Ramesses III, Egyptian pharaoh about 45 years old, lean and upright, clean-shaven, strong aquiline nose, deep bronze skin, eyes lined with black kohl, blue khepresh war crown with a gold cobra at the brow, broad collar of gold and lapis beads, white pleated linen kilt, gold armbands, stern and watchful expression, painted in the style of a classical oil history painting standing in a gilded war chariot on a dune at dawn, looking out to sea, two horses with plumes, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, wind in plumes [NAMEPLATE in editor]; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "NAMEPLATE: \"Ramesses III — Pharaoh of Egypt\""
+    },
+    {
+     "id": "CO-07",
+     "start": "0:40",
+     "duration_s": 13,
+     "type": "MAP",
+     "narration": "The empire of the Hittites, Egypt's great rival for a century, has gone silent. Ugarit, the richest port on the Syrian coast, has burned. Cyprus has been struck. [pause 0.5s] One by one, the great powers of the Bronze Age have fallen.",
+     "visual": "Hittite red fades; fire icons ignite on Ugarit then Cyprus; blue-grey arrows sweep south toward Egypt",
+     "animation": "map animates city by city",
+     "sfx": "parchment, fire crackle hit on each city",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Hittite red fades; fire icons ignite on Ugarit then Cyprus; blue-grey arrows sweep south toward Egypt"
+    },
+    {
+     "id": "CO-08",
+     "start": "0:53",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "Egypt is next. [pause 1s]",
+     "visual": "Extreme close-up of [RAM3], eyes narrowing, embers drifting across frame",
+     "animation": "very slow push-in, embers",
+     "sfx": "low boom on 'next'",
+     "image_prompt": "Extreme close-up of Ramesses III, Egyptian pharaoh about 45 years old, lean and upright, clean-shaven, strong aquiline nose, deep bronze skin, eyes lined with black kohl, blue khepresh war crown with a gold cobra at the brow, broad collar of gold and lapis beads, white pleated linen kilt, gold armbands, stern and watchful expression, painted in the style of a classical oil history painting, eyes narrowing, embers drifting across frame, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: very slow push-in, embers; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "CO-09",
+     "start": "0:58",
+     "duration_s": 7,
+     "type": "DIORAMA",
+     "narration": "The ships close in. Arrows darken the sky.",
+     "visual": "Aerial view of the river mouth: Egyptian galleys and Sea Peoples ships colliding, arrow volleys arcing over the water, smoke",
+     "animation": "drone glide over the melee",
+     "sfx": "arrow volley whoosh, shouts, wood impacts",
+     "image_prompt": "Aerial view of the river mouth: Egyptian galleys and Sea Peoples ships colliding, arrow volleys arcing over the water, smoke, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 7 seconds: drone glide over the melee; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "CO-10",
+     "start": "1:05",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "Grappling hooks fly over the water. Ramesses will win this battle. And when it is over,",
+     "visual": "A bronze grappling hook on a rope arcing toward the bird-headed prow of a [SHIP-SP], Egyptian sailors hauling",
+     "animation": "quick push-in, splash particles",
+     "sfx": "rope whip, wood crack, splash",
+     "image_prompt": "A bronze grappling hook on a rope arcing toward the bird-headed prow of a Sea Peoples warship, single mast with a brailed square sail and a crow's nest, curved hull with tall stem and stern posts carved as bird heads, round shields along the rails, painted in the style of a classical oil history painting, Egyptian sailors hauling, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: quick push-in, splash particles; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "CO-11",
+     "start": "1:10",
+     "duration_s": 7,
+     "type": "ARTEFACT",
+     "narration": "he will carve his enemies into the walls of his temple. Their helmets. Their ships. Their names. [pause 1s]",
+     "visual": "Medinet Habu relief of bound foreign captives (real photo, Wikimedia Commons)",
+     "animation": "Ken Burns pan across the row of faces",
+     "sfx": "chisel taps, temple ambience",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "CO-12",
+     "start": "1:17",
+     "duration_s": 4,
+     "type": "ARTEFACT",
+     "narration": "Egypt left us their faces, carved in stone. [pause 0.5s] But it never told us where they came from. For three thousand years, that question has haunted the ancient world. [pause 1s]",
+     "visual": "Close detail of a captive in a feathered headdress on the Medinet Habu walls (real photo)",
+     "animation": "slow push-in on the face",
+     "sfx": "wind through stone",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "CO-13",
+     "start": "1:21",
+     "duration_s": 5,
+     "type": "CARD",
+     "narration": "Who were the Sea Peoples?",
+     "visual": "TITLE CARD: 'Who Were the Sea Peoples?' on dark parchment, thin ornate frame",
+     "animation": "dip to black, title fades in on the hit",
+     "sfx": "music HIT, then 1 s silence"
+    }
+   ]
+  },
+  {
+   "chapter": "C1",
+   "title": "Chapter I — The Faces on the Wall",
+   "beats": [
+    {
+     "id": "C1-01",
+     "start": "1:26",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'I. The Faces on the Wall'",
+     "animation": "dip from black",
+     "sfx": "hit, parchment",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "C1-02",
+     "start": "1:30",
+     "duration_s": 9,
+     "type": "ARTEFACT",
+     "narration": "On the west bank of the Nile,",
+     "visual": "Medinet Habu first pylon and temple front (real photo, Wikimedia Commons)",
+     "animation": "slow push-in, heat shimmer",
+     "sfx": "desert wind, distant birds",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C1-03",
+     "start": "1:39",
+     "duration_s": 10,
+     "type": "MAP",
+     "narration": "across from modern Luxor, stands Medinet Habu, the great memorial temple of Ramesses the Third. Its walls are a war monument. And they hold",
+     "visual": "Inset map of Thebes: Nile, east bank Luxor, west bank marker for Medinet Habu",
+     "animation": "zoom from Egypt to Thebes",
+     "sfx": "parchment rustle",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Inset map of Thebes: Nile, east bank Luxor, west bank marker for Medinet Habu"
+    },
+    {
+     "id": "C1-04",
+     "start": "1:49",
+     "duration_s": 7,
+     "type": "ARTEFACT",
+     "narration": "the most detailed portrait of the Sea Peoples that has survived. Look closely, and you notice something at once. [pause 0.5s] The invaders are not one people.",
+     "visual": "Medinet Habu sea-battle relief, wide (photo or Epigraphic Survey line drawing, credit OI Chicago)",
+     "animation": "slow pan left to right",
+     "sfx": "stone ambience, faint battle echo",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C1-05",
+     "start": "1:56",
+     "duration_s": 7,
+     "type": "PAINTING",
+     "narration": "Some wear tall headdresses, a ring of upright reeds or feathers fixed to a band.",
+     "visual": "Portrait of a [PELE] against a stormy coastal sky",
+     "animation": "slow push-in, wind moving the feathers",
+     "sfx": "wind, feather rustle",
+     "image_prompt": "Portrait of a Peleset warrior, young Mediterranean man, clean-shaven, tall crown of upright reeds or feathers fixed to a patterned headband with a chin strap, ribbed linen corselet, short tasselled kilt, round shield, two short spears, painted in the style of a classical oil history painting against a stormy coastal sky, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 7 seconds: slow push-in, wind moving the feathers; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C1-06",
+     "start": "2:03",
+     "duration_s": 7,
+     "type": "PAINTING",
+     "narration": "Others wear horned helmets with a disc between the horns. They carry round shields, long straight swords, and pairs of spears. And on one wall, there is something stranger. [pause 0.5s]",
+     "visual": "Portrait of a [SHER] drawing his long sword, firelight on the helmet",
+     "animation": "push-in, embers",
+     "sfx": "metal scrape, fire crackle",
+     "image_prompt": "Portrait of a Sherden warrior, young Mediterranean man, short dark beard, bronze helmet with two curved horns and a round disc between them, ribbed corselet of bronze strips, short kilt, round bronze shield with studs, long straight bronze sword, painted in the style of a classical oil history painting drawing his long sword, firelight on the helmet, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 7 seconds: push-in, embers; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C1-07",
+     "start": "2:10",
+     "duration_s": 6,
+     "type": "ARTEFACT",
+     "narration": "Ox-carts. Heavy carts with solid wheels,",
+     "visual": "Medinet Habu land-battle relief detail of an ox-cart with children (real photo)",
+     "animation": "Ken Burns on the cart",
+     "sfx": "wooden wheel creak",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C1-08",
+     "start": "2:16",
+     "duration_s": 7,
+     "type": "PAINTING",
+     "narration": "carrying women and children. These were not only raiders. [pause 0.5s] Some of them were moving house.",
+     "visual": "A caravan of heavy solid-wheeled ox-carts on a dusty coastal road, women and children riding among bundles, livestock, warriors walking alongside",
+     "animation": "slow lateral track, dust",
+     "sfx": "oxen lowing, wheels creaking, faint children's voices",
+     "image_prompt": "A caravan of heavy solid-wheeled ox-carts on a dusty coastal road, women and children riding among bundles, livestock, warriors walking alongside, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 7 seconds: slow lateral track, dust; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C1-09",
+     "start": "2:23",
+     "duration_s": 7,
+     "type": "CARD",
+     "narration": "Beside the reliefs, Pharaoh tells his own version of events.",
+     "visual": "QUOTE CARD: Medinet Habu Year 8 quote over a dimmed relief",
+     "animation": "slow push on card",
+     "sfx": "parchment, low drone"
+    },
+    {
+     "id": "C1-10",
+     "start": "2:30",
+     "duration_s": 8,
+     "type": "CARD",
+     "narration": "Then the inscription names them. [pause 0.5s] The Peleset. The Tjeker. The Shekelesh. The Denyen. And the Weshesh.",
+     "visual": "Five nameplates appear one by one over relief figures: Peleset, Tjeker, Shekelesh, Denyen, Weshesh",
+     "animation": "each name on a soft hit",
+     "sfx": "five soft hits"
+    },
+    {
+     "id": "C1-11",
+     "start": "2:38",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "Here is the first surprise. The Egyptians never used the phrase \"Sea Peoples.\" French scholars coined it in the nineteenth century. Egyptian scribes simply called these groups foreigners, some \"of the sea,\" some \"in their islands.\" And here is the real problem. [pause 0.5s]",
+     "visual": "A 19th-century scholar's study at night: oil lamp, open notebooks with illegible marks, a plaster cast of an Egyptian relief, no readable text",
+     "animation": "slow push-in, lamp flicker",
+     "sfx": "page turns, clock tick",
+     "image_prompt": "A 19th-century scholar's study at night: oil lamp, open notebooks with illegible marks, a plaster cast of an Egyptian relief, no readable text, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, lamp flicker; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C1-12",
+     "start": "2:44",
+     "duration_s": 15,
+     "type": "MAP",
+     "narration": "Which islands? The inscription never says. To find out, we have to go back, long before Ramesses the Third was born, and",
+     "visual": "Whole Mediterranean; faint question marks over Crete, Cyprus, Sicily, Sardinia and the Aegean islands",
+     "animation": "slow pull-out",
+     "sfx": "parchment, sea wind",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Whole Mediterranean; faint question marks over Crete, Cyprus, Sicily, Sardinia and the Aegean islands"
+    },
+    {
+     "id": "C1-13",
+     "start": "2:59",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "follow a trail of names through the letters of kings.",
+     "visual": "Clay tablets covered in illegible wedge-shaped marks on a wooden table in lamplight",
+     "animation": "slow tilt down",
+     "sfx": "tablet scrape on wood",
+     "image_prompt": "Clay tablets covered in illegible wedge-shaped marks on a wooden table in lamplight, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow tilt down; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    }
+   ]
+  },
+  {
+   "chapter": "C2",
+   "title": "Chapter II — Northerners from All Lands",
+   "beats": [
+    {
+     "id": "C2-01",
+     "start": "3:04",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'II. Northerners from All Lands'",
+     "animation": "dip from black",
+     "sfx": "hit, parchment",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "C2-02",
+     "start": "3:08",
+     "duration_s": 14,
+     "type": "MAP",
+     "narration": "The trail begins in the Amarna letters,",
+     "visual": "Eastern Mediterranean c. 1350 BCE: Egypt, Hatti, Alashiya (Cyprus), Byblos marked; date label",
+     "animation": "slow zoom, labels draw on",
+     "sfx": "parchment, quill scratch",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Eastern Mediterranean c. 1350 BCE: Egypt, Hatti, Alashiya (Cyprus), Byblos marked; date label",
+     "overlay": "DATE: \"c. 1350 BCE\""
+    },
+    {
+     "id": "C2-03",
+     "start": "3:22",
+     "duration_s": 6,
+     "type": "ARTEFACT",
+     "narration": "clay tablets of diplomatic mail sent to the pharaohs around 1350 BCE. In one, the king of Alashiya, ancient Cyprus, complains that",
+     "visual": "An Amarna letter clay tablet (real museum photo, open access)",
+     "animation": "Ken Burns",
+     "sfx": "tablet scrape",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C2-04",
+     "start": "3:28",
+     "duration_s": 6,
+     "type": "DIORAMA",
+     "narration": "men of Lukka seize villages in his land year after year. In others, the ruler of Byblos mentions Sherden among the fighting men in his city.",
+     "visual": "Night raid on a small Cypriot coastal village, low ships beached, torches, villagers fleeing up a hill",
+     "animation": "push-in, torch embers",
+     "sfx": "fire crackle, distant shouts, surf",
+     "image_prompt": "Night raid on a small Cypriot coastal village, low ships beached, torches, villagers fleeing up a hill, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 6 seconds: push-in, torch embers; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "C2-05",
+     "start": "3:34",
+     "duration_s": 12,
+     "type": "MAP",
+     "narration": "The Lukka lived on the rugged southwest coast of Anatolia, the region the Greeks later called Lycia. Of all the Sea Peoples, they are the one whose homeland is almost certain.",
+     "visual": "Lukka lands glow blue-grey on southwest Anatolia; later name Lycia appears",
+     "animation": "zoom to Anatolia",
+     "sfx": "parchment",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Lukka lands glow blue-grey on southwest Anatolia; later name Lycia appears"
+    },
+    {
+     "id": "C2-06",
+     "start": "3:46",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "Some seventy-five years later, the Sherden turn up again, in a very different role. At the Battle of Kadesh in 1274 BCE, the bodyguard of Ramesses the Second includes",
+     "visual": "Egyptian army camp at Kadesh, a royal tent guarded by [SHER]s, dust and banners [DATE 1274 BCE in editor]",
+     "animation": "slow lateral track",
+     "sfx": "camp noise, horses, banners flapping",
+     "image_prompt": "Egyptian army camp at Kadesh, a royal tent guarded by Sherden warrior, young Mediterranean man, short dark beard, bronze helmet with two curved horns and a round disc between them, ribbed corselet of bronze strips, short kilt, round bronze shield with studs, long straight bronze sword, painted in the style of a classical oil history paintings, dust and banners [DATE 1274 BCE in editor], classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow lateral track; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "DATE: \"1274 BCE — Battle of Kadesh\""
+    },
+    {
+     "id": "C2-07",
+     "start": "3:51",
+     "duration_s": 6,
+     "type": "ARTEFACT",
+     "narration": "Sherden warriors, easy to spot by their horned helmets. Ramesses boasted that the Sherden had",
+     "visual": "Kadesh relief detail of horned-helmet Sherden guards (real photo, Abu Simbel or Luxor)",
+     "animation": "Ken Burns",
+     "sfx": "stone ambience",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description.",
+     "overlay": "NAMEPLATE: \"Sherden warrior — royal guard of Ramesses II\""
+    },
+    {
+     "id": "C2-08",
+     "start": "3:57",
+     "duration_s": 7,
+     "type": "PAINTING",
+     "narration": "\"come boldly sailing in their warships from the midst of the sea,\" and that he had beaten them. Then he did something clever. [pause 0.5s]",
+     "visual": "A [SHIP-SP] crewed by [SHER]s cutting through a stormy sea, spray over the bow",
+     "animation": "push-in, rain and spray",
+     "sfx": "storm wind, waves, creaking hull",
+     "image_prompt": "A Sea Peoples warship, single mast with a brailed square sail and a crow's nest, curved hull with tall stem and stern posts carved as bird heads, round shields along the rails, painted in the style of a classical oil history painting crewed by Sherden warrior, young Mediterranean man, short dark beard, bronze helmet with two curved horns and a round disc between them, ribbed corselet of bronze strips, short kilt, round bronze shield with studs, long straight bronze sword, painted in the style of a classical oil history paintings cutting through a stormy sea, spray over the bow, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 7 seconds: push-in, rain and spray; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C2-09",
+     "start": "4:04",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "He put them in his army. If you could not stop the sea raiders, you could hire them. Then,",
+     "visual": "A [SHER] standing in ranks among Egyptian spearmen in white kilts, a royal standard above",
+     "animation": "slow push-in",
+     "sfx": "marching feet, drum tap",
+     "image_prompt": "A Sherden warrior, young Mediterranean man, short dark beard, bronze helmet with two curved horns and a round disc between them, ribbed corselet of bronze strips, short kilt, round bronze shield with studs, long straight bronze sword, painted in the style of a classical oil history painting standing in ranks among Egyptian spearmen in white kilts, a royal standard above, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C2-10",
+     "start": "4:09",
+     "duration_s": 13,
+     "type": "MAP",
+     "narration": "in the fifth year of",
+     "visual": "Date c. 1208 BCE; sand-coloured Libyan arrows and blue-grey allied icons push into the western Delta",
+     "animation": "arrows draw on",
+     "sfx": "war drums under parchment",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Date c. 1208 BCE; sand-coloured Libyan arrows and blue-grey allied icons push into the western Delta",
+     "overlay": "DATE: \"c. 1208 BCE — Year 5 of Merneptah\""
+    },
+    {
+     "id": "C2-11",
+     "start": "4:22",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "Merneptah, son of Ramesses the Second, came the first true invasion.",
+     "visual": "[MERN] seated on a throne in a dim columned hall [NAMEPLATE in editor]",
+     "animation": "slow push-in, dust in light shafts",
+     "sfx": "throne room echo",
+     "image_prompt": "Merneptah, elderly Egyptian pharaoh about 65 years old, gaunt lined face, clean-shaven, deep bronze skin, kohl-lined tired eyes, striped blue-and-gold nemes headcloth with a gold cobra at the brow, white linen robe with a broad gold collar, holding a crook and flail, grave and weary expression, painted in the style of a classical oil history painting seated on a throne in a dim columned hall [NAMEPLATE in editor], classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, dust in light shafts; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "NAMEPLATE: \"Merneptah — Pharaoh of Egypt, son of Ramesses II\""
+    },
+    {
+     "id": "C2-12",
+     "start": "4:28",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "A Libyan king named Meryey marched on the western Delta. With him came allies the scribes listed as Ekwesh, Teresh, Lukka, Sherden and Shekelesh, \"northerners coming from all lands.\" Merneptah",
+     "visual": "Libyan warriors with side-locks and ostrich feathers in long patterned cloaks marching across desert, allies in horned helmets among them",
+     "animation": "lateral track, heat haze",
+     "sfx": "marching, desert wind",
+     "image_prompt": "Libyan warriors with side-locks and ostrich feathers in long patterned cloaks marching across desert, allies in horned helmets among them, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: lateral track, heat haze; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C2-13",
+     "start": "4:33",
+     "duration_s": 9,
+     "type": "DIORAMA",
+     "narration": "crushed them at a place called Perire. His great inscription at Karnak",
+     "visual": "Tabletop battle at the edge of the Delta: Egyptian chariot wings encircling a dense infantry mass, dust clouds",
+     "animation": "slow orbit",
+     "sfx": "chariots, clash, horns",
+     "image_prompt": "Tabletop battle at the edge of the Delta: Egyptian chariot wings encircling a dense infantry mass, dust clouds, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 9 seconds: slow orbit; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "C2-14",
+     "start": "4:42",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "counts the enemy dead in thousands. But the same inscription contains a detail that should have worried him. Merneptah says he",
+     "visual": "Egyptian scribes at dusk tallying on papyrus beside piles of captured weapons, sober and quiet",
+     "animation": "slow push-in",
+     "sfx": "wind, reed brush on papyrus",
+     "image_prompt": "Egyptian scribes at dusk tallying on papyrus beside piles of captured weapons, sober and quiet, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C2-15",
+     "start": "4:47",
+     "duration_s": 13,
+     "type": "MAP",
+     "narration": "sent grain by ship to keep the land of the Hittites alive. [pause 1s] The mightiest empire in Anatolia was",
+     "visual": "Ochre grain-ship icons sail from Egypt to the Anatolian coast; Hittite red pulses pale",
+     "animation": "route arrows draw",
+     "sfx": "waves, rope creak",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Ochre grain-ship icons sail from Egypt to the Anatolian coast; Hittite red pulses pale"
+    },
+    {
+     "id": "C2-16",
+     "start": "5:00",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "going hungry. And on the coast between Egypt and the Hittites,",
+     "visual": "Empty stone granary in a Hittite hill city, thin townspeople, dust in the air",
+     "animation": "slow push-in, dust",
+     "sfx": "hollow wind, echo",
+     "image_prompt": "Empty stone granary in a Hittite hill city, thin townspeople, dust in the air, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow push-in, dust; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C2-17",
+     "start": "5:05",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "a king was about to learn what hunger and the sea could do together.",
+     "visual": "The harbour of Ugarit at dusk seen from the hills, ominous clouds over the sea",
+     "animation": "slow push-in, clouds moving",
+     "sfx": "distant thunder, gulls",
+     "image_prompt": "The harbour of Ugarit at dusk seen from the hills, ominous clouds over the sea, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow push-in, clouds moving; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    }
+   ]
+  },
+  {
+   "chapter": "C3",
+   "title": "Chapter III — The Last Letters of Ugarit",
+   "beats": [
+    {
+     "id": "C3-01",
+     "start": "5:10",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'III. The Last Letters of Ugarit'",
+     "animation": "dip from black",
+     "sfx": "hit, parchment",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "C3-02",
+     "start": "5:14",
+     "duration_s": 12,
+     "type": "MAP",
+     "narration": "Ugarit was a city of merchants.",
+     "visual": "Ugarit in teal on the Syrian coast; Hatti red to the north; Cyprus west; Lukka northwest; trade routes draw on",
+     "animation": "routes animate",
+     "sfx": "parchment, harbour ambience",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Ugarit in teal on the Syrian coast; Hatti red to the north; Cyprus west; Lukka northwest; trade routes draw on"
+    },
+    {
+     "id": "C3-03",
+     "start": "5:26",
+     "duration_s": 7,
+     "type": "DIORAMA",
+     "narration": "Its ships carried copper, grain, oil and purple-dyed cloth across the eastern Mediterranean, and",
+     "visual": "Busy harbour of Ugarit: oxhide-shaped copper ingots, amphorae, bolts of purple cloth, merchants and sailors",
+     "animation": "slow lateral track",
+     "sfx": "harbour bustle, gulls, haggling murmur",
+     "image_prompt": "Busy harbour of Ugarit: oxhide-shaped copper ingots, amphorae, bolts of purple cloth, merchants and sailors, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 7 seconds: slow lateral track; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "C3-04",
+     "start": "5:33",
+     "duration_s": 5,
+     "type": "ARTEFACT",
+     "narration": "its archives held thousands of clay tablets in half a dozen languages.",
+     "visual": "Clay tablets from Ugarit (real museum photo, open access)",
+     "animation": "Ken Burns",
+     "sfx": "tablet scrape",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C3-05",
+     "start": "5:38",
+     "duration_s": 7,
+     "type": "PAINTING",
+     "narration": "Its last king was Ammurapi, a loyal vassal of the Hittites. And his archive gives us the Sea Peoples' first appearance in letters written while it was happening.",
+     "visual": "[AMMU] standing in a palace archive room among shelves of clay tablets [NAMEPLATE in editor]",
+     "animation": "slow push-in, lamp flicker",
+     "sfx": "lamp flicker, quiet room",
+     "image_prompt": "Ammurapi, Syrian king of Ugarit about 35 years old, olive skin, thick black curled beard, long black hair bound with a white linen band, long fringed wool robe in deep crimson with blue borders, gold earrings, holding an unbaked clay tablet, anxious and exhausted eyes, lit by oil lamps, painted in the style of a classical oil history painting standing in a palace archive room among shelves of clay tablets [NAMEPLATE in editor], classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 7 seconds: slow push-in, lamp flicker; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "NAMEPLATE: \"Ammurapi — last king of Ugarit\""
+    },
+    {
+     "id": "C3-06",
+     "start": "5:45",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "From the Hittite court came an urgent request. The Great King wanted to question a man of Ugarit who had been",
+     "visual": "[SUPP] in a dim stone throne hall dictating to a kneeling scribe [NAMEPLATE in editor]",
+     "animation": "slow push-in",
+     "sfx": "stone hall echo, stylus on clay",
+     "image_prompt": "Suppiluliuma II, Hittite great king about 45 years old, clean-shaven, fair olive skin, long dark hair falling behind the ears under a close-fitting skullcap, long dark-blue robe with a red mantle, curved shepherd's staff (lituus) in one hand, severe expression, painted in the style of a classical oil history painting in a dim stone throne hall dictating to a kneeling scribe [NAMEPLATE in editor], classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "NAMEPLATE: \"Suppiluliuma II — last known Great King of the Hittites\""
+    },
+    {
+     "id": "C3-07",
+     "start": "5:51",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "held captive by a people called the Shikila. Many scholars link these Shikila to the Shekelesh of the Egyptian lists. People who lived on ships. [pause 0.5s] Not a nation with a capital.",
+     "visual": "A bound young man on the deck of a [SHIP-SP] at night among shadowy raiders, moonlit sea",
+     "animation": "slow push-in, moon glints",
+     "sfx": "creaking deck, waves, muffled voices",
+     "image_prompt": "A bound young man on the deck of a Sea Peoples warship, single mast with a brailed square sail and a crow's nest, curved hull with tall stem and stern posts carved as bird heads, round shields along the rails, painted in the style of a classical oil history painting at night among shadowy raiders, moonlit sea, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, moon glints; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C3-08",
+     "start": "5:57",
+     "duration_s": 7,
+     "type": "CARD",
+     "narration": "",
+     "visual": "QUOTE CARD: RS 34.129 quote",
+     "animation": "slow push on card",
+     "sfx": "low drone"
+    },
+    {
+     "id": "C3-09",
+     "start": "6:04",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "A danger that could appear anywhere along the coast.",
+     "visual": "Blue-grey ship icons blink into view at random points along every coast",
+     "animation": "icons appear one by one",
+     "sfx": "soft pings under parchment",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Blue-grey ship icons blink into view at random points along every coast"
+    },
+    {
+     "id": "C3-10",
+     "start": "6:12",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "Then the danger came to Ugarit. Ammurapi wrote to the king of Cyprus, and his words are some of the most chilling in the ancient world.",
+     "visual": "[AMMU] on the palace roof at dusk, staring at sails on the horizon",
+     "animation": "slow push-in, wind in robe",
+     "sfx": "wind, distant horn",
+     "image_prompt": "Ammurapi, Syrian king of Ugarit about 35 years old, olive skin, thick black curled beard, long black hair bound with a white linen band, long fringed wool robe in deep crimson with blue borders, gold earrings, holding an unbaked clay tablet, anxious and exhausted eyes, lit by oil lamps, painted in the style of a classical oil history painting on the palace roof at dusk, staring at sails on the horizon, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, wind in robe; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C3-11",
+     "start": "6:18",
+     "duration_s": 8,
+     "type": "CARD",
+     "narration": "",
+     "visual": "QUOTE CARD: Ammurapi to the king of Alashiya",
+     "animation": "slow push on card",
+     "sfx": "stylus scratch, low drone, riser"
+    },
+    {
+     "id": "C3-12",
+     "start": "6:26",
+     "duration_s": 8,
+     "type": "DIORAMA",
+     "narration": "Seven ships. [pause 0.5s] That was all it took. Because, as Ammurapi explains in the same letter,",
+     "visual": "Seven [SHIP-SP] beached on a coast beside burning villages, aerial",
+     "animation": "slow orbit, smoke",
+     "sfx": "fire roar, shouts, surf",
+     "image_prompt": "Seven Sea Peoples warship, single mast with a brailed square sail and a crow's nest, curved hull with tall stem and stern posts carved as bird heads, round shields along the rails, painted in the style of a classical oil history painting beached on a coast beside burning villages, aerial, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 8 seconds: slow orbit, smoke; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "C3-13",
+     "start": "6:34",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "his troops were away in the land of the Hittites, and his ships were away in the land of Lukka. The city's defenders were serving the empire, far from home.",
+     "visual": "Arrows show Ugarit's army marching north into Hatti and its fleet sailing to Lukka; the city marker left empty",
+     "animation": "arrows draw",
+     "sfx": "parchment, hollow wind",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Arrows show Ugarit's army marching north into Hatti and its fleet sailing to Lukka; the city marker left empty"
+    },
+    {
+     "id": "C3-14",
+     "start": "6:42",
+     "duration_s": 4,
+     "type": "PAINTING",
+     "narration": "The letters stop. Around 1185 BCE,",
+     "visual": "An unfinished clay tablet on a table, a stylus beside it, smoke drifting in through a doorway",
+     "animation": "very slow push-in, smoke",
+     "sfx": "1 s silence, then fire crackle",
+     "image_prompt": "An unfinished clay tablet on a table, a stylus beside it, smoke drifting in through a doorway, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 4 seconds: very slow push-in, smoke; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "DATE: \"c. 1185 BCE\""
+    },
+    {
+     "id": "C3-15",
+     "start": "6:46",
+     "duration_s": 6,
+     "type": "DIORAMA",
+     "narration": "Ugarit burned, and it was never rebuilt. Arrowheads lay in its streets. In Anatolia, the Hittite capital",
+     "visual": "Aerial view of a walled coastal city burning at night",
+     "animation": "slow drone glide",
+     "sfx": "fire roar, collapsing walls",
+     "image_prompt": "Aerial view of a walled coastal city burning at night, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 6 seconds: slow drone glide; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "C3-16",
+     "start": "6:52",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "Hattusa was abandoned, and the empire vanishes from the written record. We should be careful here. Ammurapi never names the enemy, and not every fallen city was taken by the Sea Peoples. [pause 0.5s] But whoever they were, they were moving south.",
+     "visual": "Date c. 1185 BCE; fire icon on Ugarit; Hittite red drains from Anatolia",
+     "animation": "colour fade",
+     "sfx": "parchment, low rumble",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Date c. 1185 BCE; fire icon on Ugarit; Hittite red drains from Anatolia"
+    },
+    {
+     "id": "C3-17",
+     "start": "7:00",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "Toward Egypt.",
+     "visual": "A fleet of [SHIP-SP] sailing south along a coastline at grey dawn",
+     "animation": "slow push-in, mist",
+     "sfx": "wind in sails, waves",
+     "image_prompt": "A fleet of Sea Peoples warship, single mast with a brailed square sail and a crow's nest, curved hull with tall stem and stern posts carved as bird heads, round shields along the rails, painted in the style of a classical oil history painting sailing south along a coastline at grey dawn, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow push-in, mist; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    }
+   ]
+  },
+  {
+   "chapter": "C4",
+   "title": "Chapter IV — Year Eight",
+   "beats": [
+    {
+     "id": "C4-01",
+     "start": "7:05",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'IV. Year Eight'",
+     "animation": "dip from black",
+     "sfx": "hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "C4-02",
+     "start": "7:09",
+     "duration_s": 12,
+     "type": "MAP",
+     "narration": "Ramesses the Third had been on the throne about eight years, and",
+     "visual": "Date c. 1177 BCE; a blue-grey land column moves down the Levant coast while a blue-grey fleet follows by sea",
+     "animation": "both arrows animate",
+     "sfx": "war drums under parchment",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Date c. 1177 BCE; a blue-grey land column moves down the Levant coast while a blue-grey fleet follows by sea",
+     "overlay": "DATE: \"c. 1177 BCE — Year 8 of Ramesses III\""
+    },
+    {
+     "id": "C4-03",
+     "start": "7:21",
+     "duration_s": 4,
+     "type": "PAINTING",
+     "narration": "he had seen this coming.",
+     "visual": "[RAM3] with generals around a map table in a torch-lit hall, no readable text on the map",
+     "animation": "slow push-in",
+     "sfx": "murmured council, torches",
+     "image_prompt": "Ramesses III, Egyptian pharaoh about 45 years old, lean and upright, clean-shaven, strong aquiline nose, deep bronze skin, eyes lined with black kohl, blue khepresh war crown with a gold cobra at the brow, broad collar of gold and lapis beads, white pleated linen kilt, gold armbands, stern and watchful expression, painted in the style of a classical oil history painting with generals around a map table in a torch-lit hall, no readable text on the map, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 4 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C4-04",
+     "start": "7:25",
+     "duration_s": 4,
+     "type": "PAINTING",
+     "narration": "He fortified his frontier in Djahy, on the coast of Canaan, and",
+     "visual": "Egyptian mudbrick fortress on the coast of Canaan, archers on the walls, sea beyond",
+     "animation": "slow push-in, banners",
+     "sfx": "wind, banners, sentries",
+     "image_prompt": "Egyptian mudbrick fortress on the coast of Canaan, archers on the walls, sea beyond, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 4 seconds: slow push-in, banners; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C4-05",
+     "start": "7:29",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "he packed the mouths of the Nile with warships, soldiers and archers.",
+     "visual": "Gold-ochre ship icons fill the Delta mouths",
+     "animation": "icons pop in",
+     "sfx": "parchment, oars",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Gold-ochre ship icons fill the Delta mouths"
+    },
+    {
+     "id": "C4-06",
+     "start": "7:37",
+     "duration_s": 4,
+     "type": "ARTEFACT",
+     "narration": "The Medinet Habu reliefs show two battles.",
+     "visual": "Medinet Habu land-battle relief, wide (real photo)",
+     "animation": "quick Ken Burns",
+     "sfx": "stone ambience",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C4-07",
+     "start": "7:41",
+     "duration_s": 6,
+     "type": "DIORAMA",
+     "narration": "On land, Egyptian chariots and infantry slam into the invaders' column.",
+     "visual": "Tabletop land battle in Djahy: Egyptian chariots charge a column of warriors and ox-carts on a coastal plain",
+     "animation": "slow orbit, dust",
+     "sfx": "chariots, clash, shouts",
+     "image_prompt": "Tabletop land battle in Djahy: Egyptian chariots charge a column of warriors and ox-carts on a coastal plain, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 6 seconds: slow orbit, dust; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "C4-08",
+     "start": "7:47",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "Warriors in feathered crowns fight beside ox-carts loaded with families. The carts are overturned. [pause 0.5s]",
+     "visual": "A [PELE] defending an ox-cart as an Egyptian chariot bears down on him, dust and arrows",
+     "animation": "fast push-in, dust",
+     "sfx": "horses thunder, shield impact",
+     "image_prompt": "A Peleset warrior, young Mediterranean man, clean-shaven, tall crown of upright reeds or feathers fixed to a patterned headband with a chin strap, ribbed linen corselet, short tasselled kilt, round shield, two short spears, painted in the style of a classical oil history painting defending an ox-cart as an Egyptian chariot bears down on him, dust and arrows, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: fast push-in, dust; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C4-09",
+     "start": "7:52",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "The families are taken.",
+     "visual": "An overturned ox-cart, Egyptian soldiers leading away women and children, sober mood, no gore",
+     "animation": "slow push-in, settling dust",
+     "sfx": "music thins, wind",
+     "image_prompt": "An overturned ox-cart, Egyptian soldiers leading away women and children, sober mood, no gore, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow push-in, settling dust; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C4-10",
+     "start": "7:57",
+     "duration_s": 3,
+     "type": "CARD",
+     "narration": "Then the sea. [pause 1s] [pause 1.5s]",
+     "visual": "Black frame",
+     "animation": "hold black",
+     "sfx": "1.5 s SILENCE"
+    },
+    {
+     "id": "C4-11",
+     "start": "8:00",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "The invaders' ships sail into the river mouths. And the trap closes. Egyptian galleys row out to meet them.",
+     "visual": "Battle plan: blue-grey fleet enters a river mouth; ochre galleys emerge from the reeds and close a ring around it",
+     "animation": "ring animates closed",
+     "sfx": "single horn, oars",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Battle plan: blue-grey fleet enters a river mouth; ochre galleys emerge from the reeds and close a ring around it"
+    },
+    {
+     "id": "C4-12",
+     "start": "8:08",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "Archers on the decks and on the shore pour arrows into the crews.",
+     "visual": "Egyptian archers on a [SHIP-EG] loosing a volley, arrows streaking",
+     "animation": "push-in, arrow streaks",
+     "sfx": "arrow volley whoosh",
+     "image_prompt": "Egyptian archers on a Egyptian war galley, long low hull with a lion-head prow, rows of oars, single mast with a square sail, archers in white kilts on deck, painted in the style of a classical oil history painting loosing a volley, arrows streaking, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: push-in, arrow streaks; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C4-13",
+     "start": "8:13",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "Grappling hooks catch the bird-headed prows and drag the ships over.",
+     "visual": "A grappling hook catching the bird-headed prow of a [SHIP-SP], the ship tipping over",
+     "animation": "push-in, splash particles",
+     "sfx": "rope strain, timber crack, splash",
+     "image_prompt": "A grappling hook catching the bird-headed prow of a Sea Peoples warship, single mast with a brailed square sail and a crow's nest, curved hull with tall stem and stern posts carved as bird heads, round shields along the rails, painted in the style of a classical oil history painting, the ship tipping over, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: push-in, splash particles; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C4-14",
+     "start": "8:18",
+     "duration_s": 4,
+     "type": "DIORAMA",
+     "narration": "Men in horned helmets and feathered crowns fall into the Nile. Pharaoh's inscription describes",
+     "visual": "Aerial: capsized ships, warriors in the water, smoke over the river mouth",
+     "animation": "slow drone glide",
+     "sfx": "splashes, shouts, fire",
+     "image_prompt": "Aerial: capsized ships, warriors in the water, smoke over the river mouth, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 4 seconds: slow drone glide; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "C4-15",
+     "start": "8:22",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "a wall of flame at the river mouths, and a fence of spears on the shore. [pause 0.5s] Nothing got through.",
+     "visual": "Shoreline of Egyptian spearmen with burning braziers at the river mouth, smoke",
+     "animation": "slow lateral track, embers",
+     "sfx": "fire roar, spears clatter",
+     "image_prompt": "Shoreline of Egyptian spearmen with burning braziers at the river mouth, smoke, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow lateral track, embers; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C4-16",
+     "start": "8:27",
+     "duration_s": 4,
+     "type": "PAINTING",
+     "narration": "Ramesses had saved Egypt. And a later papyrus, written in his name, describes what happened to the defeated. Read that again. [pause 0.5s] \"Made ashes.\" And then, in the same breath, settled. Egypt did not wipe the Sea Peoples out. It moved them into fortresses and put them to work. [pause 1s] Which means that if we look in the right places, we should be able to find them.",
+     "visual": "[RAM3] in his chariot on the shore, smoke behind, victorious but grim",
+     "animation": "slow push-in, embers",
+     "sfx": "brass swell, wind",
+     "image_prompt": "Ramesses III, Egyptian pharaoh about 45 years old, lean and upright, clean-shaven, strong aquiline nose, deep bronze skin, eyes lined with black kohl, blue khepresh war crown with a gold cobra at the brow, broad collar of gold and lapis beads, white pleated linen kilt, gold armbands, stern and watchful expression, painted in the style of a classical oil history painting in his chariot on the shore, smoke behind, victorious but grim, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 4 seconds: slow push-in, embers; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C4-17",
+     "start": "8:31",
+     "duration_s": 7,
+     "type": "CARD",
+     "narration": "",
+     "visual": "QUOTE CARD: Papyrus Harris I",
+     "animation": "slow push on card",
+     "sfx": "parchment, low drone"
+    },
+    {
+     "id": "C4-18",
+     "start": "8:38",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "",
+     "visual": "Fortress icons appear in Egypt and southern Canaan; blue-grey figures move into them",
+     "animation": "icons animate",
+     "sfx": "parchment, soft hit on 'settled'",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Fortress icons appear in Egypt and southern Canaan; blue-grey figures move into them"
+    }
+   ]
+  },
+  {
+   "chapter": "C5",
+   "title": "Chapter V — Names Without Homelands",
+   "beats": [
+    {
+     "id": "C5-01",
+     "start": "8:46",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'V. Names Without Homelands'",
+     "animation": "dip from black",
+     "sfx": "hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "C5-02",
+     "start": "8:50",
+     "duration_s": 11,
+     "type": "MAP",
+     "narration": "For more than a century, scholars have tried to",
+     "visual": "Whole Mediterranean; the nine group names float over the sea in slate blue-grey",
+     "animation": "slow drift",
+     "sfx": "parchment",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Whole Mediterranean; the nine group names float over the sea in slate blue-grey"
+    },
+    {
+     "id": "C5-03",
+     "start": "9:01",
+     "duration_s": 6,
+     "type": "ARTEFACT",
+     "narration": "match the Egyptian names to places on the map. Some matches are strong. Many are only guesses.",
+     "visual": "Medinet Habu hieroglyphic text column detail (real photo)",
+     "animation": "Ken Burns",
+     "sfx": "stone ambience",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C5-04",
+     "start": "9:07",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "The Lukka to Lycia, in southwest Anatolia. [pause 0.5s] Strong.",
+     "visual": "Line draws from 'Lukka' to southwest Anatolia; label STRONG",
+     "animation": "line draws",
+     "sfx": "soft confirm hit",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Line draws from 'Lukka' to southwest Anatolia; label STRONG"
+    },
+    {
+     "id": "C5-05",
+     "start": "9:15",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "The Peleset to the Philistines of the Bible. The consonants line up, and the Philistines appear in Canaan at exactly the right time. [pause 0.5s] Strong. The Sherden to Sardinia, where",
+     "visual": "Line draws from 'Peleset' to southern Canaan; label STRONG",
+     "animation": "line draws",
+     "sfx": "soft confirm hit",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Line draws from 'Peleset' to southern Canaan; label STRONG"
+    },
+    {
+     "id": "C5-06",
+     "start": "9:23",
+     "duration_s": 6,
+     "type": "ARTEFACT",
+     "narration": "bronze figurines show warriors in horned helmets. But the arrow may point the other way.",
+     "visual": "Nuragic bronze warrior figurine with horned helmet from Sardinia (real museum photo, open access)",
+     "animation": "slow 360-style pan",
+     "sfx": "metal shimmer",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C5-07",
+     "start": "9:29",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "The Sherden might have reached Sardinia after their wars with Egypt. [pause 0.5s] Possible.",
+     "visual": "Two-headed arrow between 'Sherden' and Sardinia; label POSSIBLE",
+     "animation": "arrow pulses both ways",
+     "sfx": "question tone",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Two-headed arrow between 'Sherden' and Sardinia; label POSSIBLE"
+    },
+    {
+     "id": "C5-08",
+     "start": "9:37",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "The Shekelesh to the Sikels of Sicily. The Teresh to the Tyrsenoi, the Greek name for the Etruscans. [pause 0.5s] Based on sounds alone. Guesses.",
+     "visual": "Dotted lines to Sicily and to Etruria; label GUESS",
+     "animation": "lines draw faintly",
+     "sfx": "soft tick",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Dotted lines to Sicily and to Etruria; label GUESS"
+    },
+    {
+     "id": "C5-09",
+     "start": "9:45",
+     "duration_s": 9,
+     "type": "MAP",
+     "narration": "The Ekwesh to the Achaeans, Homer's Greeks. The Denyen to Homer's Danaans, or to the Danuna, a people of southern Anatolia. [pause 0.5s] Debated. And the Weshesh? [pause 0.5s] No one knows.",
+     "visual": "Dotted lines to Greece and to Cilicia; label DEBATED; 'Weshesh' gets a question mark",
+     "animation": "lines draw, question mark appears",
+     "sfx": "soft tick, short silence",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Dotted lines to Greece and to Cilicia; label DEBATED; 'Weshesh' gets a question mark"
+    },
+    {
+     "id": "C5-10",
+     "start": "9:54",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "Matching names is like matching surnames across three thousand years. It can point you in a direction. It cannot prove a family tree.",
+     "visual": "Weathered stone fragments with worn, illegible carvings half buried in sand at sunset",
+     "animation": "slow push-in, blowing sand",
+     "sfx": "desert wind",
+     "image_prompt": "Weathered stone fragments with worn, illegible carvings half buried in sand at sunset, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, blowing sand; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C5-11",
+     "start": "10:00",
+     "duration_s": 7,
+     "type": "PAINTING",
+     "narration": "For that, you need bones. [pause 1s] And for one of these peoples, we have them.",
+     "visual": "Archaeological trench at dawn, a brush revealing pottery fragments and ancient bones in the soil",
+     "animation": "slow push-in, dust",
+     "sfx": "brush strokes on soil",
+     "image_prompt": "Archaeological trench at dawn, a brush revealing pottery fragments and ancient bones in the soil, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 7 seconds: slow push-in, dust; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    }
+   ]
+  },
+  {
+   "chapter": "C6",
+   "title": "Chapter VI — The Philistine Secret",
+   "beats": [
+    {
+     "id": "C6-01",
+     "start": "10:07",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'VI. The Philistine Secret'",
+     "animation": "dip from black",
+     "sfx": "hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "C6-02",
+     "start": "10:11",
+     "duration_s": 11,
+     "type": "MAP",
+     "narration": "In the early twelfth century BCE, a new culture appears on the southern coast of Canaan. At Ashkelon, Ashdod, Ekron and Gath, archaeologists find",
+     "visual": "Southern coast of Canaan; five city markers appear: Gaza, Ashkelon, Ashdod, Ekron, Gath, in blue-grey",
+     "animation": "markers pop in",
+     "sfx": "parchment, soft hits",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Southern coast of Canaan; five city markers appear: Gaza, Ashkelon, Ashdod, Ekron, Gath, in blue-grey"
+    },
+    {
+     "id": "C6-03",
+     "start": "10:22",
+     "duration_s": 6,
+     "type": "ARTEFACT",
+     "narration": "pottery painted in an Aegean style, but made from local clay. They find",
+     "visual": "Philistine bichrome or Mycenaean IIIC-style pottery (real museum photo, open access)",
+     "animation": "Ken Burns",
+     "sfx": "clay clink",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C6-04",
+     "start": "10:28",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "hearths and loom weights of Aegean types, and far more pig bones than in the towns around them.",
+     "visual": "Interior of an early Philistine house: central hearth, a woman at an upright loom with clay weights, pigs in the courtyard beyond",
+     "animation": "slow push-in, hearth smoke",
+     "sfx": "fire crackle, loom clack, pigs",
+     "image_prompt": "Interior of an early Philistine house: central hearth, a woman at an upright loom with clay weights, pigs in the courtyard beyond, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, hearth smoke; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C6-05",
+     "start": "10:34",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "These are the Philistines. The Peleset of Medinet Habu.",
+     "visual": "A [PELE] standing at the gate of a coastal town with his wife and small child",
+     "animation": "slow push-in",
+     "sfx": "town ambience, sea",
+     "image_prompt": "A Peleset warrior, young Mediterranean man, clean-shaven, tall crown of upright reeds or feathers fixed to a patterned headband with a chin strap, ribbed linen corselet, short tasselled kilt, round shield, two short spears, painted in the style of a classical oil history painting standing at the gate of a coastal town with his wife and small child, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C6-06",
+     "start": "10:40",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "Exactly where Ramesses said he settled his defeated enemies. But did they really come from overseas? Or",
+     "visual": "Arrow from the Nile Delta labelled 'settled' curves to southern Canaan",
+     "animation": "arrow draws",
+     "sfx": "parchment",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Arrow from the Nile Delta labelled 'settled' curves to southern Canaan"
+    },
+    {
+     "id": "C6-07",
+     "start": "10:48",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "did local people simply adopt a foreign fashion?",
+     "visual": "A local Canaanite potter at a wheel copying an Aegean bird motif onto a bowl",
+     "animation": "slow push-in",
+     "sfx": "potter's wheel hum",
+     "image_prompt": "A local Canaanite potter at a wheel copying an Aegean bird motif onto a bowl, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C6-08",
+     "start": "10:54",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "In 2019, a team of geneticists and archaeologists published DNA from ten people",
+     "visual": "Modern genetics lab, a scientist holding a small sample tube to the light, rendered as an oil painting",
+     "animation": "slow push-in [NAMEPLATE in editor]",
+     "sfx": "lab hum, soft glass clink",
+     "image_prompt": "Modern genetics lab, a scientist holding a small sample tube to the light, rendered as an oil painting, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in [NAMEPLATE in editor]; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "NAMEPLATE: \"Ashkelon, 2019 — ancient DNA study\""
+    },
+    {
+     "id": "C6-09",
+     "start": "11:00",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "buried at Ashkelon across about six hundred years.",
+     "visual": "Excavation beside the sea at Ashkelon, archaeologists in sun hats around a trench",
+     "animation": "lateral track",
+     "sfx": "sea breeze, trowels",
+     "image_prompt": "Excavation beside the sea at Ashkelon, archaeologists in sun hats around a trench, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: lateral track; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "DATE: \"Published 2019\""
+    },
+    {
+     "id": "C6-10",
+     "start": "11:06",
+     "duration_s": 7,
+     "type": "CARD",
+     "narration": "(continues)",
+     "visual": "Number card: 10 people · 4 infants · about 200 years",
+     "animation": "numbers count up",
+     "sfx": "soft hits"
+    },
+    {
+     "id": "C6-11",
+     "start": "11:13",
+     "duration_s": 7,
+     "type": "PAINTING",
+     "narration": "Four of them were infants, buried beneath the floors of houses from the early Philistine town. [pause 1s] And those four children carried something their city's Bronze Age ancestors did not. A share of",
+     "visual": "A small wrapped infant burial beneath the floor of a house, oil lamp beside it, tender and respectful",
+     "animation": "very slow push-in, lamp flicker",
+     "sfx": "near silence, lamp hiss",
+     "image_prompt": "A small wrapped infant burial beneath the floor of a house, oil lamp beside it, tender and respectful, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 7 seconds: very slow push-in, lamp flicker; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C6-12",
+     "start": "11:20",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "European-related ancestry, best matched by populations of southern Europe. Within two centuries, that signal had faded, absorbed into the local population. So a migration did happen. People came from the west, settled,",
+     "visual": "Faint dotted lines from southern Europe (Crete, Sardinia, Iberia shaded softly) to Ashkelon, then fading",
+     "animation": "lines draw, then fade",
+     "sfx": "parchment, soft swell",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Faint dotted lines from southern Europe (Crete, Sardinia, Iberia shaded softly) to Ashkelon, then fading"
+    },
+    {
+     "id": "C6-13",
+     "start": "11:28",
+     "duration_s": 4,
+     "type": "PAINTING",
+     "narration": "married their neighbours, and within a few generations their DNA blended in. [pause 0.5s] But they kept their name. And their name outlived their DNA.",
+     "visual": "Several generations of a family in a Philistine courtyard, mixed Aegean and Canaanite dress, evening light",
+     "animation": "slow push-in",
+     "sfx": "family murmur, evening birds",
+     "image_prompt": "Several generations of a family in a Philistine courtyard, mixed Aegean and Canaanite dress, evening light, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 4 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    }
+   ]
+  },
+  {
+   "chapter": "C7",
+   "title": "Aftermath — Raiders or Refugees?",
+   "beats": [
+    {
+     "id": "C7-01",
+     "start": "11:32",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'VII. Raiders or Refugees?'",
+     "animation": "dip from black",
+     "sfx": "hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "C7-02",
+     "start": "11:36",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "For a long time, the story was simple. A barbarian horde swept out of nowhere and destroyed civilization.",
+     "visual": "A dramatic Romantic-era style scene of a barbarian horde over a burning city, deliberately theatrical and exaggerated",
+     "animation": "push-in, embers",
+     "sfx": "roar, fire",
+     "image_prompt": "A dramatic Romantic-era style scene of a barbarian horde over a burning city, deliberately theatrical and exaggerated, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: push-in, embers; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C7-03",
+     "start": "11:41",
+     "duration_s": 14,
+     "type": "MAP",
+     "narration": "Most historians today tell it differently.",
+     "visual": "Eastern Mediterranean c. 1250 to 1100 BCE; drought hatching spreads, earthquake icons pulse, trade routes snap",
+     "animation": "overlays animate one by one",
+     "sfx": "parchment, rumble, snaps",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Eastern Mediterranean c. 1250 to 1100 BCE; drought hatching spreads, earthquake icons pulse, trade routes snap"
+    },
+    {
+     "id": "C7-04",
+     "start": "11:55",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "Pollen in lake sediments points to a long dry spell. Letters beg for grain.",
+     "visual": "Cracked dry fields with withered barley under a white sun",
+     "animation": "slow push-in, heat haze",
+     "sfx": "dry wind, insects",
+     "image_prompt": "Cracked dry fields with withered barley under a white sun, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, heat haze; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C7-05",
+     "start": "12:01",
+     "duration_s": 6,
+     "type": "DIORAMA",
+     "narration": "Earthquakes struck.",
+     "visual": "Earthquake-damaged palace: toppled columns, cracked walls, dust still falling",
+     "animation": "slow push-in, falling dust",
+     "sfx": "rumble, stone falls",
+     "image_prompt": "Earthquake-damaged palace: toppled columns, cracked walls, dust still falling, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 6 seconds: slow push-in, falling dust; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "C7-06",
+     "start": "12:07",
+     "duration_s": 8,
+     "type": "MAP",
+     "narration": "Trade networks that moved copper and tin broke down, and kingdoms built on that trade began to fail. In that world, the Sea Peoples may have been both a symptom and a cause. Some were raiders. Some were mercenaries.",
+     "visual": "Copper and tin routes from Cyprus and the east break into fragments",
+     "animation": "lines snap",
+     "sfx": "parchment, snaps",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Copper and tin routes from Cyprus and the east break into fragments"
+    },
+    {
+     "id": "C7-07",
+     "start": "12:15",
+     "duration_s": 7,
+     "type": "DIORAMA",
+     "narration": "Some were families on ox-carts, looking for somewhere to live. [pause 0.5s] They did not end the Bronze Age alone. But they were",
+     "visual": "Aerial of a long ox-cart column crossing hills at sunset, ships along the coast below",
+     "animation": "slow drone glide",
+     "sfx": "wind, wheels, distant oxen",
+     "image_prompt": "Aerial of a long ox-cart column crossing hills at sunset, ships along the coast below, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 7 seconds: slow drone glide; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "C7-08",
+     "start": "12:22",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "the moment the collapse arrived at Egypt's door. And Egypt's victory did not last. Ramesses the Third's later years brought grain shortages and",
+     "visual": "A [SHER] and a [PELE] on a beach looking at Egypt's coast at dusk",
+     "animation": "slow push-in",
+     "sfx": "waves, wind",
+     "image_prompt": "A Sherden warrior, young Mediterranean man, short dark beard, bronze helmet with two curved horns and a round disc between them, ribbed corselet of bronze strips, short kilt, round bronze shield with studs, long straight bronze sword, painted in the style of a classical oil history painting and a Peleset warrior, young Mediterranean man, clean-shaven, tall crown of upright reeds or feathers fixed to a patterned headband with a chin strap, ribbed linen corselet, short tasselled kilt, round shield, two short spears, painted in the style of a classical oil history painting on a beach looking at Egypt's coast at dusk, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C7-09",
+     "start": "12:28",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "the first recorded workers' strike in history. Then",
+     "visual": "Egyptian tomb workers sitting in protest outside a temple gate, officials arguing [DATE c. 1157 BCE in editor]",
+     "animation": "lateral track",
+     "sfx": "crowd murmur",
+     "image_prompt": "Egyptian tomb workers sitting in protest outside a temple gate, officials arguing [DATE c. 1157 BCE in editor], classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: lateral track; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "DATE: \"c. 1155 BCE\""
+    },
+    {
+     "id": "C7-10",
+     "start": "12:34",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "a plot in his own household. In 2012,",
+     "visual": "A dark palace corridor, figures whispering in shadow, a blade glinting, no gore",
+     "animation": "slow push-in, lamp flicker",
+     "sfx": "whispers, heartbeat",
+     "image_prompt": "A dark palace corridor, figures whispering in shadow, a blade glinting, no gore, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in, lamp flicker; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "C7-11",
+     "start": "12:40",
+     "duration_s": 6,
+     "type": "ARTEFACT",
+     "narration": "CT scans of his mummy revealed a deep cut across his throat. [pause 1s] The pharaoh who stopped the Sea Peoples was murdered in his own palace.",
+     "visual": "Ramesses III mummy face (historic public-domain photo, 1912)",
+     "animation": "very slow push-in",
+     "sfx": "silence, low drone",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "C7-12",
+     "start": "12:46",
+     "duration_s": 11,
+     "type": "MAP",
+     "narration": "Egypt slowly lost its hold on Canaan. And the Philistine cities grew into a power of their own, so lasting that Greek writers later named the whole coast after them.",
+     "visual": "Gold-ochre retreats from Canaan; blue-grey Philistine area grows on the southern coast",
+     "animation": "colour shift",
+     "sfx": "parchment",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Gold-ochre retreats from Canaan; blue-grey Philistine area grows on the southern coast"
+    }
+   ]
+  },
+  {
+   "chapter": "EP",
+   "title": "Epilogue — The Envoy and the Eleven Ships",
+   "beats": [
+    {
+     "id": "EP-01",
+     "start": "12:57",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'Epilogue'",
+     "animation": "dip from black",
+     "sfx": "hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "EP-02",
+     "start": "13:01",
+     "duration_s": 12,
+     "type": "MAP",
+     "narration": "About a century after Year Eight,",
+     "visual": "Date c. 1070 BCE; dotted route from Thebes down the Nile, along the coast to Dor and on to Byblos",
+     "animation": "route draws",
+     "sfx": "parchment, sea",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Date c. 1070 BCE; dotted route from Thebes down the Nile, along the coast to Dor and on to Byblos",
+     "overlay": "DATE: \"c. 1070 BCE\""
+    },
+    {
+     "id": "EP-03",
+     "start": "13:13",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "an Egyptian named Wenamun sailed from Thebes to buy cedar for the sacred boat of the god Amun. On the way",
+     "visual": "[WENA] boarding a small ship at a Nile quay [NAMEPLATE in editor]",
+     "animation": "slow push-in",
+     "sfx": "quay bustle",
+     "image_prompt": "Wenamun, Egyptian temple envoy about 45 years old, shaved head, deep bronze skin, plain white linen robe, small leather purse at his belt, anxious and indignant expression, painted in the style of a classical oil history painting boarding a small ship at a Nile quay [NAMEPLATE in editor], classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements.",
+     "overlay": "NAMEPLATE: \"Wenamun — envoy of the temple of Amun\""
+    },
+    {
+     "id": "EP-04",
+     "start": "13:18",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "he stopped at Dor, which his report calls a town of the Tjeker. Its prince, Beder, sent him fifty loaves, a jug of wine and a leg of beef. [pause 0.5s] Then a man from Wenamun's own ship",
+     "visual": "Dor harbour: servants carrying loaves, a jug of wine and an ox haunch to [WENA]",
+     "animation": "lateral track",
+     "sfx": "harbour, footsteps",
+     "image_prompt": "Dor harbour: servants carrying loaves, a jug of wine and an ox haunch to Wenamun, Egyptian temple envoy about 45 years old, shaved head, deep bronze skin, plain white linen robe, small leather purse at his belt, anxious and indignant expression, painted in the style of a classical oil history painting, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: lateral track; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "EP-05",
+     "start": "13:23",
+     "duration_s": 5,
+     "type": "PAINTING",
+     "narration": "stole his silver. Later,",
+     "visual": "A sailor slipping away at night with a leather purse, moonlit deck",
+     "animation": "quick push-in",
+     "sfx": "creak, footsteps, splash",
+     "image_prompt": "A sailor slipping away at night with a leather purse, moonlit deck, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 5 seconds: quick push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "EP-06",
+     "start": "13:28",
+     "duration_s": 10,
+     "type": "MAP",
+     "narration": "on the beach at Byblos,",
+     "visual": "Route arrives at Byblos; the cedar forests of Lebanon marked inland",
+     "animation": "zoom",
+     "sfx": "parchment",
+     "editor_map": "Aged parchment map, hand-drawn cartography, muted terrain, serif labels added in editor. Faction colours: Egypt gold-ochre, Hittites dark red, Ugarit/Levant city-states teal, Sea Peoples slate blue-grey, Libyans sand. Date label top-left. Route arrives at Byblos; the cedar forests of Lebanon marked inland"
+    },
+    {
+     "id": "EP-07",
+     "start": "13:38",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "Wenamun looked up and saw",
+     "visual": "[WENA] on the beach at Byblos looking out to sea, cedar logs stacked behind him",
+     "animation": "slow push-in",
+     "sfx": "surf, gulls",
+     "image_prompt": "Wenamun, Egyptian temple envoy about 45 years old, shaved head, deep bronze skin, plain white linen robe, small leather purse at his belt, anxious and indignant expression, painted in the style of a classical oil history painting on the beach at Byblos looking out to sea, cedar logs stacked behind him, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "EP-08",
+     "start": "13:44",
+     "duration_s": 7,
+     "type": "DIORAMA",
+     "narration": "eleven Tjeker ships coming in from the sea, sent to arrest him. [pause 0.5s] And by his own account, the envoy of mighty Egypt",
+     "visual": "Eleven [SHIP-SP] rowing and sailing into Byblos harbour, aerial",
+     "animation": "slow drone glide",
+     "sfx": "oars, sails, horn",
+     "image_prompt": "Eleven Sea Peoples warship, single mast with a brailed square sail and a crow's nest, curved hull with tall stem and stern posts carved as bird heads, round shields along the rails, painted in the style of a classical oil history painting rowing and sailing into Byblos harbour, aerial, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 7 seconds: slow drone glide; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "EP-09",
+     "start": "13:51",
+     "duration_s": 6,
+     "type": "PAINTING",
+     "narration": "sat down on the shore and wept.",
+     "visual": "[WENA] sitting on the sand with his head in his hands",
+     "animation": "very slow push-in",
+     "sfx": "surf, soft wind",
+     "image_prompt": "Wenamun, Egyptian temple envoy about 45 years old, shaved head, deep bronze skin, plain white linen robe, small leather purse at his belt, anxious and indignant expression, painted in the style of a classical oil history painting sitting on the sand with his head in his hands, classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "motion_prompt": "Animate this painting for 6 seconds: very slow push-in; subtle natural motion only, keep every face, costume and object exactly as in the image, no text, no new elements."
+    },
+    {
+     "id": "EP-10",
+     "start": "13:57",
+     "duration_s": 5,
+     "type": "ARTEFACT",
+     "narration": "The Tjeker. One of the peoples Ramesses claimed to have turned to ashes. [pause 1s] A hundred years later, they were",
+     "visual": "Medinet Habu relief of feathered-headdress captives (callback, real photo)",
+     "animation": "Ken Burns",
+     "sfx": "stone ambience",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "EP-11",
+     "start": "14:02",
+     "duration_s": 6,
+     "type": "DIORAMA",
+     "narration": "running harbours and hunting Egypt's envoys across the sea.",
+     "visual": "A thriving coastal harbour town with Sea Peoples ships and families, golden light",
+     "animation": "slow lateral track",
+     "sfx": "harbour bustle",
+     "image_prompt": "A thriving coastal harbour town with Sea Peoples ships and families, golden light, aerial three-quarter view of a detailed living tabletop diorama in the style of a strategy game, miniature figures and ships on sculpted terrain, painterly hand-made textures, muted desaturated palette with fire and smoke as the only saturated accents, soft film grain, cinematic 16:9, no text, no letters, no watermark",
+     "motion_prompt": "Animate this diorama for 6 seconds: slow lateral track; smoke and fire move gently, miniature figures make small movements, no text."
+    },
+    {
+     "id": "EP-12",
+     "start": "14:08",
+     "duration_s": 5,
+     "type": "ARTEFACT",
+     "narration": "Egypt carved their faces to prove it had beaten them. [pause 0.5s] But the Sea Peoples never disappeared. [pause 1s] They simply stopped being invaders, and became neighbours. They left us faces, names and bones. Some of their neighbours left us something stranger:",
+     "visual": "Close detail of a Medinet Habu captive face (callback to the cold open)",
+     "animation": "slow push-in, light vignette",
+     "sfx": "wind through stone, choir swell",
+     "source_note": "Use a public-domain or open-access image; record the credit in the description."
+    },
+    {
+     "id": "EP-13",
+     "start": "14:13",
+     "duration_s": 6,
+     "type": "CARD",
+     "narration": "writing that, to this day, no one can read.",
+     "visual": "END CARD: a clay tablet with undeciphered signs, 'Next: The Bronze Age Writing No One Can Read' added in editor",
+     "animation": "slow push",
+     "sfx": "final soft hit"
+    }
+   ]
+  }
+ ],
+ "music_cues": [
+  {
+   "cue": "MX01",
+   "entry": "0:00",
+   "mood": "tension → action → mystery",
+   "merged_from": [
+    "M01",
+    "M02",
+    "M03"
+   ]
+  },
+  {
+   "cue": "MX02",
+   "entry": "1:26",
+   "mood": "mystery → context",
+   "merged_from": [
+    "M04",
+    "M05"
+   ]
+  },
+  {
+   "cue": "MX03",
+   "entry": "3:04",
+   "mood": "context",
+   "merged_from": [
+    "M06"
+   ]
+  },
+  {
+   "cue": "MX04",
+   "entry": "4:09",
+   "mood": "tension → tension (ominous)",
+   "merged_from": [
+    "M07",
+    "M08"
+   ]
+  },
+  {
+   "cue": "MX05",
+   "entry": "5:10",
+   "mood": "context → tension",
+   "merged_from": [
+    "M09"
+   ]
+  },
+  {
+   "cue": "MX06",
+   "entry": "6:12",
+   "mood": "tension → action → grief",
+   "merged_from": [
+    "M10",
+    "M11"
+   ]
+  },
+  {
+   "cue": "MX07",
+   "entry": "7:05",
+   "mood": "tension → action",
+   "merged_from": [
+    "M12",
+    "M13"
+   ]
+  },
+  {
+   "cue": "MX08",
+   "entry": "7:57",
+   "mood": "silence → action → triumph → mystery",
+   "merged_from": [
+    "M14",
+    "M15"
+   ]
+  },
+  {
+   "cue": "MX09",
+   "entry": "8:46",
+   "mood": "mystery → reflection",
+   "merged_from": [
+    "M16",
+    "M17"
+   ]
+  },
+  {
+   "cue": "MX10",
+   "entry": "10:07",
+   "mood": "discovery → reflection",
+   "merged_from": [
+    "M18",
+    "M19"
+   ]
+  },
+  {
+   "cue": "MX11",
+   "entry": "11:32",
+   "mood": "reflection → grief",
+   "merged_from": [
+    "M20",
+    "M21"
+   ]
+  },
+  {
+   "cue": "MX12",
+   "entry": "12:57",
+   "mood": "reflection, wry → reflection → mystery",
+   "merged_from": [
+    "M22",
+    "M23"
+   ]
+  }
+ ]
+}
