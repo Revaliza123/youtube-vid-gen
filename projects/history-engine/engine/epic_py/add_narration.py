@@ -116,8 +116,16 @@ def main() -> None:
     script = kit / "mix_filter.txt"
     script.write_text(";\n".join(filters), encoding="utf-8")
     mixf = kit / "mix.wav"
-    subprocess.run([ffmpeg(), "-y", "-hide_banner", "-loglevel", "error", *inputs, "-filter_complex_script", str(script),
-                    "-map", "[out]", "-ac", "2", "-ar", "48000", str(mixf)], check=True)
+    tail = ["-map", "[out]", "-ac", "2", "-ar", "48000", str(mixf)]
+    base = [ffmpeg(), "-y", "-hide_banner", "-loglevel", "error", *inputs]
+    # ffmpeg 7+ reads a filter graph from a file with "-/filter_complex"; older builds only know
+    # "-filter_complex_script" (removed in newer releases). Try the new form first, then the old one.
+    for opt in ("-/filter_complex", "-filter_complex_script"):
+        r = subprocess.run([*base, opt, str(script), *tail])
+        if r.returncode == 0:
+            break
+    else:
+        raise SystemExit("ffmpeg could not mix the narration; see the error above")
     cmd = [ffmpeg(), "-y", "-hide_banner", "-loglevel", "error", "-i", str(video), "-i", str(mixf)]
     srt = kit / "subtitles.srt"
     if srt.exists():
