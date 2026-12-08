@@ -297,7 +297,8 @@ def main(argv=None):
             subprocess.run([_ffmpeg(), "-y", "-hide_banner", "-loglevel", "error", "-ss", str(a.start / tl["fps"]),
                             "-t", str((end - a.start) / tl["fps"]), "-i", str(mixf), str(audio)], check=True)
         srt = ep / "build" / "subtitles.srt"
-        epic_audio.mux(silent, audio, out, srt if (not a.start and end == tl["durationInFrames"] and srt.exists()) else None)
+        epic_audio.mux(silent, audio, out, srt if (not a.start and end == tl["durationInFrames"] and srt.exists()) else None,
+                       duration=(end - a.start) / tl["fps"])
     print(out, f"({(time.time() - t0) / 60:.1f} min)")
 
 

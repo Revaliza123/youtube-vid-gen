@@ -131,13 +131,17 @@ def mix(episode_dir: Path, total_s: float, narration: bool = True, out: Path | N
     return out
 
 
-def mux(video: Path, audio: Path, out: Path, srt: Path | None = None) -> Path:
+def mux(video: Path, audio: Path, out: Path, srt: Path | None = None, duration: float | None = None) -> Path:
+    # -shortest also counts the subtitle track, which ends at the last caption and would cut the
+    # outro; with a known length, trim to it instead.
     ffmpeg = get_ffmpeg_exe()
     cmd = [ffmpeg, "-y", "-hide_banner", "-loglevel", "error", "-i", str(video), "-i", str(audio)]
     if srt and srt.exists():
         cmd += ["-i", str(srt), "-map", "0:v", "-map", "1:a", "-map", "2:s", "-c:s", "mov_text", "-metadata:s:s:0", "language=eng"]
     else:
         cmd += ["-map", "0:v", "-map", "1:a"]
-    cmd += ["-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", str(out)]
+    cmd += ["-c:v", "copy", "-c:a", "aac", "-b:a", "256k"]
+    cmd += ["-t", f"{duration:.3f}"] if duration else ["-shortest"]
+    cmd += ["-movflags", "+faststart", str(out)]
     subprocess.run(cmd, check=True)
     return out
