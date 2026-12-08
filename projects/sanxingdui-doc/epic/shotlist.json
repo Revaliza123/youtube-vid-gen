@@ -1,0 +1,1813 @@
+{
+ "video": "Sanxingdui: The Bronze Age City That Shouldn't Exist",
+ "channel": "History Unfolded",
+ "chapters": [
+  {
+   "chapter": "CO",
+   "title": "Cold open",
+   "beats": [
+    {
+     "id": "CO-01",
+     "start": "0:00.0",
+     "duration_s": 10.0,
+     "type": "MAP",
+     "narration": "In the decades after 1200 BC, the world of the eastern Mediterranean is on fire. [pause 0.5s] The Hittite capital stands empty. Ugarit is ash.",
+     "visual": "Eastern Mediterranean on aged parchment, Late Bronze Age; fire icons ignite one by one on Hattusa, Ugarit, Mycenae, Pylos; date label 'c. 1200-1150 BC' bottom-left",
+     "animation": "slow push-in from wide sea to Anatolian coast",
+     "sfx": "parchment rustle; distant fire crackle swelling; low wind"
+    },
+    {
+     "id": "CO-02",
+     "start": "0:10.0",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "Egypt is fighting for its life against raiders from the sea.",
+     "visual": "",
+     "animation": "slow push-in toward the burning ships",
+     "sfx": "bow twangs; arrow volleys; waves; distant shouts",
+     "image_prompt": "Egyptian archers in white linen kilts loosing arrows from a shoreline at foreign warships with bird-head prows, some ships burning, churning sea, stormy amber sky. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CO-03",
+     "start": "0:14.6",
+     "duration_s": 9.2,
+     "type": "MAP",
+     "narration": "But more than six thousand kilometres to the east, behind a ring of mountains, another Bronze Age world is still standing. [pause 0.5s]",
+     "visual": "Camera pulls east across Asia from the Mediterranean to the Sichuan Basin; the basin glows softly, ringed by mountains; distance line '> 6,000 km' draws on",
+     "animation": "long eastward glide, then tilt down",
+     "sfx": "whoosh transition; parchment slide; low drone enters"
+    },
+    {
+     "id": "CO-04",
+     "start": "0:23.8",
+     "duration_s": 5.4,
+     "type": "DIORAMA",
+     "narration": "And it is about to do something no one has ever fully explained.",
+     "visual": "",
+     "animation": "slow drone glide over the ramparts",
+     "sfx": "birdsong; river murmur; distant bronze bell",
+     "image_prompt": "Aerial view of a Bronze Age walled city in a green river plain at dawn, mist in the mountains around it. A Bronze Age walled city in a green river plain, c. 1100 BC, massive sloping earthen ramparts, a river flowing through the middle, timber-and-thatch halls on raised platforms, rice paddies outside the walls, mountains on the horizon, morning haze. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CO-05",
+     "start": "0:29.2",
+     "duration_s": 7.9,
+     "type": "PAINTING",
+     "narration": "In a walled city in what is now western China, someone gathers the most sacred treasures of their people.",
+     "visual": "",
+     "animation": "slow push-in on the priest",
+     "sfx": "torches crackle; slow footsteps on packed earth",
+     "image_prompt": "Inside a torchlit timber hall, a priest stands before a row of bronze heads and a colossal mask on a timber frame. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. A colossal bronze mask with a green-gold patina, more than a metre wide, enormous wing-like ears, a wide closed-lip smile, and cylindrical eyes projecting forward from the face, mounted on a timber frame. A life-size bronze head with an elongated face, almond-shaped eyes, a straight nose and thin lips, a flat-topped cap, part of the face covered by a thin mask of beaten gold, green patina, triangular neck edge. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CO-06",
+     "start": "0:37.1",
+     "duration_s": 8.4,
+     "type": "ARTEFACT",
+     "narration": "Bronze faces more than a metre wide. A bronze tree full of birds. Dozens of heads with staring eyes. [pause 0.5s]",
+     "visual": "Three-cut montage of real museum photographs, 2-3 s each: the great protruding-eye mask, Bronze Tree No. 1, a row of bronze heads (Sanxingdui Museum / Wikimedia Commons)",
+     "animation": "Ken Burns push-in on each, 2-3 s per cut",
+     "sfx": "metallic resonance hit on each cut"
+    },
+    {
+     "id": "CO-07",
+     "start": "0:45.5",
+     "duration_s": 5.5,
+     "type": "PAINTING",
+     "narration": "And they break them. [pause 0.5s] They burn them. They lay them in pits,",
+     "visual": "",
+     "animation": "slow push-in, freeze on the raised hammer",
+     "sfx": "breath held; then a heavy metallic CLANG on 'break'",
+     "image_prompt": "Close view of rough hands raising a stone hammer over a bronze head lying on the ground, a fire burning behind it. A life-size bronze head with an elongated face, almond-shaped eyes, a straight nose and thin lips, a flat-topped cap, part of the face covered by a thin mask of beaten gold, green patina, triangular neck edge. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CO-08",
+     "start": "0:51.0",
+     "duration_s": 4.7,
+     "type": "PAINTING",
+     "narration": "cover them with ash and earth, and walk away. [pause 1s]",
+     "visual": "",
+     "animation": "slow pull-out",
+     "sfx": "fire roar fading; shovel scrapes; footsteps receding; 1 s silence",
+     "image_prompt": "Robed figures with torches walking away from smoking pits into the dark. Rectangular ritual pits dug into yellow-brown earth inside the walled city at night, filled with broken bronze heads, twisted bronze branches, folded gold foil and pale elephant tusks, a layer of grey ash, torchlight and drifting embers, robed figures at the edges. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CO-09",
+     "start": "0:55.7",
+     "duration_s": 7.4,
+     "type": "DIORAMA",
+     "narration": "For three thousand years, the pits stay sealed. No chronicle describes the city. No inscription gives its name.",
+     "visual": "",
+     "animation": "static high angle, time-lapse",
+     "sfx": "wind; seasons ambience cycling; clock-like low pulse",
+     "image_prompt": "Time-lapse over the same patch of ground: the pits filled, grass grows, rice fields appear, seasons cycle over three thousand years. A Bronze Age walled city in a green river plain, c. 1100 BC, massive sloping earthen ramparts, a river flowing through the middle, timber-and-thatch halls on raised platforms, rice paddies outside the walls, mountains on the horizon, morning haze. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CO-10",
+     "start": "1:03.1",
+     "duration_s": 5.8,
+     "type": "PAINTING",
+     "narration": "Then, in the summer of 1986, workers digging clay for a brickyard strike bronze.",
+     "visual": "",
+     "animation": "slow push-in on the shovel tip",
+     "sfx": "cicadas; shovel scrape; a dull metallic clink",
+     "image_prompt": "A reddish clay pit in hazy summer heat; one shovel hits a green bronze edge in the clay. Chinese brickyard workers of 1986 in faded blue work jackets and straw hats, shovels and woven baskets, standing in a reddish clay pit under hazy summer light, seen from behind and at a distance, faces not visible. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "overlay": "DATE: \"Summer 1986\""
+    },
+    {
+     "id": "CO-11",
+     "start": "1:08.9",
+     "duration_s": 6.4,
+     "type": "MAP",
+     "narration": "What they found would force historians to redraw the map of ancient China. [pause 1s]",
+     "visual": "An old-style textbook map of China: only the Yellow River glows; then the Sichuan Basin flickers alight",
+     "animation": "slow zoom out",
+     "sfx": "riser builds; parchment rustle"
+    },
+    {
+     "id": "CO-12",
+     "start": "1:15.3",
+     "duration_s": 4.6,
+     "type": "ARTEFACT",
+     "narration": "Because by everything they thought they knew, this city shouldn't exist.",
+     "visual": "Real photograph of the great protruding-eye mask: extreme slow push-in to the projecting eyes",
+     "animation": "slow push-in",
+     "sfx": "1 s silence on the pause, then a deep impact on 'shouldn't exist'"
+    },
+    {
+     "id": "CO-13",
+     "start": "1:19.9",
+     "duration_s": 5,
+     "type": "CARD",
+     "narration": "",
+     "visual": "TITLE CARD: 'SANXINGDUI - The Bronze Age City That Shouldn't Exist', serif, dark parchment, thin ornate frame",
+     "animation": "slow push-in",
+     "sfx": "music HIT; low bronze gong tail"
+    }
+   ]
+  },
+  {
+   "chapter": "CI",
+   "title": "I — The Farmer's Ditch",
+   "beats": [
+    {
+     "id": "CI-01",
+     "start": "1:24.9",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'I. The Farmer's Ditch'",
+     "animation": "slow push-in",
+     "sfx": "soft hit; parchment",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "CI-02",
+     "start": "1:28.9",
+     "duration_s": 8.3,
+     "type": "MAP",
+     "narration": "The story begins with a ditch. In the late 1920s, a villager near Guanghan, about forty kilometres north of Chengdu,",
+     "visual": "Sichuan Basin map; Chengdu and Guanghan labelled; three tiny mounds beside a river; date label 'Late 1920s'",
+     "animation": "zoom from basin to Guanghan",
+     "sfx": "parchment rustle; quill scratch on labels"
+    },
+    {
+     "id": "CI-03",
+     "start": "1:37.2",
+     "duration_s": 4.1,
+     "type": "PAINTING",
+     "narration": "is digging beside his house. His name is Yan Daocheng.",
+     "visual": "",
+     "animation": "slow parallax right",
+     "sfx": "spade into wet soil; rain on bamboo leaves; chickens",
+     "image_prompt": "Wide view of a farmer digging a ditch beside his farmhouse. A Sichuan farmer of the late 1920s, lean and sun-darkened, in a faded indigo cotton jacket and loose trousers rolled to the knee, a white cloth head wrap, standing ankle-deep in a muddy ditch with an iron spade, green bamboo and a mud-brick farmhouse behind him, soft overcast light. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "overlay": "NAMEPLATE: \"Yan Daocheng — villager, Guanghan\""
+    },
+    {
+     "id": "CI-04",
+     "start": "1:41.3",
+     "duration_s": 7.9,
+     "type": "PAINTING",
+     "narration": "His spade hits stone, then jade: a whole cache of polished blades, discs and rings, packed into the earth.",
+     "visual": "",
+     "animation": "slow push-in on the jade",
+     "sfx": "spade hits stone (clack); jade clinks softly",
+     "image_prompt": "Close view of muddy hands pulling a pale green jade disc and polished jade blades out of the wet earth. A Sichuan farmer of the late 1920s, lean and sun-darkened, in a faded indigo cotton jacket and loose trousers rolled to the knee, a white cloth head wrap, standing ankle-deep in a muddy ditch with an iron spade, green bamboo and a mud-brick farmhouse behind him, soft overcast light. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CI-05",
+     "start": "1:49.2",
+     "duration_s": 5.9,
+     "type": "CARD",
+     "narration": "The date was long given as 1929; archive research now points to 1927. [pause 0.5s]",
+     "visual": "DATE CARD: '1929' crossed out softly, '1927' fades in beneath; small caption 'archive research'",
+     "animation": "slow push-in",
+     "sfx": "pen scratch; soft tick"
+    },
+    {
+     "id": "CI-06",
+     "start": "1:55.1",
+     "duration_s": 5.0,
+     "type": "ARTEFACT",
+     "narration": "Either way, the family sold many of the pieces, and word spread.",
+     "visual": "Real photographs: Sanxingdui-culture jade blades (zhang) and bi discs (Sanxingdui Museum / Wikimedia Commons)",
+     "animation": "slow lateral pan across the blades",
+     "sfx": "market murmur; coins; abacus clicks"
+    },
+    {
+     "id": "CI-07",
+     "start": "2:00.1",
+     "duration_s": 5.0,
+     "type": "PAINTING",
+     "narration": "A few years later, David Crockett Graham, an American missionary turned anthropologist",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "cart wheels; footsteps; 1930s countryside ambience",
+     "image_prompt": "A Western scholar arriving at a farm compound on a dirt path with field workers carrying baskets and tools. A middle-aged Western scholar of the 1930s in a rumpled khaki field jacket, white shirt and wide-brimmed hat, kneeling at the edge of a shallow trench with a notebook, Chinese field workers with baskets behind him, low earthen mounds on the horizon, warm late-afternoon light (shown mostly from behind or in profile). classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "overlay": "NAMEPLATE: \"David Crockett Graham — museum director, West China Union University\""
+    },
+    {
+     "id": "CI-08",
+     "start": "2:05.1",
+     "duration_s": 5.0,
+     "type": "PAINTING",
+     "narration": "who ran the university museum in Chengdu, led the first real excavation.",
+     "visual": "",
+     "animation": "cut-in on the same image: tighter crop on the key detail, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "REUSE the image from the previous shot (no new generation)"
+    },
+    {
+     "id": "CI-09",
+     "start": "2:10.1",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "In ten days his team recovered more than six hundred objects.",
+     "visual": "",
+     "animation": "slow parallax",
+     "sfx": "trowel scraping; pencil on paper; pottery clink",
+     "image_prompt": "The scholar kneels at a shallow trench beside rows of pottery sherds and jade pieces laid out on cloth. A middle-aged Western scholar of the 1930s in a rumpled khaki field jacket, white shirt and wide-brimmed hat, kneeling at the edge of a shallow trench with a notebook, Chinese field workers with baskets behind him, low earthen mounds on the horizon, warm late-afternoon light (shown mostly from behind or in profile). classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CI-10",
+     "start": "2:14.7",
+     "duration_s": 5.0,
+     "type": "DIORAMA",
+     "narration": "The site sat in quiet farmland, beside three low earthen mounds that",
+     "visual": "",
+     "animation": "slow drone glide toward the mounds",
+     "sfx": "wind over fields; distant water buffalo",
+     "image_prompt": "Aerial view of flat 1930s farmland with three low earthen mounds in a line beside a river. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CI-11",
+     "start": "2:19.7",
+     "duration_s": 4.6,
+     "type": "DIORAMA",
+     "narration": "gave the place its name: Sanxingdui, the Three Star Mounds. [pause 0.5s]",
+     "visual": "",
+     "animation": "cut-in on the same image: tighter crop on the key detail, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "REUSE the image from the previous shot (no new generation)"
+    },
+    {
+     "id": "CI-12",
+     "start": "2:24.3",
+     "duration_s": 9.2,
+     "type": "MAP",
+     "narration": "What no one yet understood was that those mounds were not natural hills. [pause 0.5s] They were the stumps of a city wall.",
+     "visual": "Same mounds on the map; dotted lines connect them and draw on the full outline of a rectangular city wall around them",
+     "animation": "slow zoom out as the wall outline completes",
+     "sfx": "parchment; low string swell; quill drawing line"
+    },
+    {
+     "id": "CI-13",
+     "start": "2:33.5",
+     "duration_s": 4.3,
+     "type": "PAINTING",
+     "narration": "And inside it, something far stranger was waiting.",
+     "visual": "",
+     "animation": "slow vertical tilt down into the earth",
+     "sfx": "low rumble; heartbeat-like pulse; open-loop sting",
+     "image_prompt": "Cross-section through dark earth beneath a farm field; deep below, a faint green glint of buried bronze faces. A life-size bronze head with an elongated face, almond-shaped eyes, a straight nose and thin lips, a flat-topped cap, part of the face covered by a thin mask of beaten gold, green patina, triangular neck edge. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    }
+   ]
+  },
+  {
+   "chapter": "CII",
+   "title": "II — Summer, 1986",
+   "beats": [
+    {
+     "id": "CII-01",
+     "start": "2:37.8",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'II. Summer, 1986'",
+     "animation": "slow push-in",
+     "sfx": "soft hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "CII-02",
+     "start": "2:41.8",
+     "duration_s": 11.6,
+     "type": "MAP",
+     "narration": "Half a century passes. In the 1980s archaeologists return, and realise the mounds are the remains of an enormous rampart, up to forty metres thick at its base.",
+     "visual": "Site plan on aged parchment: the three mounds join into the outline of a huge rectangular rampart around the site; a cross-section inset shows the sloping wall with the label 'up to 40 m'",
+     "animation": "slow push-in, then the rampart outline draws on",
+     "sfx": "parchment slide; earth rumble; low drone"
+    },
+    {
+     "id": "CII-03",
+     "start": "2:53.4",
+     "duration_s": 7.0,
+     "type": "PAINTING",
+     "narration": "Then, on the eighteenth of July 1986, brickyard workers digging for clay cut into a rectangular pit.",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "cicadas; shovels stop; murmurs",
+     "image_prompt": "Brickyard workers in a clay pit discover the straight dark edge of a buried rectangular pit. Chinese brickyard workers of 1986 in faded blue work jackets and straw hats, shovels and woven baskets, standing in a reddish clay pit under hazy summer light, seen from behind and at a distance, faces not visible. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "overlay": "DATE: \"18 July 1986\""
+    },
+    {
+     "id": "CII-04",
+     "start": "3:00.4",
+     "duration_s": 4.1,
+     "type": "PAINTING",
+     "narration": "Archaeologists led by Chen De'an and Chen Xiandan take over.",
+     "visual": "",
+     "animation": "top-down slow rotate",
+     "sfx": "brushes on soil; trowel taps; camera shutter clicks",
+     "image_prompt": "Archaeologists carefully exposing bronze, jade and blackened bones at the edge of the pit. Archaeologists in plain field clothes and sun hats kneeling over a rectangular excavation pit with trowels and soft brushes, seen from behind or above, faces not visible. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "overlay": "NAMEPLATE: \"Chen De'an & Chen Xiandan — excavation leaders, 1986\""
+    },
+    {
+     "id": "CII-05",
+     "start": "3:04.5",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "From the first pit come bronze, jade, gold and burnt bones.",
+     "visual": "",
+     "animation": "cut-in on the same image: tighter crop on the key detail, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "REUSE the image from the previous shot (no new generation)"
+    },
+    {
+     "id": "CII-06",
+     "start": "3:09.1",
+     "duration_s": 10.8,
+     "type": "MAP",
+     "narration": "Less than a month later, on the fourteenth of August, a second pit appears just twenty or thirty metres away. [pause 0.5s] And this one is overflowing.",
+     "visual": "Site plan: Pit 1 marker, then Pit 2 appears with a '20-30 m' distance line; date label '14 August 1986'",
+     "animation": "slow zoom between pits",
+     "sfx": "parchment; map ping on Pit 2"
+    },
+    {
+     "id": "CII-07",
+     "start": "3:19.9",
+     "duration_s": 6.6,
+     "type": "PAINTING",
+     "narration": "On top lie about sixty elephant tusks. Beneath them, more than a thousand objects of bronze,",
+     "visual": "",
+     "animation": "slow descending push-in",
+     "sfx": "soft brush strokes; low choir pad rises",
+     "image_prompt": "Top-down view into a rectangular pit: a top layer of pale elephant tusks laid criss-cross, beneath them green bronzes, gold glints and cowrie shells in ash. Rectangular ritual pits dug into yellow-brown earth inside the walled city at night, filled with broken bronze heads, twisted bronze branches, folded gold foil and pale elephant tusks, a layer of grey ash, torchlight and drifting embers, robed figures at the edges. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CII-08",
+     "start": "3:26.5",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "gold, jade and bone, and thousands of shells, packed in layers.",
+     "visual": "",
+     "animation": "cut-in on the same image: tighter crop on the key detail, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "REUSE the image from the previous shot (no new generation)"
+    },
+    {
+     "id": "CII-09",
+     "start": "3:31.1",
+     "duration_s": 5.5,
+     "type": "PAINTING",
+     "narration": "Then the bronzes come out. [pause 0.5s] And nobody has seen anything like them.",
+     "visual": "",
+     "animation": "extreme slow push-in to the eyes",
+     "sfx": "brush strokes; silence; resonant reveal tone",
+     "image_prompt": "A soft brush clearing soil from a bronze face emerging from the earth, eyes appearing first. A life-size bronze head with an elongated face, almond-shaped eyes, a straight nose and thin lips, a flat-topped cap, part of the face covered by a thin mask of beaten gold, green patina, triangular neck edge. Archaeologists in plain field clothes and sun hats kneeling over a rectangular excavation pit with trowels and soft brushes, seen from behind or above, faces not visible. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CII-10",
+     "start": "3:36.6",
+     "duration_s": 4.1,
+     "type": "ARTEFACT",
+     "narration": "First, a man of bronze. Barefoot, in layered robes, his",
+     "visual": "Real photograph: Bronze Standing Figure (Sanxingdui Museum / Wikimedia Commons)",
+     "animation": "slow vertical tilt from bare feet to crown",
+     "sfx": "deep choir swell; metallic shimmer"
+    },
+    {
+     "id": "CII-11",
+     "start": "3:40.7",
+     "duration_s": 4.1,
+     "type": "PAINTING",
+     "narration": "huge hands curled around something that is no longer there.",
+     "visual": "",
+     "animation": "slow push-in toward the figure's hands",
+     "sfx": "torches; deep choir",
+     "image_prompt": "The bronze standing figure newly cast, gleaming gold-bronze on a stepped altar in a torchlit hall, a priest kneeling before it. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CII-12",
+     "start": "3:44.8",
+     "duration_s": 7.9,
+     "type": "CARD",
+     "narration": "With his pedestal he stands two point six two metres tall and weighs about one hundred and eighty kilograms,",
+     "visual": "NUMBER CARD: silhouette of the figure beside a human silhouette; '2.62 m' and '~180 kg' counters animate",
+     "animation": "slow push-in",
+     "sfx": "counter ticks; soft hit"
+    },
+    {
+     "id": "CII-13",
+     "start": "3:52.7",
+     "duration_s": 7.0,
+     "type": "MAP",
+     "narration": "thought to be the tallest bronze human figure to survive from his age anywhere in the world.",
+     "visual": "World map c. 1100 BC; a pulsing marker on the Sichuan Basin; the standing figure's silhouette rises from it with the label 'tallest surviving bronze human figure of its age'",
+     "animation": "slow pull-out from Sichuan to the whole world",
+     "sfx": "map whoosh; deep resonant bronze tone"
+    },
+    {
+     "id": "CII-14",
+     "start": "3:59.7",
+     "duration_s": 4.6,
+     "type": "ARTEFACT",
+     "narration": "Then the faces. Dozens of bronze heads with almond eyes and",
+     "visual": "Real photographs: row of bronze heads, then a head with gold-foil mask",
+     "animation": "lateral Ken Burns along the row",
+     "sfx": "soft metallic shimmer per head"
+    },
+    {
+     "id": "CII-15",
+     "start": "4:04.3",
+     "duration_s": 4.1,
+     "type": "PAINTING",
+     "narration": "unreadable expressions, some still wearing thin masks of beaten gold.",
+     "visual": "",
+     "animation": "slow lateral parallax along the row",
+     "sfx": "torches; soft metallic shimmer",
+     "image_prompt": "A row of freshly cast bronze heads mounted on wooden posts in a torchlit hall, shining like gold, some with gold-foil masks. A life-size bronze head with an elongated face, almond-shaped eyes, a straight nose and thin lips, a flat-topped cap, part of the face covered by a thin mask of beaten gold, green patina, triangular neck edge. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CII-16",
+     "start": "4:08.4",
+     "duration_s": 7.9,
+     "type": "ARTEFACT",
+     "narration": "And then the largest mask of all: a face one hundred and thirty-eight centimetres wide, with ears like wings,",
+     "visual": "Real photograph: the great protruding-eye mask, full width",
+     "animation": "slow pull-out to reveal full width",
+     "sfx": "low brass swell"
+    },
+    {
+     "id": "CII-17",
+     "start": "4:16.3",
+     "duration_s": 7.1,
+     "type": "ARTEFACT",
+     "narration": "and eyes that do not just stare. [pause 0.5s] They project, pushed out from the face on cylinders,",
+     "visual": "Real photograph: the mask in side profile showing the projecting cylindrical eyes",
+     "animation": "slow orbit-style parallax",
+     "sfx": "metallic resonance"
+    },
+    {
+     "id": "CII-18",
+     "start": "4:23.4",
+     "duration_s": 5.0,
+     "type": "PAINTING",
+     "narration": "as if whatever looked through them could see further than any human.",
+     "visual": "",
+     "animation": "slow push-in past the priest to the mask's eyes",
+     "sfx": "torch crackle; low breathy choir",
+     "image_prompt": "A priest in a torchlit hall gazing up at the colossal mask, as if the mask looks past him into the distance. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. A colossal bronze mask with a green-gold patina, more than a metre wide, enormous wing-like ears, a wide closed-lip smile, and cylindrical eyes projecting forward from the face, mounted on a timber frame. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CII-19",
+     "start": "4:28.4",
+     "duration_s": 5.5,
+     "type": "MAP",
+     "narration": "That was the shock. [pause 0.5s] In the Shang heartland on the Yellow River,",
+     "visual": "Bronze Age China: Shang heartland on the Yellow River in one colour, Sichuan Basin in another",
+     "animation": "slow pan north to the Yellow River",
+     "sfx": "parchment; soft drum"
+    },
+    {
+     "id": "CII-20",
+     "start": "4:33.9",
+     "duration_s": 4.1,
+     "type": "ARTEFACT",
+     "narration": "Bronze Age art meant ritual vessels: cauldrons and wine jars",
+     "visual": "Real photographs: Shang bronze ding cauldron and wine vessel with taotie patterns (Metropolitan Museum Open Access or similar)",
+     "animation": "Ken Burns push-in",
+     "sfx": "soft metallic tap"
+    },
+    {
+     "id": "CII-21",
+     "start": "4:38.0",
+     "duration_s": 5.4,
+     "type": "ARTEFACT",
+     "narration": "covered in abstract patterns. Here, bronze was used to make people. And gods.",
+     "visual": "Split screen: the Shang vessel left, a Sanxingdui bronze head right; the head side brightens",
+     "animation": "slow push toward the head",
+     "sfx": "hit on 'gods'"
+    },
+    {
+     "id": "CII-22",
+     "start": "4:43.4",
+     "duration_s": 4.1,
+     "type": "MAP",
+     "narration": "From the second pit came the pieces of a tree.",
+     "visual": "Site plan: Pit 2 glows; fragment icons rise out of it and assemble into the silhouette of a tree",
+     "animation": "slow push-in on Pit 2",
+     "sfx": "map ping; metallic fragments clicking together"
+    },
+    {
+     "id": "CII-23",
+     "start": "4:47.5",
+     "duration_s": 6.6,
+     "type": "ARTEFACT",
+     "narration": "Restored, Bronze Tree Number One stands three point nine six metres high. Nine branches. Nine birds.",
+     "visual": "Real photograph: Bronze Tree No. 1",
+     "animation": "slow vertical tilt up the trunk",
+     "sfx": "bird-like bronze chimes, one per branch"
+    },
+    {
+     "id": "CII-24",
+     "start": "4:54.1",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "Some scholars link it to the Fusang tree of Chinese myth,",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "ethereal chimes; wind",
+     "image_prompt": "A colossal mythical tree at the eastern edge of the world at dawn, glowing sun-birds resting on its branches, sea mist below. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CII-25",
+     "start": "4:58.7",
+     "duration_s": 5.1,
+     "type": "PAINTING",
+     "narration": "where the suns rested like birds. [pause 0.5s] A theory, not a fact.",
+     "visual": "",
+     "animation": "cut-in on the same image: tighter crop on the key detail, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "REUSE the image from the previous shot (no new generation)"
+    },
+    {
+     "id": "CII-26",
+     "start": "5:03.8",
+     "duration_s": 4.1,
+     "type": "ARTEFACT",
+     "narration": "And gold: a staff one point four three metres long,",
+     "visual": "Real photograph: the gold staff, full length",
+     "animation": "slow lateral pan along the staff",
+     "sfx": "soft gold shimmer"
+    },
+    {
+     "id": "CII-27",
+     "start": "5:07.9",
+     "duration_s": 7.0,
+     "type": "ARTEFACT",
+     "narration": "wrapped in about four hundred and sixty grams of gold foil, engraved with fish, birds, an arrow,",
+     "visual": "Real photograph or line drawing: close detail of the staff's engraved band (fish, birds, arrow, crowned heads)",
+     "animation": "macro pan",
+     "sfx": "fine metallic glints"
+    },
+    {
+     "id": "CII-28",
+     "start": "5:14.9",
+     "duration_s": 6.2,
+     "type": "PAINTING",
+     "narration": "and human heads in five-pointed crowns. A sceptre, perhaps, for a king or a priest.",
+     "visual": "",
+     "animation": "slow low-angle push-in",
+     "sfx": "crowd murmur hushes",
+     "image_prompt": "A priest holding the gold staff upright before a crowd, sunlight on the foil. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. A long ceremonial staff wrapped in thin gold foil, engraved near the top with fish, birds, an arrow and small human heads wearing five-pointed crowns, held upright by a robed priest. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CII-29",
+     "start": "5:21.1",
+     "duration_s": 5.0,
+     "type": "PAINTING",
+     "narration": "But almost every one of these objects had been damaged on purpose.",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "metal bending creak; bronze smash; fire; dull thud of earth",
+     "image_prompt": "Night: bent bronze branches and smashed heads being laid carefully into a pit. Rectangular ritual pits dug into yellow-brown earth inside the walled city at night, filled with broken bronze heads, twisted bronze branches, folded gold foil and pale elephant tusks, a layer of grey ash, torchlight and drifting embers, robed figures at the edges. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CII-30",
+     "start": "5:26.1",
+     "duration_s": 4.3,
+     "type": "PAINTING",
+     "narration": "Bent. Smashed. Burned. And then buried with care. [pause 1s]",
+     "visual": "",
+     "animation": "cut-in on the same image: tighter crop on the key detail, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "REUSE the image from the previous shot (no new generation)"
+    },
+    {
+     "id": "CII-31",
+     "start": "5:30.4",
+     "duration_s": 5.8,
+     "type": "ARTEFACT",
+     "narration": "Who made them? And why would anyone destroy the finest art of their age?",
+     "visual": "Real photograph: a damaged, bent bronze fragment as excavated",
+     "animation": "slow push-in, fade to black",
+     "sfx": "dissonant string sting; silence"
+    }
+   ]
+  },
+  {
+   "chapter": "CIII",
+   "title": "III — A City Without Words",
+   "beats": [
+    {
+     "id": "CIII-01",
+     "start": "5:36.2",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'III. A City Without Words'",
+     "animation": "slow push-in",
+     "sfx": "soft hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "CIII-02",
+     "start": "5:40.2",
+     "duration_s": 7.9,
+     "type": "MAP",
+     "narration": "To understand the pits, we need the city around them. Radiocarbon dates suggest Sanxingdui was founded around 1600 BC,",
+     "visual": "Map of China c. 1600 BC on aged parchment: a Sanxingdui marker appears in the Sichuan Basin with the label 'founded c. 1600 BC'",
+     "animation": "slow push-in on the Sichuan Basin",
+     "sfx": "parchment rustle; soft map ping"
+    },
+    {
+     "id": "CIII-03",
+     "start": "5:48.1",
+     "duration_s": 8.7,
+     "type": "MAP",
+     "narration": "as the Shang were rising in the north. At its height its walls enclosed some three and a half square kilometres.",
+     "visual": "Bronze Age China c. 1600-1200 BC: Shang domain grows on the Yellow River; Sanxingdui marked in Sichuan; area label '≈3.5 km²'",
+     "animation": "slow zoom to Sanxingdui",
+     "sfx": "parchment; territory-grow whoosh"
+    },
+    {
+     "id": "CIII-04",
+     "start": "5:56.8",
+     "duration_s": 8.3,
+     "type": "MAP",
+     "narration": "A river ran through it: palaces and workshops to the north, a sacred zone with the pits to the south.",
+     "visual": "City plan: walls draw on, a river splits the city; north labelled 'palaces & workshops', south 'sacred zone & pits'",
+     "animation": "slow push from north to south",
+     "sfx": "quill drawing; water trickle"
+    },
+    {
+     "id": "CIII-05",
+     "start": "6:05.1",
+     "duration_s": 6.6,
+     "type": "PAINTING",
+     "narration": "Its population probably reached the tens of thousands. Its people grew rice and probably raised silkworms.",
+     "visual": "",
+     "animation": "slow parallax",
+     "sfx": "water splashes; insects; soft rustle of mulberry leaves",
+     "image_prompt": "A busy Bronze Age city outside its walls: rice paddies with farmers bending to plant, women tending silkworm trays under thatched eaves, smoke from workshops beyond the ramparts. A Bronze Age walled city in a green river plain, c. 1100 BC, massive sloping earthen ramparts, a river flowing through the middle, timber-and-thatch halls on raised platforms, rice paddies outside the walls, mountains on the horizon, morning haze. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CIII-06",
+     "start": "6:11.7",
+     "duration_s": 5.8,
+     "type": "DIORAMA",
+     "narration": "And its massive walls may have been built not against armies, but against floods.",
+     "visual": "",
+     "animation": "slow orbit along the wall",
+     "sfx": "rushing water; rain",
+     "image_prompt": "Floodwater rising against massive sloping earthen ramparts, the city dry behind them. A Bronze Age walled city in a green river plain, c. 1100 BC, massive sloping earthen ramparts, a river flowing through the middle, timber-and-thatch halls on raised platforms, rice paddies outside the walls, mountains on the horizon, morning haze. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CIII-07",
+     "start": "6:17.5",
+     "duration_s": 12.0,
+     "type": "MAP",
+     "narration": "The Shang heartland lay about twelve hundred kilometres away. Yet the pits hold ivory, cowrie shells, gold, and bronze wine vessels in a style the Shang would have recognised.",
+     "visual": "Trade arrows draw onto the map toward Sanxingdui: ivory, cowrie shells, gold, bronze vessel icons from the Shang north; label '≈1,200 km'",
+     "animation": "slow zoom out to show all routes",
+     "sfx": "parchment; soft ticks as each arrow lands"
+    },
+    {
+     "id": "CIII-08",
+     "start": "6:29.5",
+     "duration_s": 7.0,
+     "type": "ARTEFACT",
+     "narration": "This was no isolated tribe. It was a power that traded, borrowed, and chose what to borrow.",
+     "visual": "Real photograph: a Sanxingdui bronze zun or lei wine vessel",
+     "animation": "slow orbit-style parallax",
+     "sfx": "soft metallic ring"
+    },
+    {
+     "id": "CIII-09",
+     "start": "6:36.5",
+     "duration_s": 7.3,
+     "type": "CARD",
+     "narration": "Sichuan was left out of the grand narrative of the origins of Chinese history.",
+     "visual": "QUOTE CARD: Rowan Flad, Archaeology magazine, 2024 (with nameplate 'Rowan Flad - archaeologist, Harvard University')",
+     "animation": "slow push-in",
+     "sfx": "paper settle; soft tone"
+    },
+    {
+     "id": "CIII-10",
+     "start": "6:43.8",
+     "duration_s": 5.1,
+     "type": "MAP",
+     "narration": "But one thing is missing. [pause 0.5s] At the Shang capital of Anyang,",
+     "visual": "Map pin on Anyang in the Shang domain",
+     "animation": "zoom to Anyang",
+     "sfx": "parchment; low drone"
+    },
+    {
+     "id": "CIII-11",
+     "start": "6:48.9",
+     "duration_s": 7.0,
+     "type": "ARTEFACT",
+     "narration": "kings were carving questions to their ancestors on bones and shells: the oldest Chinese writing we have.",
+     "visual": "Real photograph: Shang oracle bone with incised characters (public-domain museum image)",
+     "animation": "macro pan across the characters",
+     "sfx": "faint scratch of a carving knife on bone"
+    },
+    {
+     "id": "CIII-12",
+     "start": "6:55.9",
+     "duration_s": 5.0,
+     "type": "DIORAMA",
+     "narration": "At Sanxingdui, after nearly a century of digging, archaeologists have not found",
+     "visual": "",
+     "animation": "slow drone pull-up",
+     "sfx": "wind; distant voices fade out",
+     "image_prompt": "Aerial view of a modern excavation field at Sanxingdui under grey sky, neat empty trenches. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CIII-13",
+     "start": "7:00.9",
+     "duration_s": 5.9,
+     "type": "CARD",
+     "narration": "a single written word. [pause 0.5s] Not one name. Not one date. Not one king.",
+     "visual": "TYPOGRAPHY: three empty seal frames labelled 'NAME', 'DATE', 'KING', each filling with '?'",
+     "animation": "slow push-in",
+     "sfx": "three soft stamps, one per line"
+    },
+    {
+     "id": "CIII-14",
+     "start": "7:06.8",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "Perhaps they wrote on silk that rotted in the humid soil.",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "dripping water; soft decay rustle",
+     "image_prompt": "Fragments of silk cloth and wooden slips decaying in dark wet earth, roots creeping through. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CIII-15",
+     "start": "7:11.4",
+     "duration_s": 10.3,
+     "type": "CARD",
+     "narration": "As the excavator Yu Lei puts it, \"It's hard to imagine that the people could create their city and complex bronzes without any written records.\"",
+     "visual": "QUOTE CARD (spoken in narration): Yu Lei quote, with nameplate 'Yu Lei - archaeologist, Sichuan Provincial Institute of Cultural Relics and Archaeology'",
+     "animation": "slow push-in",
+     "sfx": "paper settle"
+    },
+    {
+     "id": "CIII-16",
+     "start": "7:21.7",
+     "duration_s": 5.9,
+     "type": "PAINTING",
+     "narration": "So if the city cannot tell us its name, [pause 0.5s] where do we look?",
+     "visual": "",
+     "animation": "slow pull-out",
+     "sfx": "wind; distant crow; open-loop sting",
+     "image_prompt": "Dusk over the empty walled city in mist, the ramparts fading into darkness. A Bronze Age walled city in a green river plain, c. 1100 BC, massive sloping earthen ramparts, a river flowing through the middle, timber-and-thatch halls on raised platforms, rice paddies outside the walls, mountains on the horizon, morning haze. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    }
+   ]
+  },
+  {
+   "chapter": "CIV",
+   "title": "IV — The King With Upright Eyes",
+   "beats": [
+    {
+     "id": "CIV-01",
+     "start": "7:27.6",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'IV. The King With Upright Eyes'",
+     "animation": "slow push-in",
+     "sfx": "soft hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "CIV-02",
+     "start": "7:31.6",
+     "duration_s": 5.9,
+     "type": "MAP",
+     "narration": "We look at legend. [pause 0.5s] More than a thousand years after Sanxingdui fell silent,",
+     "visual": "Map of the Sichuan Basin on aged parchment slowly dissolving into painted mist; the ancient name 'Shu' writes itself over the basin",
+     "animation": "slow push-in through the mist",
+     "sfx": "wind; distant bamboo flute"
+    },
+    {
+     "id": "CIV-03",
+     "start": "7:37.5",
+     "duration_s": 5.8,
+     "type": "PAINTING",
+     "narration": "a scholar named Chang Qu set out to write the history of China's southwest.",
+     "visual": "",
+     "animation": "slow push-in on the brush",
+     "sfx": "brush on paper; lamp sputter",
+     "image_prompt": "A scholar writing by lamplight. A fourth-century Chinese scholar in a dark grey scholar's robe and a black gauze cap, seated at a low wooden desk writing with a brush on a long paper scroll, an oil lamp, stacks of bamboo slips, seen in half-profile in warm lamplight. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "overlay": "NAMEPLATE: \"Chang Qu — historian, 4th century AD\""
+    },
+    {
+     "id": "CIV-04",
+     "start": "7:43.3",
+     "duration_s": 6.2,
+     "type": "ARTEFACT",
+     "narration": "His book, the Chronicles of Huayang, records the kings of an ancient realm called Shu.",
+     "visual": "Scan of an old printed page of the Huayang Guozhi (public-domain edition, e.g. Wikisource / library scan); highlight the Cancong line",
+     "animation": "slow push-in to the line",
+     "sfx": "page turn"
+    },
+    {
+     "id": "CIV-05",
+     "start": "7:49.5",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "The very first of them is described in one startling line.",
+     "visual": "",
+     "animation": "slow push-in on the brush tip",
+     "sfx": "brush on paper; lamp flicker",
+     "image_prompt": "Close view of a brush writing a column of characters on a paper scroll by lamplight, the scholar's sleeve in the foreground. A fourth-century Chinese scholar in a dark grey scholar's robe and a black gauze cap, seated at a low wooden desk writing with a brush on a long paper scroll, an oil lamp, stacks of bamboo slips, seen in half-profile in warm lamplight. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CIV-06",
+     "start": "7:54.1",
+     "duration_s": 9.4,
+     "type": "CARD",
+     "narration": "There was a Marquis of Shu, Cancong. His eyes were upright. He was the first to call himself king.",
+     "visual": "QUOTE CARD: Chang Qu, Chronicles of Huayang, 4th century AD",
+     "animation": "slow push-in",
+     "sfx": "paper settle; soft gong"
+    },
+    {
+     "id": "CIV-07",
+     "start": "8:03.5",
+     "duration_s": 6.8,
+     "type": "ARTEFACT",
+     "narration": "His eyes were upright. [pause 1s] The Chinese word, zong, can mean vertical, or standing out.",
+     "visual": "Real photograph: extreme close-up of the mask's projecting eyes",
+     "animation": "slow push-in",
+     "sfx": "1 s silence, then resonant tone"
+    },
+    {
+     "id": "CIV-08",
+     "start": "8:10.3",
+     "duration_s": 4.6,
+     "type": "ARTEFACT",
+     "narration": "For anyone in 1986 standing before a bronze mask whose eyes",
+     "visual": "Real photograph: the great protruding-eye mask on display in the Sanxingdui Museum, wide shot of the gallery with visitors small in front of it (Sanxingdui Museum / Wikimedia Commons)",
+     "animation": "slow push-in from the gallery to the mask",
+     "sfx": "hushed museum room tone; footsteps stop"
+    },
+    {
+     "id": "CIV-09",
+     "start": "8:14.9",
+     "duration_s": 5.0,
+     "type": "ARTEFACT",
+     "narration": "leap out of its face, the connection was almost impossible to resist.",
+     "visual": "REUSE the image from the previous shot (no new generation)",
+     "animation": "second angle or tighter detail of the same object, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A"
+    },
+    {
+     "id": "CIV-10",
+     "start": "8:19.9",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "Next came Baiguan, then Yufu, the Fish-Cormorant king, who, the story",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "ethereal choir; wind",
+     "image_prompt": "Three shadowy legendary kings on a misty cliff, the first with upright bronze-like eyes. The legendary first king of Shu, half-hidden in mountain mist, tall and robed in deep green and gold, with strange upright eyes that catch the light like bronze, a crown of feathers, seen from a distance on a cliff above a river gorge, dreamlike and indistinct. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark",
+     "overlay": "NAMEPLATE: \"Cancong — first king of Shu (legend)\""
+    },
+    {
+     "id": "CIV-11",
+     "start": "8:24.5",
+     "duration_s": 4.1,
+     "type": "PAINTING",
+     "narration": "says, went hunting in the mountains and became an immortal.",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "bird cries; shimmering ascent tone",
+     "image_prompt": "A legendary king hunting in misty mountains with cormorants circling, the king dissolving into light. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CIV-12",
+     "start": "8:28.6",
+     "duration_s": 8.3,
+     "type": "MAP",
+     "narration": "Many scholars see the Yufu clan as the closest match for Sanxingdui, whose art is full of fish and birds.",
+     "visual": "Map of the Sichuan Basin: a banner 'Yufu — the Fish-Cormorant king (legend)' hovers over the Sanxingdui marker; fish and bird icons ripple out along the rivers",
+     "animation": "slow push-in on Sanxingdui",
+     "sfx": "soft shimmer"
+    },
+    {
+     "id": "CIV-13",
+     "start": "8:36.9",
+     "duration_s": 11.3,
+     "type": "CARD",
+     "narration": "But be careful. [pause 0.5s] Chang Qu wrote more than a millennium later, and he places Cancong in the late Zhou era, long after our pits were sealed.",
+     "visual": "TIMELINE CARD: a horizontal line; 'Pits filled c. 1100 BC' at left, 'Chang Qu, 4th century AD' at right; the gap 'more than 1,000 years' stretches out",
+     "animation": "slow push-in",
+     "sfx": "timeline whoosh; tick at each label"
+    },
+    {
+     "id": "CIV-14",
+     "start": "8:48.2",
+     "duration_s": 6.2,
+     "type": "PAINTING",
+     "narration": "These kings are legends, not documented rulers. The match is suggestive. It is not proof.",
+     "visual": "",
+     "animation": "slow pull-out",
+     "sfx": "choir fades; wind",
+     "image_prompt": "The legendary king fading back into the mist until only the cliff remains. The legendary first king of Shu, half-hidden in mountain mist, tall and robed in deep green and gold, with strange upright eyes that catch the light like bronze, a crown of feathers, seen from a distance on a cliff above a river gorge, dreamlike and indistinct. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CIV-15",
+     "start": "8:54.4",
+     "duration_s": 5.4,
+     "type": "PAINTING",
+     "narration": "Even the poet Li Bai, in the eighth century, found them impossibly distant.",
+     "visual": "",
+     "animation": "slow lateral parallax",
+     "sfx": "gorge wind; creaking planks; distant river",
+     "image_prompt": "A poet on a cliff plank road above a gorge. An eighth-century Tang poet in a pale blue robe with a wine gourd at his belt, walking alone on a narrow wooden plank road pinned to a vertical cliff above a misty river gorge, seen small in the landscape from behind. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CIV-16",
+     "start": "8:59.8",
+     "duration_s": 6.5,
+     "type": "CARD",
+     "narration": "Cancong and Yufu: how lost in mist the founding of their realm.",
+     "visual": "QUOTE CARD: Li Bai, 'Hard Roads to Shu', 8th century AD",
+     "animation": "slow push-in",
+     "sfx": "paper settle; plucked zither note"
+    },
+    {
+     "id": "CIV-17",
+     "start": "9:06.3",
+     "duration_s": 12.4,
+     "type": "MAP",
+     "narration": "There is one older clue. An ancient account of the battle of Muye, around 1046 BC, where the Zhou overthrew the Shang, names the peoples who marched with the Zhou.",
+     "visual": "Map c. 1046 BC: Zhou coalition arrows converge east on the Shang at Muye; one arrow starts from the Sichuan Basin labelled 'Shu?'",
+     "animation": "slow push toward Muye",
+     "sfx": "war drums distant; parchment; arrows drawing on"
+    },
+    {
+     "id": "CIV-18",
+     "start": "9:18.7",
+     "duration_s": 6.5,
+     "type": "CARD",
+     "narration": "...the men of Yong, Shu, Qiang, Mao, Wei, Lu, Peng and Pu.",
+     "visual": "QUOTE CARD: Book of Documents, 'Speech at Mu'",
+     "animation": "slow push-in",
+     "sfx": "paper settle; drum hit on 'Shu'"
+    },
+    {
+     "id": "CIV-19",
+     "start": "9:25.2",
+     "duration_s": 5.9,
+     "type": "DIORAMA",
+     "narration": "Shu. [pause 0.5s] Whether this Shu means the people of Sanxingdui, no one can prove.",
+     "visual": "",
+     "animation": "strategy-game slow orbit",
+     "sfx": "marching feet; chariot wheels; war drums",
+     "image_prompt": "Aerial tabletop view of a Bronze Age coalition army with chariots and infantry blocks massing on a plain at dawn. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CIV-20",
+     "start": "9:31.1",
+     "duration_s": 5.4,
+     "type": "MAP",
+     "narration": "But the date sits uncomfortably close to the moment the pits were filled.",
+     "visual": "Timeline overlay: 'Battle of Muye c. 1046 BC' marker slides next to the pit burial range 'c. 1100-1050 BC'",
+     "animation": "static with animated markers",
+     "sfx": "ticking; low riser"
+    },
+    {
+     "id": "CIV-21",
+     "start": "9:36.5",
+     "duration_s": 5.5,
+     "type": "PAINTING",
+     "narration": "And in 2019, [pause 0.5s] the ground at Sanxingdui gave up its secrets again.",
+     "visual": "",
+     "animation": "slow push-in on the soil",
+     "sfx": "evening insects; open-loop sting",
+     "image_prompt": "Present-day dusk over a field with modern excavation shelters, a survey flag in disturbed soil. Archaeologists in plain field clothes and sun hats kneeling over a rectangular excavation pit with trowels and soft brushes, seen from behind or above, faces not visible. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    }
+   ]
+  },
+  {
+   "chapter": "CV",
+   "title": "V — Eight Pits",
+   "beats": [
+    {
+     "id": "CV-01",
+     "start": "9:42.0",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'V. Eight Pits' with date '2019-2022'",
+     "animation": "slow push-in",
+     "sfx": "soft hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "CV-02",
+     "start": "9:46.0",
+     "duration_s": 4.6,
+     "type": "DIORAMA",
+     "narration": "In 2019, a survey beside Pit Two found a patch of",
+     "visual": "",
+     "animation": "slow orbit",
+     "sfx": "soft digital pings as each outline appears",
+     "image_prompt": "Tabletop model of the ritual zone; beside the two old pits, a third and fourth rectangular outline darken into the soil. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CV-03",
+     "start": "9:50.6",
+     "duration_s": 4.1,
+     "type": "DIORAMA",
+     "narration": "disturbed earth. It was a third pit. Then a fourth.",
+     "visual": "",
+     "animation": "cut-in on the same image: tighter crop on the key detail, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "REUSE the image from the previous shot (no new generation)"
+    },
+    {
+     "id": "CV-04",
+     "start": "9:54.7",
+     "duration_s": 8.3,
+     "type": "MAP",
+     "narration": "In the end there were six new pits, eight in all, laid out side by side on the same alignment.",
+     "visual": "Site plan: Pits 1 and 2 glow, then Pits 3 to 8 light up one by one on a shared axis; label '8 pits'",
+     "animation": "static, slow zoom",
+     "sfx": "eight soft pings; parchment"
+    },
+    {
+     "id": "CV-05",
+     "start": "10:03.0",
+     "duration_s": 6.2,
+     "type": "PAINTING",
+     "narration": "This time each pit was covered by its own excavation shelter, with laboratories on site.",
+     "visual": "",
+     "animation": "slow lateral parallax",
+     "sfx": "air-handling hum; soft lab beeps",
+     "image_prompt": "Modern white excavation shelters over pits, archaeologists in protective clothing working inside, warm lights. Archaeologists in plain field clothes and sun hats kneeling over a rectangular excavation pit with trowels and soft brushes, seen from behind or above, faces not visible. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CV-06",
+     "start": "10:09.2",
+     "duration_s": 7.9,
+     "type": "ARTEFACT",
+     "narration": "In March 2021 the first results were broadcast live across China. Among them was half of a gold mask,",
+     "visual": "Real photograph or broadcast still: the half gold mask from the new pits (credit Sichuan Provincial Institute / Xinhua if licensed)",
+     "animation": "slow push-in",
+     "sfx": "TV broadcast murmur; gold shimmer",
+     "overlay": "DATE: \"March 2021\""
+    },
+    {
+     "id": "CV-07",
+     "start": "10:17.1",
+     "duration_s": 4.6,
+     "type": "ARTEFACT",
+     "narration": "about two hundred and eighty grams of beaten gold, with the",
+     "visual": "Split image: the gold mask beside a bronze head with the same features",
+     "animation": "slow pan between the two",
+     "sfx": "soft metallic resonance"
+    },
+    {
+     "id": "CV-08",
+     "start": "10:21.7",
+     "duration_s": 4.1,
+     "type": "ARTEFACT",
+     "narration": "same wide eyes and long ears as the bronze faces.",
+     "visual": "REUSE the image from the previous shot (no new generation)",
+     "animation": "second angle or tighter detail of the same object, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A"
+    },
+    {
+     "id": "CV-09",
+     "start": "10:25.8",
+     "duration_s": 6.2,
+     "type": "CARD",
+     "narration": "By 2022, more than thirteen thousand numbered objects had come out of the new pits.",
+     "visual": "NUMBER CARD: '13,000+' counter rolling up",
+     "animation": "slow push-in",
+     "sfx": "counter ticks; hit"
+    },
+    {
+     "id": "CV-10",
+     "start": "10:32.0",
+     "duration_s": 7.0,
+     "type": "ARTEFACT",
+     "narration": "A bronze altar. A dragon with a pig's snout. More heads, more gold masks, more broken trees.",
+     "visual": "Quick montage of real photographs: bronze altar, pig-snouted dragon, more heads and gold masks",
+     "animation": "Ken Burns per cut, 1.5 s each",
+     "sfx": "hit per cut"
+    },
+    {
+     "id": "CV-11",
+     "start": "10:39.0",
+     "duration_s": 7.1,
+     "type": "DIORAMA",
+     "narration": "Then came the crucial discovery. [pause 0.5s] Fragments from the new pits fitted pieces from the old ones.",
+     "visual": "",
+     "animation": "slow orbit",
+     "sfx": "metallic click; resonant tone",
+     "image_prompt": "3D reconstruction: two broken bronze fragments float together and lock, a thin glowing seam where they join. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CV-12",
+     "start": "10:46.1",
+     "duration_s": 7.0,
+     "type": "MAP",
+     "narration": "Parts of the same objects had been scattered across Pits One, Two, Three, Four, Seven and Eight.",
+     "visual": "Site plan: glowing lines connect Pits 1, 2, 3, 4, 7 and 8",
+     "animation": "static, lines drawing",
+     "sfx": "string pluck for each connection"
+    },
+    {
+     "id": "CV-13",
+     "start": "10:53.1",
+     "duration_s": 4.1,
+     "type": "PAINTING",
+     "narration": "So most of the pits were not dug over centuries.",
+     "visual": "",
+     "animation": "slow high-angle push-in",
+     "sfx": "fire; chanting; drums",
+     "image_prompt": "Night: many torches around several pits at once, one coordinated ritual. Rectangular ritual pits dug into yellow-brown earth inside the walled city at night, filled with broken bronze heads, twisted bronze branches, folded gold foil and pale elephant tusks, a layer of grey ash, torchlight and drifting embers, robed figures at the edges. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CV-14",
+     "start": "10:57.2",
+     "duration_s": 5.9,
+     "type": "PAINTING",
+     "narration": "They were filled in a single event. [pause 0.5s] One plan. One act of destruction.",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "bronze smash on 'destruction'; fire roar",
+     "image_prompt": "A lord directing attendants as they smash bronze heads beside the pit. An ancient Sanxingdui secular lord, c. 1100 BC, hair in a long braid down the back, a flat-topped cap, a short belted tunic of undyed hemp under a cape, a bronze dagger at the waist, stern square jaw, standing among armed attendants. A life-size bronze head with an elongated face, almond-shaped eyes, a straight nose and thin lips, a flat-topped cap, part of the face covered by a thin mask of beaten gold, green patina, triangular neck edge. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CV-15",
+     "start": "11:03.1",
+     "duration_s": 7.9,
+     "type": "CARD",
+     "narration": "Radiocarbon results announced in 2025 place the burial of four of the new pits between 1201 and 1012 BC.",
+     "visual": "DATE CARD: '1201-1012 BC' large; small caption 'radiocarbon, announced 2025'",
+     "animation": "slow push-in",
+     "sfx": "1 s silence then big HIT"
+    },
+    {
+     "id": "CV-16",
+     "start": "11:11.0",
+     "duration_s": 5.9,
+     "type": "MAP",
+     "narration": "Another study, of burnt bamboo, narrows it to about 1100 to 1050 BC. [pause 0.5s]",
+     "visual": "Timeline bar: wide range 1201-1012 BC shaded; narrower band 1100-1050 BC highlighted",
+     "animation": "static, band narrows",
+     "sfx": "ticking narrows"
+    },
+    {
+     "id": "CV-17",
+     "start": "11:16.9",
+     "duration_s": 12.8,
+     "type": "MAP",
+     "narration": "Around three thousand one hundred years ago, in the same troubled centuries when, far to the west, the Bronze Age world of the Mediterranean was collapsing. So what happened at Sanxingdui?",
+     "visual": "World map split: Mediterranean fires on the left, Sichuan pits glowing on the right, same date label 'c. 1200-1000 BC'",
+     "animation": "slow pull-out to show both",
+     "sfx": "fire ambience left, ritual drums right; open-loop sting"
+    }
+   ]
+  },
+  {
+   "chapter": "CVI",
+   "title": "VI — Why Bury the Gods?",
+   "beats": [
+    {
+     "id": "CVI-01",
+     "start": "11:29.7",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'VI. Why Bury the Gods?'",
+     "animation": "slow push-in",
+     "sfx": "soft hit",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "CVI-02",
+     "start": "11:33.7",
+     "duration_s": 6.6,
+     "type": "PAINTING",
+     "narration": "Picture the scene the evidence describes. Tusks laid in. Bronze heads and masks smashed and stacked.",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "heavy tusk thuds; bronze clatter",
+     "image_prompt": "Elephant tusks laid in a pit; smashed bronze heads and masks stacked beside it. Rectangular ritual pits dug into yellow-brown earth inside the walled city at night, filled with broken bronze heads, twisted bronze branches, folded gold foil and pale elephant tusks, a layer of grey ash, torchlight and drifting embers, robed figures at the edges. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-03",
+     "start": "11:40.3",
+     "duration_s": 5.8,
+     "type": "PAINTING",
+     "narration": "Gold torn and folded. Fires lit. Then ash, then earth, layer by careful layer.",
+     "visual": "",
+     "animation": "slow pull-out",
+     "sfx": "shovels; soft earth falls",
+     "image_prompt": "Hands folding thin gold foil, a torch lowered to wood in the pit, then attendants shovelling grey ash and yellow earth over the broken bronzes in layers. Rectangular ritual pits dug into yellow-brown earth inside the walled city at night, filled with broken bronze heads, twisted bronze branches, folded gold foil and pale elephant tusks, a layer of grey ash, torchlight and drifting embers, robed figures at the edges. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-04",
+     "start": "11:46.1",
+     "duration_s": 6.3,
+     "type": "DIORAMA",
+     "narration": "Whoever did this was not hiding treasure from an enemy. [pause 0.5s] They were ending something.",
+     "visual": "",
+     "animation": "slow drone orbit",
+     "sfx": "crowd chant fades; fire; 1 s silence",
+     "image_prompt": "Aerial view of the ritual zone at night: eight glowing pits in a row, a crowd of torches around them. A Bronze Age walled city in a green river plain, c. 1100 BC, massive sloping earthen ramparts, a river flowing through the middle, timber-and-thatch halls on raised platforms, rice paddies outside the walls, mountains on the horizon, morning haze. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-05",
+     "start": "11:52.4",
+     "duration_s": 5.4,
+     "type": "CARD",
+     "narration": "Archaeologists offer three main explanations. The first is disaster. Yu Lei has suggested",
+     "visual": "LIST CARD: '1 Disaster  2 Revolution  3 Ritual'; '1 Disaster' highlights",
+     "animation": "slow push-in",
+     "sfx": "three soft stamps"
+    },
+    {
+     "id": "CVI-06",
+     "start": "11:57.8",
+     "duration_s": 6.2,
+     "type": "PAINTING",
+     "narration": "that a natural catastrophe may have convinced the ruling class that their gods had failed,",
+     "visual": "",
+     "animation": "shaky slow push-in",
+     "sfx": "earthquake rumble; timber cracking; screams distant",
+     "image_prompt": "An earthquake shakes the walled city, a hall collapsing, people fleeing as a priest looks up in despair. A Bronze Age walled city in a green river plain, c. 1100 BC, massive sloping earthen ramparts, a river flowing through the middle, timber-and-thatch halls on raised platforms, rice paddies outside the walls, mountains on the horizon, morning haze. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-07",
+     "start": "12:04.0",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "so the sacred objects, their power spent, were destroyed and buried.",
+     "visual": "",
+     "animation": "slow tilt down",
+     "sfx": "ropes creak; low chant",
+     "image_prompt": "Priests lowering the colossal mask into a pit by ropes. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. A colossal bronze mask with a green-gold patina, more than a metre wide, enormous wing-like ears, a wide closed-lip smile, and cylindrical eyes projecting forward from the face, mounted on a timber frame. Rectangular ritual pits dug into yellow-brown earth inside the walled city at night, filled with broken bronze heads, twisted bronze branches, folded gold foil and pale elephant tusks, a layer of grey ash, torchlight and drifting embers, robed figures at the edges. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-08",
+     "start": "12:08.6",
+     "duration_s": 7.9,
+     "type": "ARTEFACT",
+     "narration": "The second is revolution. Sun Hua divides the bronze heads into two groups: hairpinned priests, and braided secular rulers.",
+     "visual": "Real photographs side by side: a bronze head with hairpin hairstyle and one with braid and flat top; '2 Revolution' highlights on the list card overlay",
+     "animation": "slow push between the two",
+     "sfx": "soft stamp; metallic tone",
+     "overlay": "NAMEPLATE: \"Sun Hua — archaeologist, Peking University\""
+    },
+    {
+     "id": "CVI-09",
+     "start": "12:16.5",
+     "duration_s": 7.0,
+     "type": "PAINTING",
+     "narration": "In his theory, the priests poured the city's wealth into bronze, and the rulers turned on them,",
+     "visual": "",
+     "animation": "slow push-in between them",
+     "sfx": "tense breath; bronze daggers drawn",
+     "image_prompt": "Confrontation in a torchlit hall: a braided lord and armed attendants facing a crowned priest. An ancient Sanxingdui secular lord, c. 1100 BC, hair in a long braid down the back, a flat-topped cap, a short belted tunic of undyed hemp under a cape, a bronze dagger at the waist, stern square jaw, standing among armed attendants. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-10",
+     "start": "12:23.5",
+     "duration_s": 4.6,
+     "type": "MAP",
+     "narration": "perhaps backing opposite sides in the war between Shang and Zhou.",
+     "visual": "Map: two dashed arrows leave Sanxingdui, one toward the Shang and one toward the Zhou, each marked '?' (which faction backed which side is not known)",
+     "animation": "static, arrows drawing",
+     "sfx": "parchment; split drum hits"
+    },
+    {
+     "id": "CVI-11",
+     "start": "12:28.1",
+     "duration_s": 5.4,
+     "type": "PAINTING",
+     "narration": "The winners smashed the symbols of the old order. The third is ritual.",
+     "visual": "",
+     "animation": "slow push-in",
+     "sfx": "bronze smashing; fire",
+     "image_prompt": "Attendants smashing bronze heads with stone hammers as a braided lord watches. An ancient Sanxingdui secular lord, c. 1100 BC, hair in a long braid down the back, a flat-topped cap, a short belted tunic of undyed hemp under a cape, a bronze dagger at the waist, stern square jaw, standing among armed attendants. A life-size bronze head with an elongated face, almond-shaped eyes, a straight nose and thin lips, a flat-topped cap, part of the face covered by a thin mask of beaten gold, green patina, triangular neck edge. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-12",
+     "start": "12:33.5",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "Perhaps nothing went wrong at all. Perhaps old sacred objects were",
+     "visual": "",
+     "animation": "slow lateral parallax",
+     "sfx": "solemn chant; bells",
+     "image_prompt": "A calm, dignified procession carrying bronze heads to the pits at sunrise, offerings of jade laid beside them. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. Rectangular ritual pits dug into yellow-brown earth inside the walled city at night, filled with broken bronze heads, twisted bronze branches, folded gold foil and pale elephant tusks, a layer of grey ash, torchlight and drifting embers, robed figures at the edges. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-13",
+     "start": "12:38.1",
+     "duration_s": 4.6,
+     "type": "PAINTING",
+     "narration": "retired and buried with honour as a new age began. [pause 0.5s]",
+     "visual": "",
+     "animation": "slow top-down push-in",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "Close view of priestly hands laying a bronze head gently on cloth at the bottom of a pit, jade offerings beside it. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. A life-size bronze head with an elongated face, almond-shaped eyes, a straight nose and thin lips, a flat-topped cap, part of the face covered by a thin mask of beaten gold, green patina, triangular neck edge. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-14",
+     "start": "12:42.7",
+     "duration_s": 5.8,
+     "type": "CARD",
+     "narration": "None of these is proven. They may even be parts of the same story.",
+     "visual": "LIST CARD: the three items slide together and overlap",
+     "animation": "slow push-in",
+     "sfx": "soft merge tone"
+    },
+    {
+     "id": "CVI-15",
+     "start": "12:48.5",
+     "duration_s": 4.6,
+     "type": "DIORAMA",
+     "narration": "What we do know is that soon afterwards, the city itself",
+     "visual": "",
+     "animation": "slow drone pull-up",
+     "sfx": "wind; solo cello enters",
+     "image_prompt": "Aerial view of the walled city slowly emptying: fewer fires, weeds on the ramparts, abandoned halls. A Bronze Age walled city in a green river plain, c. 1100 BC, massive sloping earthen ramparts, a river flowing through the middle, timber-and-thatch halls on raised platforms, rice paddies outside the walls, mountains on the horizon, morning haze. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-16",
+     "start": "12:53.1",
+     "duration_s": 4.1,
+     "type": "DIORAMA",
+     "narration": "was abandoned. By around 1000 BC, life at Sanxingdui fades.",
+     "visual": "",
+     "animation": "cut-in on the same image: tighter crop on the key detail, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "REUSE the image from the previous shot (no new generation)"
+    },
+    {
+     "id": "CVI-17",
+     "start": "12:57.2",
+     "duration_s": 6.2,
+     "type": "DIORAMA",
+     "narration": "Why? In 2014 Fan Niannian, a river scientist at Tsinghua University, offered a dramatic answer.",
+     "visual": "",
+     "animation": "slow glide up the gorge",
+     "sfx": "river rushing; wind",
+     "image_prompt": "Mountain range north-west of the basin, a river gorge between steep slopes. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark",
+     "overlay": "NAMEPLATE: \"Fan Niannian — river scientist, Tsinghua University\""
+    },
+    {
+     "id": "CVI-18",
+     "start": "13:03.4",
+     "duration_s": 6.6,
+     "type": "DIORAMA",
+     "narration": "An earthquake, perhaps one recorded for 1099 BC, set off a landslide that dammed the river.",
+     "visual": "",
+     "animation": "slow orbit",
+     "sfx": "deep earthquake rumble; rockslide roar; water surge",
+     "image_prompt": "Earthquake: a mountainside slides into the gorge and blocks the river, water backs up. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "CVI-19",
+     "start": "13:10.0",
+     "duration_s": 5.4,
+     "type": "MAP",
+     "narration": "The water that fed Sanxingdui was cut off and sent toward another site.",
+     "visual": "River line shifts away from Sanxingdui toward a new pin (unlabelled at first); Sanxingdui dims",
+     "animation": "slow zoom out",
+     "sfx": "water trickle fading; parchment"
+    },
+    {
+     "id": "CVI-20",
+     "start": "13:15.4",
+     "duration_s": 9.9,
+     "type": "CARD",
+     "narration": "\"The current explanations for why it disappeared are war and flood,\" he said, \"but both are not very convincing.\" His idea remains a hypothesis.",
+     "visual": "QUOTE CARD (spoken in narration): Fan Niannian quote; small label 'Hypothesis'",
+     "animation": "slow push-in",
+     "sfx": "paper settle"
+    },
+    {
+     "id": "CVI-21",
+     "start": "13:25.3",
+     "duration_s": 10.3,
+     "type": "MAP",
+     "narration": "And here the story bends. In 2001, construction work in Chengdu uncovered that other site: Jinsha. Its people buried elephant tusks. They made gold masks.",
+     "visual": "The new pin labels itself 'Jinsha', in modern Chengdu; date label '2001'; small icons of a tusk and a gold mask pop up beside it",
+     "animation": "zoom to Jinsha",
+     "sfx": "map ping; light strings"
+    },
+    {
+     "id": "CVI-22",
+     "start": "13:35.6",
+     "duration_s": 4.6,
+     "type": "ARTEFACT",
+     "narration": "They cast a small bronze figure in the same pose as",
+     "visual": "Real photographs side by side: the small Jinsha bronze standing figure and the great Sanxingdui standing figure, same pose (Jinsha Site Museum / Sanxingdui Museum / Wikimedia Commons)",
+     "animation": "slow rotate on the disc, then push-in",
+     "sfx": "gold shimmer; soft hit"
+    },
+    {
+     "id": "CVI-23",
+     "start": "13:40.2",
+     "duration_s": 4.6,
+     "type": "ARTEFACT",
+     "narration": "the great standing man. Most archaeologists see Jinsha as Sanxingdui's heir.",
+     "visual": "Real photograph: the Jinsha gold sun-and-immortal-birds disc",
+     "animation": "slow rotation",
+     "sfx": "continue bed from shot A"
+    },
+    {
+     "id": "CVI-24",
+     "start": "13:44.8",
+     "duration_s": 6.5,
+     "type": "PAINTING",
+     "narration": "The gods had been buried. [pause 0.5s] But the people, it seems, simply moved. [pause 1s]",
+     "visual": "",
+     "animation": "slow pull-out",
+     "sfx": "footsteps; cart wheels; cello phrase ends; 1 s silence",
+     "image_prompt": "Families walking along the riverbank with carts and baskets, away from the empty walled city toward a new settlement downstream at dawn. The settlement ahead:. A later Bronze Age settlement on a riverbank near modern Chengdu, c. 1000 BC, smaller timber houses, people unloading elephant tusks from boats, a golden sun disc glinting on a wooden shrine, calm early light. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    }
+   ]
+  },
+  {
+   "chapter": "AF",
+   "title": "Aftermath — The City That Shouldn't Exist",
+   "beats": [
+    {
+     "id": "AF-01",
+     "start": "13:51.3",
+     "duration_s": 6.6,
+     "type": "MAP",
+     "narration": "So why call Sanxingdui the city that shouldn't exist? Because for most of the twentieth century,",
+     "visual": "Old textbook-style map of China: only the Yellow River glows, arrows spread outward; Sichuan stays grey",
+     "animation": "slow zoom out",
+     "sfx": "parchment; low strings"
+    },
+    {
+     "id": "AF-02",
+     "start": "13:57.9",
+     "duration_s": 10.3,
+     "type": "MAP",
+     "narration": "early China was told as the story of a single river: civilisation was born on the Yellow River and spread outward. Sichuan was a footnote.",
+     "visual": "REUSE the image from the previous shot (no new generation)",
+     "animation": "map animation continues: slow zoom out",
+     "sfx": "continue bed from shot A"
+    },
+    {
+     "id": "AF-03",
+     "start": "14:08.2",
+     "duration_s": 8.7,
+     "type": "MAP",
+     "narration": "Sanxingdui broke that story. Here was a Bronze Age power with its own gods, its own art and its own techniques,",
+     "visual": "Sichuan Basin lights up in its own colour with a mask icon and a thin contact line to the Shang; then several regional centres light up across China at once",
+     "animation": "zoom to Sichuan, then slow pull-out",
+     "sfx": "soft chime per centre; strings swell"
+    },
+    {
+     "id": "AF-04",
+     "start": "14:16.9",
+     "duration_s": 7.4,
+     "type": "MAP",
+     "narration": "in contact with the Shang but not ruled by them. Ancient China, we now know, had many centres.",
+     "visual": "REUSE the image from the previous shot (no new generation)",
+     "animation": "map animation continues: zoom to Sichuan, then slow pull-out",
+     "sfx": "continue bed from shot A"
+    },
+    {
+     "id": "AF-05",
+     "start": "14:24.3",
+     "duration_s": 4.6,
+     "type": "ARTEFACT",
+     "narration": "Its strangeness has also made it a magnet for wild ideas.",
+     "visual": "Real photograph: the great mask, steady and plain",
+     "animation": "very slow push-in",
+     "sfx": "low strings hold"
+    },
+    {
+     "id": "AF-06",
+     "start": "14:28.9",
+     "duration_s": 5.1,
+     "type": "ARTEFACT",
+     "narration": "You will find videos claiming the masks show aliens. [pause 0.5s] They don't.",
+     "visual": "Same photograph of the mask, tighter on the eyes; hard cut to black on 'They don't'",
+     "animation": "static, then hard cut to black",
+     "sfx": "music cuts out on 'They don't'"
+    },
+    {
+     "id": "AF-07",
+     "start": "14:34.0",
+     "duration_s": 6.2,
+     "type": "PAINTING",
+     "narration": "They were made by people whose rice fields, workshops and walls are still being excavated.",
+     "visual": "",
+     "animation": "slow parallax",
+     "sfx": "furnace roar; molten pour; hammer taps",
+     "image_prompt": "A busy Bronze Age workshop: casters pouring molten bronze into clay moulds, apprentices fanning the furnace. A Bronze Age walled city in a green river plain, c. 1100 BC, massive sloping earthen ramparts, a river flowing through the middle, timber-and-thatch halls on raised platforms, rice paddies outside the walls, mountains on the horizon, morning haze. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "AF-08",
+     "start": "14:40.2",
+     "duration_s": 4.1,
+     "type": "PAINTING",
+     "narration": "The truth is more remarkable than the myth: human beings,",
+     "visual": "",
+     "animation": "slow push-in on the hands",
+     "sfx": "polishing scrape; music returns, warm",
+     "image_prompt": "Close view of an artisan's hands polishing the cheek of a new bronze face by firelight. A life-size bronze head with an elongated face, almond-shaped eyes, a straight nose and thin lips, a flat-topped cap, part of the face covered by a thin mask of beaten gold, green patina, triangular neck edge. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "AF-09",
+     "start": "14:44.3",
+     "duration_s": 4.1,
+     "type": "PAINTING",
+     "narration": "three thousand years ago, imagined these faces and made them.",
+     "visual": "",
+     "animation": "cut-in on the same image: tighter crop on the key detail, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A",
+     "image_prompt": "REUSE the image from the previous shot (no new generation)"
+    },
+    {
+     "id": "AF-10",
+     "start": "14:48.4",
+     "duration_s": 14.2,
+     "type": "MAP",
+     "narration": "And that brings us back to where we began. While palaces burned across the Mediterranean, a civilisation in western China was reaching the height of its strange genius, and then, deliberately, burying it. [pause 0.5s]",
+     "visual": "Split map again: Mediterranean palaces burning on the left, Sichuan pits glowing on the right",
+     "animation": "slow pull-out",
+     "sfx": "fire left, drums right"
+    },
+    {
+     "id": "AF-11",
+     "start": "15:02.6",
+     "duration_s": 5.4,
+     "type": "DIORAMA",
+     "narration": "Two worlds in crisis at the same moment, neither knowing the other existed.",
+     "visual": "",
+     "animation": "slow drone pull-up into clouds",
+     "sfx": "both ambiences fade; final string chord",
+     "image_prompt": "Two tabletop dioramas side by side at night: a burning Mediterranean citadel and the Sanxingdui ritual pits, separated by dark mountains. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    }
+   ]
+  },
+  {
+   "chapter": "EP",
+   "title": "Epilogue — The Priest and the Beast",
+   "beats": [
+    {
+     "id": "EP-01",
+     "start": "15:08.0",
+     "duration_s": 4,
+     "type": "CARD",
+     "narration": "",
+     "visual": "CHAPTER CARD: 'Bonus Story: The Priest and the Beast'",
+     "animation": "slow push-in",
+     "sfx": "soft bell",
+     "overlay": "CHAPTER CARD"
+    },
+    {
+     "id": "EP-02",
+     "start": "15:12.0",
+     "duration_s": 5.8,
+     "type": "ARTEFACT",
+     "narration": "One last story. In 2021, in Pit Three, archaeologists lifted a small bronze figure:",
+     "visual": "Real photograph: the kneeling bronze figure with a vessel on its head (Pit 3)",
+     "animation": "slow tilt up",
+     "sfx": "soft bell; brush on soil"
+    },
+    {
+     "id": "EP-03",
+     "start": "15:17.8",
+     "duration_s": 4.1,
+     "type": "ARTEFACT",
+     "narration": "a kneeling priest, balancing a sacred vessel on his head.",
+     "visual": "REUSE the image from the previous shot (no new generation)",
+     "animation": "second angle or tighter detail of the same object, slow drift opposite to shot A",
+     "sfx": "continue bed from shot A"
+    },
+    {
+     "id": "EP-04",
+     "start": "15:21.9",
+     "duration_s": 4.1,
+     "type": "ARTEFACT",
+     "narration": "It was beautiful, but clearly incomplete. Something was missing underneath.",
+     "visual": "Same figure, close on the broken base",
+     "animation": "slow push-in",
+     "sfx": "questioning pluck"
+    },
+    {
+     "id": "EP-05",
+     "start": "15:26.0",
+     "duration_s": 5.8,
+     "type": "ARTEFACT",
+     "narration": "A year later, in Pit Eight, the team uncovered a strange bronze beast weighing",
+     "visual": "Real photograph: the bronze beast from Pit 8",
+     "animation": "slow orbit-style parallax",
+     "sfx": "heavy metallic resonance"
+    },
+    {
+     "id": "EP-06",
+     "start": "15:31.8",
+     "duration_s": 5.9,
+     "type": "PAINTING",
+     "narration": "about a hundred and fifty kilograms, with a broken mount on its back. [pause 0.5s]",
+     "visual": "",
+     "animation": "slow push-in on the empty mount",
+     "sfx": "brush on soil; low questioning tone",
+     "image_prompt": "Lamplight in a modern excavation pit: the bronze beast half-uncovered in the soil, the broken mount on its back empty, a gloved hand brushing earth away. Archaeologists in plain field clothes and sun hats kneeling over a rectangular excavation pit with trowels and soft brushes, seen from behind or above, faces not visible. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "EP-07",
+     "start": "15:37.7",
+     "duration_s": 4.6,
+     "type": "DIORAMA",
+     "narration": "The pieces fitted. [pause 0.5s] The priest had been riding the beast.",
+     "visual": "",
+     "animation": "slow orbit",
+     "sfx": "click; 1 s silence; warm chord",
+     "image_prompt": "3D reconstruction: the kneeling figure lowers onto the beast's back and locks into place, glowing seam. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "EP-08",
+     "start": "15:42.3",
+     "duration_s": 7.0,
+     "type": "MAP",
+     "narration": "Three thousand years ago, someone broke this statue in two and buried the halves in different pits.",
+     "visual": "Site plan: the kneeling figure's icon drops into Pit 3, the beast's icon into Pit 8; a dotted line links the two pits",
+     "animation": "slow top-down push-in",
+     "sfx": "two separate thuds; map ping"
+    },
+    {
+     "id": "EP-09",
+     "start": "15:49.3",
+     "duration_s": 4.6,
+     "type": "ARTEFACT",
+     "narration": "It took two seasons of digging to put back together what",
+     "visual": "Real photograph: the reassembled statue (Sanxingdui Museum)",
+     "animation": "slow push-in",
+     "sfx": "solo violin"
+    },
+    {
+     "id": "EP-10",
+     "start": "15:53.9",
+     "duration_s": 4.7,
+     "type": "PAINTING",
+     "narration": "the people of Sanxingdui had so deliberately taken apart. [pause 1s]",
+     "visual": "",
+     "animation": "slow orbit",
+     "sfx": "torches; solo violin continues",
+     "image_prompt": "A torchlit hall three thousand years ago: the small bronze kneeling priest mounted whole on the back of the bronze beast, gleaming on an altar. An ancient Sanxingdui ritual priest, c. 1100 BC, tall and solemn, bare feet with bronze anklets, layered knee-length robes of dark red and ochre silk patterned with dragon and cloud motifs, a high flared crown, both hands held forward curled into hollow rings, face lit by firelight. classical history painting, oil on canvas texture, visible brushstrokes, dramatic chiaroscuro, muted palette with warm highlights, cinematic 16:9 composition, layered foreground midground background for parallax, no text, no letters, no watermark"
+    },
+    {
+     "id": "EP-11",
+     "start": "15:58.6",
+     "duration_s": 5.2,
+     "type": "DIORAMA",
+     "narration": "And the pits are not finished telling their story.",
+     "visual": "",
+     "animation": "slow drone rise",
+     "sfx": "evening ambience; final bell",
+     "image_prompt": "Present-day aerial at dusk: excavation shelters over the ritual zone, camera rising into clouds. aerial living tabletop diorama, miniature hand-painted terrain, strategy-game camera, painterly textures, soft volumetric light, muted palette with warm highlights, cinematic 16:9, no text, no letters, no watermark"
+    },
+    {
+     "id": "EP-12",
+     "start": "16:03.8",
+     "duration_s": 6,
+     "type": "CARD",
+     "narration": "",
+     "visual": "END CARD: channel end screen (next-episode tile, subscribe)",
+     "animation": "slow push-in",
+     "sfx": "music outro"
+    }
+   ]
+  }
+ ],
+ "music_cues": [
+  {
+   "cue": "M1",
+   "entry": "0:00.0",
+   "mood": "tension → mystery (shift at 0:23.8)",
+   "ai_music_prompt": "Dark cinematic underscore, 72 BPM, D minor. Low string drone and slow frame-drum pulse with distant horns, like cities burning far away. After 25 seconds it thins into mystery: bronze temple bells, breathy bamboo flute, soft wordless choir. Builds in the last 15 seconds with a long riser, cuts to one second of silence, then one deep orchestral hit with bell ring-out. No vocals with words.",
+   "end": "1:24.9"
+  },
+  {
+   "cue": "M2",
+   "entry": "1:24.9",
+   "mood": "context / curious",
+   "ai_music_prompt": "Light documentary underscore, 90 BPM, curious and warm. Pizzicato strings, plucked Chinese zither, light hand percussion and a soft clarinet line. Understated, under voice-over, slight sense of a mystery waiting. Instrumental, 75 seconds.",
+   "end": "2:37.8"
+  },
+  {
+   "cue": "M3",
+   "entry": "2:37.8",
+   "mood": "discovery",
+   "ai_music_prompt": "Building discovery cue, 100 BPM. Steady string ostinato with a soft woodblock and marimba pulse, slowly adding layers, low brass swell at the end that holds on one long note. Excited but controlled, documentary underscore, instrumental, 60 seconds.",
+   "end": "3:36.6"
+  },
+  {
+   "cue": "M4",
+   "entry": "3:36.6",
+   "mood": "awe → unease (shift at 5:21.1)",
+   "ai_music_prompt": "Majestic awe cue, 60 BPM, slow and wide. Large string pad and wordless choir with deep bronze bell strikes, like a temple full of giant statues. After 105 seconds it darkens: strings detune, choir drops out, one low cello note and a faint frame drum, uneasy and unresolved. Instrumental, about 2 minutes.",
+   "end": "5:36.2"
+  },
+  {
+   "cue": "M5",
+   "entry": "5:36.2",
+   "mood": "context → mystery (shift at 6:43.8)",
+   "ai_music_prompt": "Calm documentary underscore, 84 BPM, for maps and city plans: soft hand drum, plucked zither and warm low strings. After about 67 seconds it thins into quiet mystery: sparse bell tones, airy pads, long silences between notes. Instrumental, about 110 seconds.",
+   "end": "7:27.6"
+  },
+  {
+   "cue": "M6",
+   "entry": "7:27.6",
+   "mood": "legend; war drums from 9:06.3",
+   "ai_music_prompt": "Ethereal legend cue, 66 BPM, misty and mythic. Wordless female choir, bamboo flute, plucked zither and soft pads, like a story told about kings lost in mountain fog. In the last 35 seconds low war drums and horns enter for an ancient battle, then stop dead. Instrumental, about 2 minutes 15 seconds.",
+   "end": "9:42.0"
+  },
+  {
+   "cue": "M7",
+   "entry": "9:42.0",
+   "mood": "discovery",
+   "ai_music_prompt": "Modern discovery cue, 104 BPM. Pulsing string ostinato with a light electronic tick and bright bell accents on reveals, the feeling of a live excavation broadcast. Instrumental, about 60 seconds.",
+   "end": "10:39.0"
+  },
+  {
+   "cue": "M8",
+   "entry": "10:39.0",
+   "mood": "tension, riser to the date reveal",
+   "ai_music_prompt": "Tense investigation cue, 110 BPM. Low synth pulse and staccato strings building with a riser, one deep hit at about 24 seconds, then a low sustained drone to the end. Instrumental, 50 seconds.",
+   "end": "11:29.7"
+  },
+  {
+   "cue": "M9",
+   "entry": "11:29.7",
+   "mood": "ritual tension",
+   "ai_music_prompt": "Ancient ritual cue, 76 BPM. Hypnotic frame drums, bronze bells and a low droning voice-like tone, with the crackle of fire, like a night ceremony at sacred pits. Tense but solemn, instrumental, about 80 seconds.",
+   "end": "12:48.5"
+  },
+  {
+   "cue": "M10",
+   "entry": "12:48.5",
+   "mood": "grief / loss",
+   "ai_music_prompt": "Melancholic solo cello over a soft string pad, 56 BPM, a single distant bell, the feeling of an abandoned city and a people walking away. Instrumental, about 60 seconds, ends on a held note.",
+   "end": "13:51.3"
+  },
+  {
+   "cue": "M11",
+   "entry": "13:51.3",
+   "mood": "reflection → triumph, then quiet",
+   "ai_music_prompt": "Reflective documentary cue, 80 BPM, warm strings and soft bell tones, building to a full orchestral and choir swell at about 60 seconds, then falling back to one quiet held chord. Inspiring, not bombastic. Instrumental, about 75 seconds.",
+   "end": "15:08.0"
+  },
+  {
+   "cue": "M12",
+   "entry": "15:08.0",
+   "mood": "wonder",
+   "ai_music_prompt": "Gentle wonder cue, 70 BPM. Solo violin melody over soft pads with delicate bells, like a small miracle being pieced back together. Warm, quiet, instrumental, about 60 seconds, soft ending.",
+   "end": "16:09.8"
+  }
+ ]
+}

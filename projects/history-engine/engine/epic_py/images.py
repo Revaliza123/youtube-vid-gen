@@ -157,11 +157,12 @@ def painting(spec, f, dur, W, H, base_dir, bid) -> Image.Image:
     mv = spec.get("move", "push_in")
     focus = spec.get("focus", [0.5, 0.5])
     src = load_image(str(base_dir / spec["image"]), W, H)
+    zoom = spec.get("zoom", 1.0)  # >1 = a tighter cut-in on the same painting, centred on `focus`
     sc, tx, ty = move_at(mv, k, st)
-    img = plate(src, W, H, sc, tx, ty, focus)
+    img = plate(src, W, H, sc * zoom, tx, ty, focus)
     if mv != "hold":
         fsc, ftx, fty = move_at(mv, k, st * 1.35)
-        fg = plate(src, W, H, fsc + 0.006, ftx, fty, focus)
+        fg = plate(src, W, H, (fsc + 0.006) * zoom, ftx, fty, focus)
         img.paste(fg, (0, 0), _fg_mask(W, H))
     parts = spec.get("particles") or []
     flick = 0.06 * math.sin(f / 3.3) + 0.04 * math.sin(f / 1.7) if "embers" in parts else 0

@@ -444,6 +444,14 @@ def card(spec, f, dur, W, H, base_dir, bid) -> Image.Image:
             T(spec["title"], "serif", 40, CREAM, italic=True, maxw=1300).with_fx(**snap(26)) if spec.get("title") else None,
             T(spec["authors"], "serif", 34, "rgba(239,227,198,0.75)").with_fx(**snap(34)) if spec.get("authors") else None,
         ], gap=24))
+    elif kind == "names":
+        # A list of names that appear one by one, timed to the narration (start/step are fractions of the beat).
+        names = spec["names"]
+        st, step = spec.get("start", 0.25) * dur, spec.get("step", 0.12) * dur
+        items = [T(spec["caption"], "serif", 36, GOLD, italic=True, spacing=0.04).with_fx(**reveal(f, 4))] if spec.get("caption") else []
+        items += [T(n, "display", 80, CREAM, spacing=0.08, glow=(18, hexc("rgba(217,178,95,0.25)"))).with_fx(**reveal(f, st + i * step, 12))
+                  for i, n in enumerate(names)]
+        center_on(img, col(items, gap=20))
     elif kind == "endscreen":
         img = _end_bg().copy()
         tiles = []
